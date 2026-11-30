@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:25:52.840Z",
+  "updatedAt": "2026-11-30T08:23:46.155Z",
   "items": [
     {
       "id": "2127176088958951624",
@@ -287,6 +287,38 @@
       }
     },
     {
+      "id": "2126803486142562808",
+      "product": "dots",
+      "url": "https://x.com/InfobuzR32625/status/2126803486142562808",
+      "author": "InfobuzR32625",
+      "authorName": "Infobuz.ro",
+      "text": "OpenAI Dots in Romania: access, pricing and workplace risks\n\n👉 Citește: https://t.co/bh7sybn3EX\n\n#InfoBuz #Romania https://t.co/WSg9z0OD9Z",
+      "postedAt": "2026-11-28T22:20:39.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 9
+      },
+      "topic": "regulation"
+    },
+    {
+      "id": "2126777386658140624",
+      "product": "dots",
+      "url": "https://x.com/kevin_kipp/status/2126777386658140624",
+      "author": "kevin_kipp",
+      "authorName": "Kevin Kipp (@kevinkipp.com on 🦋)",
+      "text": "Okay, I've finally jumped on the @OpenAI dots train and damn, it's good.",
+      "postedAt": "2026-11-28T20:36:57.000Z",
+      "metrics": {
+        "replies": 4,
+        "reposts": 0,
+        "likes": 9,
+        "views": 685
+      },
+      "topic": "reviews"
+    },
+    {
       "id": "2126715413438300604",
       "product": "grok",
       "url": "https://x.com/Joyingeth/status/2126715413438300604",
@@ -360,6 +392,22 @@
         "likes": 1,
         "views": 59
       }
+    },
+    {
+      "id": "2126677857976074431",
+      "product": "dots",
+      "url": "https://x.com/nikhilx22/status/2126677857976074431",
+      "author": "nikhilx22",
+      "authorName": "Nikhil",
+      "text": "Is there any chance meta muse or OpenAI dots or claude duet can surpass Grok Bot?",
+      "postedAt": "2026-11-28T14:01:27.000Z",
+      "metrics": {
+        "replies": 13,
+        "reposts": 0,
+        "likes": 14,
+        "views": 2355
+      },
+      "topic": "reviews"
     },
     {
       "id": "2126627904792531184",
@@ -467,6 +515,38 @@
       }
     },
     {
+      "id": "2126458122621341908",
+      "product": "grok",
+      "url": "https://x.com/morteymike/status/2126458122621341908",
+      "author": "morteymike",
+      "authorName": "Mike Morton",
+      "text": "Just use Socra Teammates. Grok Bots are structurally incompatible with what they’re now going for (an AI employee). In particular, Grok Bots:\n\n- act on behalf of a user instead of on behalf of themselves within an org. This is fine for a personal assistant like Muse, but terrible for persistent employees in an org. This means they don’t have their own identity, credentials, account, role, etc.. they basically just share the user’s and act like a traditional OAuth app instead of a principal\n- have the wrong billing model. The marginal value for the customer (a team/org) scales with the amount of work the bots do, but the flat per-seat subscription fee doesn’t let Bots make more the more their customers use them\n- have the wrong AI usage strategy. Grok Bots pay Claude API pricing, which is 30-50x higher than ChatGPT/Claude subscription pricing on a per-token basis.\n\nSocra Teammates have none of these structural issues. We designed the platform from the ground up for agent identity, billing that scales with the amount of time agents actually work $1/hr worked), and BYOAI subscriptions so that our customers don’t have to pay the steep API pricing tax.\n\nIt’s just a better solution for the objective of delegating knowledge work to persistent AI employees all around, and we haven’t even gotten into any of the other major benefits.",
+      "postedAt": "2026-11-27T23:28:18.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 11,
+        "views": 919
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2126457806039453774",
+      "product": "grok",
+      "url": "https://x.com/choi_lonnie/status/2126457806039453774",
+      "author": "choi_lonnie",
+      "authorName": "Lonnie",
+      "text": "Elon Musk told people to run Grok Bots like a company. In construction, we always have. We call them subcontractors, and we know exactly where it breaks.\n\nHis post: give Bots specialized roles, \"just like a human company,\" add a manager bot to coordinate, and don't overload one bot, or \"it will start dropping some of the balls.\"\n\n1/ The general contractor was the original multi-agent system.\nI run a housing developer in Korea. As the GC, we don't do every trade ourselves. We sequence: rebar before concrete, inspection before anything gets covered up. Specialists own their scopes; the GC owns the interfaces. In my experience, the expensive mistakes rarely happen inside a trade. They happen at the handoffs.\n\nMy bots work the same way: construction admin, safety & health, modular, housing development, plus personal ones for stocks, search, shopping and drafts for this X account. On top sits a \"chief of staff\" bot that assigns roles and catches overlaps and gaps.\n\n2/ Coase, rerun.\nIn 1937 Ronald Coase asked why firms exist. His answer: using the market has costs, so you bring work inside when coordinating it there is cheaper. If an \"employee\" spins up in minutes for a monthly fee, the math that sets a firm's size shifts. One user already runs 30+ Grok Bots under a single \"router\" bot. Musk's reply: \"The goal with Grok Bots is to enable you to build a whole company!\"\n\n3/ Why now? (My interpretation.)\nThree minutes before that post, answering a complaint about usage limits, Musk wrote: \"We can't scale a negative gross margin business.\" He called Meta's Muse \"a personal assistant\" without the \"heavy-hitter AI needed to operate a company at serious scale,\" and said if Grok Bots deliver value \"on par with having excellent employees,\" the cost \"can be quite high, but still deliver outstanding RoI.\"\n\nWithin the hour a user asked for a \"$2 to $5k/month tier.\" Musk replied: \"Noted, will implement.\" Not an announced price, but today's top self-serve plan is $200 a month.\n\nRead in sequence, that moves the price anchor from software subscription to payroll.\n\n4/ What changes next\n- Pricing by role, not usage multiples. But no GC pays subs by the hour. We pay for scope, and hold retention until it passes inspection.\n- One vendor, whole org chart. I'd never give every trade to one sub. Here, one price change is a payroll shock.\n- The scarce skill moves from prompting to managing: scoping roles, defining handoffs, auditing output.\n\nConway's law applies: systems mirror the communication structure of whoever designs them. A messy CEO builds a messy bot company, just faster.\n\nAnd a manager bot can coordinate the work, but it can't carry the responsibility. On my sites, when something goes wrong, a human signs.\n\nIf a bot costs like an employee, should it be paid like one, by the month, or like a sub, by finished scope?\n\nhttps://t.co/a1ndh0UyMz",
+      "postedAt": "2026-11-27T23:27:03.000Z",
+      "metrics": {
+        "replies": 5,
+        "reposts": 0,
+        "likes": 2,
+        "views": 110
+      },
+      "topic": "reviews"
+    },
+    {
       "id": "2126443021340385522",
       "product": "spark",
       "url": "https://x.com/pHequals7/status/2126443021340385522",
@@ -478,8 +558,25 @@
         "replies": 1,
         "reposts": 0,
         "likes": 9,
-        "views": 1181
-      }
+        "views": 1197
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2126440318669041766",
+      "product": "grok",
+      "url": "https://x.com/Michaelzsguo/status/2126440318669041766",
+      "author": "Michaelzsguo",
+      "authorName": "Michael Guo",
+      "text": "Note that Elon Musk uses @Muse to make his point. People treat Grok Bots as personal assistants, compare them to other personal assistants, and then get frustrated by the usage limits and pricing. This puts Grok Bots at a significant disadvantage.\n\nMuse = personal life assistant (errands, shopping, bookings, everyday goals).\n\nGrok Bots = heavy-hitting work agents designed to operate at the level of high-performing employees, tackling serious enterprise-scale tasks.\n\nUntil Grok Bots can demonstrate real ROI in the enterprise rather than simply serve as personal assistants, a pricing model based on the economic value of human labor will be difficult to justify. This challenge is further compounded by SpaceXAi's lack of a competitive frontier model of its own.",
+      "postedAt": "2026-11-27T22:17:33.000Z",
+      "metrics": {
+        "replies": 26,
+        "reposts": 4,
+        "likes": 139,
+        "views": 46378
+      },
+      "topic": "reviews"
     },
     {
       "id": "2126426786766745866",
@@ -585,6 +682,22 @@
         "likes": 0,
         "views": 110
       }
+    },
+    {
+      "id": "2126106369644462212",
+      "product": "muse",
+      "url": "https://x.com/Franklin_Eh/status/2126106369644462212",
+      "author": "Franklin_Eh",
+      "authorName": "Franklin Eh",
+      "text": "Walmart’s Agent Gateway supports shopping through Meta Muse. Agent Profiles let customers set spending limits, require purchase approval, and review shopping history. Account linking is required, so check the permissions and approval rules first.",
+      "postedAt": "2026-11-27T00:10:34.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 14
+      },
+      "topic": "partnership"
     },
     {
       "id": "2126087483721167168",
@@ -2176,112 +2289,6 @@
         "views": 0
       },
       "topic": "partnership"
-    },
-    {
-      "id": "2124817360439697772",
-      "product": "dots",
-      "url": "https://x.com/sliekens/status/2124817360439697772",
-      "author": "sliekens",
-      "authorName": "Steven Liekens🇧🇪",
-      "text": "@liran_tal @altryne @matvelloso Linux is to Windows/MacOS what Hermes is to Grok Bot, OpenAI Dots, Meta Muse",
-      "postedAt": "2026-11-23T10:48:30.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2,
-        "views": 42
-      }
-    },
-    {
-      "id": "2124792949800423874",
-      "product": "muse",
-      "url": "https://x.com/readthestak/status/2124792949800423874",
-      "author": "readthestak",
-      "authorName": "The Stak",
-      "text": "Meta's Muse Agent Read Signal Messages, Reuters Finds\n\nA Reuters investigation found Meta's Muse agent read Signal messages through device permissions. Meta calls the cases isolated incidents.\n\nhttps://t.co/EbomyrrlXX",
-      "postedAt": "2026-11-23T09:11:30.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 14
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2124790331711582717",
-      "product": "dots",
-      "url": "https://x.com/global_advisors/status/2124790331711582717",
-      "author": "global_advisors",
-      "authorName": "Global Advisors",
-      "text": "Podcast: AIV – OpenAI expands dots agent testing to Plus users - https://t.co/lQiolROUb3\nAI Voices, with Maya. Your morning AI catch-up: like spending the last 24 hours in a Silicon Valley coffee shop, with an ear on China and the wider world.\n\nAn independent roun... https://t.co/q76RArNJ9M",
-      "postedAt": "2026-11-23T09:01:06.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 36
-      }
-    },
-    {
-      "id": "2124779358174982564",
-      "product": "dots",
-      "url": "https://x.com/twryunosuke/status/2124779358174982564",
-      "author": "twryunosuke",
-      "authorName": "ryunosuke",
-      "text": "私が運用している、ChatGPT dotsを使った手法のご紹介です https://t.co/TWxtG9ni6e",
-      "postedAt": "2026-11-23T08:17:30.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2,
-        "views": 64
-      }
-    },
-    {
-      "id": "2124694375146152211",
-      "product": "dots",
-      "url": "https://x.com/shaunralston/status/2124694375146152211",
-      "author": "shaunralston",
-      "authorName": "Shaun Ralston",
-      "text": "@OpenAI Dots coming to ChatGPT Plus users 🔵 https://t.co/4I71cuyd5b",
-      "postedAt": "2026-11-23T02:39:48.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 46,
-        "views": 1069
-      }
-    },
-    {
-      "id": "2124685819004756410",
-      "product": "dots",
-      "url": "https://x.com/ariccio/status/2124685819004756410",
-      "author": "ariccio",
-      "authorName": "Alexander Riccio (@co2trackers)",
-      "text": "@Vtrivedy10 @bot From recent experience, OpenAI dots can't do this yet\n\nThey get like halfway through it then just drift off",
-      "postedAt": "2026-11-23T02:05:48.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 1,
-        "views": 79
-      }
-    },
-    {
-      "id": "2124677911391109217",
-      "product": "muse",
-      "url": "https://x.com/zen_tropy/status/2124677911391109217",
-      "author": "zen_tropy",
-      "authorName": "shoshin",
-      "text": "$nbis Quick unpack of the hawkish regulatory headlines unduly pummeling the stock. Washinton is moving to close both sides of the U.S.–China compute flow, restricting chinese labs from renting western gpu's abroad while weighing mandatory disclosures  for U.S. firms deploying",
-      "postedAt": "2026-11-23T01:34:23.000Z",
-      "metrics": {
-        "replies": 4,
-        "reposts": 8,
-        "likes": 123,
-        "views": 30056
-      }
     }
   ]
 }
