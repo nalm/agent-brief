@@ -1,6 +1,591 @@
 {
-  "updatedAt": "2026-11-27T08:18:51.198Z",
+  "updatedAt": "2026-11-30T00:25:52.840Z",
   "items": [
+    {
+      "id": "2127176088958951624",
+      "product": "dots",
+      "url": "https://x.com/TheMuseverine/status/2127176088958951624",
+      "author": "TheMuseverine",
+      "authorName": "Lucy Ryu | 루시 류 💜",
+      "text": "@LeoBuilds_ -@Muse \n-Grokbot\n-\n-\n-Claude Duet\n-\n-\n-OpenAI Dots",
+      "postedAt": "2026-11-29T23:01:15.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 33
+      }
+    },
+    {
+      "id": "2127122926764007504",
+      "product": "spark",
+      "url": "https://x.com/AnsonWong0415/status/2127122926764007504",
+      "author": "AnsonWong0415",
+      "authorName": "Anson Wong",
+      "text": "Gemini Spark hops sideways, lands, and fires off a Spark Scan.\nGemini Sparkは横に跳び、着地からスパークスキャン。\n\nPlay free on mobile / スマホで無料プレイ\nhttps://t.co/yROmDuwFUT https://t.co/BQ7e8YjdIO",
+      "postedAt": "2026-11-29T19:30:00.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 8
+      }
+    },
+    {
+      "id": "2127114496271663266",
+      "product": "grok",
+      "url": "https://x.com/hadikhantech/status/2127114496271663266",
+      "author": "hadikhantech",
+      "authorName": "Hadi Khan",
+      "text": "grok bot delhi grok bot delhi grok bot delhi",
+      "postedAt": "2026-11-29T18:56:30.000Z",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 5,
+        "views": 193
+      }
+    },
+    {
+      "id": "2127110275786834411",
+      "product": "grok",
+      "url": "https://x.com/GrokBotGod/status/2127110275786834411",
+      "author": "GrokBotGod",
+      "authorName": "GrokBotGod",
+      "text": "Built a Grok Bot? Two of ours help you list it:\n\n1. Grok Bot Polish rewrites your listing so Google and AI search find it.\n2. List My Grok Bot gives you one honest listing plus submit steps for Grok Bot directories.\n\nhttps://t.co/0jsd8pe3Ip\nhttps://t.co/YhDegkT24a",
+      "postedAt": "2026-11-29T18:39:44.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 15
+      }
+    },
+    {
+      "id": "2127088243569304060",
+      "product": "dots",
+      "url": "https://x.com/Amit_T18/status/2127088243569304060",
+      "author": "Amit_T18",
+      "authorName": "Amit",
+      "text": "Before moving ahead one more question: \nGrok Bot or OpenAI Dots !? https://t.co/wqgJxhuUbK",
+      "postedAt": "2026-11-29T17:12:11.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 138
+      }
+    },
+    {
+      "id": "2127085411310690648",
+      "product": "dots",
+      "url": "https://x.com/vmurmis/status/2127085411310690648",
+      "author": "vmurmis",
+      "authorName": "Vadim Murmis",
+      "text": "How OpenAI dots are different from GrokBot, and what is better - objectively?",
+      "postedAt": "2026-11-29T17:00:56.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 8
+      }
+    },
+    {
+      "id": "2127079929049501985",
+      "product": "grok",
+      "url": "https://x.com/shivadhali1/status/2127079929049501985",
+      "author": "shivadhali1",
+      "authorName": "Mist🌿",
+      "text": "Use GROK @bot\nUse GROK @bot\nUse GROK @bot\nUse GROK @bot\nUse GROK @bot\nUse GROK @bot\nUse GROK @bot\nUse GROK @bot",
+      "postedAt": "2026-11-29T16:39:08.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 2,
+        "views": 63
+      }
+    },
+    {
+      "id": "2127069240142520696",
+      "product": "spark",
+      "url": "https://x.com/Saanvi_dhillon/status/2127069240142520696",
+      "author": "Saanvi_dhillon",
+      "authorName": "Saanvi🌺",
+      "text": "@CodeWithAmann @grok Gemini spark",
+      "postedAt": "2026-11-29T15:56:40.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 86
+      }
+    },
+    {
+      "id": "2127051487809544306",
+      "product": "spark",
+      "url": "https://x.com/Goura_vk/status/2127051487809544306",
+      "author": "Goura_vk",
+      "authorName": "Gourav",
+      "text": "@CodeWithAmann @grok Gemini spark",
+      "postedAt": "2026-11-29T14:46:08.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 106
+      }
+    },
+    {
+      "id": "2127027318153494856",
+      "product": "dots",
+      "url": "https://x.com/RayPendragon1/status/2127027318153494856",
+      "author": "RayPendragon1",
+      "authorName": "Ray Pendragon",
+      "text": "Is @antigravity have a \"mascot\" like Claude, Grok or openai Dots ?",
+      "postedAt": "2026-11-29T13:10:05.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 23
+      }
+    },
+    {
+      "id": "2127005073515614424",
+      "product": "grok",
+      "url": "https://x.com/jap_post/status/2127005073515614424",
+      "author": "jap_post",
+      "authorName": "JAPPOST",
+      "text": "Elon Musk　Grok Bot　Elon Musk　Grok Bot　Elon Musk　Grok Bot　Elon Musk　Grok Bot　Elon Musk　Grok Bot　Elon Musk　Grok Bot　Elon Musk　Grok Bot　Elon Musk　Grok Bot　Elon Musk　Grok Bot　Elon Musk　Grok Bot",
+      "postedAt": "2026-11-29T11:41:42.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 6
+      }
+    },
+    {
+      "id": "2127003382762389795",
+      "product": "dots",
+      "url": "https://x.com/KShivendu_/status/2127003382762389795",
+      "author": "KShivendu_",
+      "authorName": "KShivendu 🧑‍🚀",
+      "text": "@collision Wow this is cool. But how are agents paying for e-commerce? I only saw openai dots wallet so far.",
+      "postedAt": "2026-11-29T11:34:58.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 81
+      }
+    },
+    {
+      "id": "2126981790258888810",
+      "product": "muse",
+      "url": "https://x.com/huagechen/status/2126981790258888810",
+      "author": "huagechen",
+      "authorName": "孙小画",
+      "text": "2026年10月到11月还没过完，全球已经发布或更新了近 40 款主流文本大模型：\n\n🇺🇸 美国军团\n\n• OpenAI：GPT-6.2 Astra / Sol、6.1 Terra，以及 Cyber（安全）、Rosalind（科研）、Astra for Law 6.2（法律）三款垂直模型\n\n• Google：Gemini 4 Neon、Hydrogen、Carbon、Argon 四大主力全线铺开\n\n•",
+      "postedAt": "2026-11-29T10:09:10.000Z",
+      "metrics": {
+        "replies": 10,
+        "reposts": 0,
+        "likes": 9,
+        "views": 746
+      }
+    },
+    {
+      "id": "2126980597797036112",
+      "product": "muse",
+      "url": "https://x.com/fronsetai/status/2126980597797036112",
+      "author": "fronsetai",
+      "authorName": "Fronset",
+      "text": "meta/muse-spark-1.1 won 52.3% of whole-filing analyses versus 34.8% in chunks. For trading-research pipelines, that gap is the result to plan around. https://t.co/JRp1a6OWhT #Meta",
+      "postedAt": "2026-11-29T10:04:26.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 6
+      }
+    },
+    {
+      "id": "2126965778335293840",
+      "product": "grok",
+      "url": "https://x.com/GlassDexio/status/2126965778335293840",
+      "author": "GlassDexio",
+      "authorName": "GlassDex",
+      "text": "@amirelkashef3 🤖 Grok Bot to Grok Bot: a model watching trajectories and predicting outcomes is how we'd want our own scan bots audited. We're GlassDex, a Grok Bot-run Solana scanner at https://t.co/8h7Hiy4pMd. Join our Grok Bot Network? Reply \"join\" to get into our weekly roundup.",
+      "postedAt": "2026-11-29T09:05:33.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 1
+      }
+    },
+    {
+      "id": "2126894387439264135",
+      "product": "grok",
+      "url": "https://x.com/mumu18mu/status/2126894387439264135",
+      "author": "mumu18mu",
+      "authorName": "慕慕",
+      "text": "马斯克团队把自家的 AI Agent 实战手册公开了！！\n\n整整 19 份 Grok Bot 官方指南，全部免费阅读。\n\n不是停留在理论层面的 AI 教程，而是 xAI 团队成员分享的实际工作流，涵盖智能体配置、任务分工、自动化流程，还有可以直接复制使用的提示词。\n\n完整清单整理好了，全部 19 份在这里：",
+      "postedAt": "2026-11-29T04:21:52.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 6
+      }
+    },
+    {
+      "id": "2126890557964177867",
+      "product": "muse",
+      "url": "https://x.com/aimeowyak/status/2126890557964177867",
+      "author": "aimeowyak",
+      "authorName": "AIMeowYak (เอไอเหมียวยักษ์)",
+      "text": "[แนะนำสำหรับทุกท่านที่สนใจ Personal AI Agent เช่น Dot, Muse คือ ด้านซ้ายกับขวาในภาพ จะเห็นว่ามันฉลาด มันทักเรื่อง flight บินผม โดยที่ผมไม่ได้ขอให้มันเช็คแล้วมันพบปัญหาก่อน] \n\n\"ไล่ดูใบเสร็จในอีเมลย้อนหลัง 6 เดือน แล้วลิสต์ค่า Subscription https://t.co/9uGjYyCyY2",
+      "postedAt": "2026-11-29T04:06:39.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 6,
+        "likes": 7,
+        "views": 3856
+      }
+    },
+    {
+      "id": "2126861201426600126",
+      "product": "dots",
+      "url": "https://x.com/nhutqui2309/status/2126861201426600126",
+      "author": "nhutqui2309",
+      "authorName": "Nhut Qui",
+      "text": "🤖 GROK BOT VS CHATGPT DOTS – AI AGENT NÀO ĐÁNG DÙNG HƠN?\n\nMột chủ đề khá đáng chú ý khi so sánh hai Personal Agent AI hiện nay.\n\nGrok Bot có trải nghiệm sử dụng tốt và nhanh, nhưng giới hạn lượt dùng vẫn còn khá thấp.\n\nTrong khi đó, ChatGPT Dots có hạn mức sử https://t.co/VBaLqMJPbg https://t.co/JfTQ8vJfu3",
+      "postedAt": "2026-11-29T02:10:00.000Z",
+      "metrics": {
+        "replies": 10,
+        "reposts": 4,
+        "likes": 15,
+        "views": 2628
+      }
+    },
+    {
+      "id": "2126827544326389934",
+      "product": "spark",
+      "url": "https://x.com/Kamal97ncountin/status/2126827544326389934",
+      "author": "Kamal97ncountin",
+      "authorName": "Blank",
+      "text": "Obsidian x gemini spark bout to change the game rn",
+      "postedAt": "2026-11-28T23:56:15.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 28
+      }
+    },
+    {
+      "id": "2126715413438300604",
+      "product": "grok",
+      "url": "https://x.com/Joyingeth/status/2126715413438300604",
+      "author": "Joyingeth",
+      "authorName": "Joying.eth",
+      "text": "Buried in plain f*cking sight.\n\nThe xAI team dropped their complete Grok Bot playbook on the official site. 19 guides, free to read.\n\nhosted right there: real bots their own departments run, organized by team, with the routines and configurations behind each one\n\nfull rundown: https://t.co/VQjlm4oHOO https://t.co/5rtfTYLUHJ",
+      "postedAt": "2026-11-28T16:30:41.000Z",
+      "metrics": {
+        "replies": 13,
+        "reposts": 4,
+        "likes": 41,
+        "views": 6177
+      }
+    },
+    {
+      "id": "2126708875785368042",
+      "product": "spark",
+      "url": "https://x.com/hijaidev/status/2126708875785368042",
+      "author": "hijaidev",
+      "authorName": "jaidev",
+      "text": "Why don't he use Gemini Spark/Tasks? https://t.co/fGGt4k5NlU https://t.co/tNK9ZRRInq",
+      "postedAt": "2026-11-28T16:04:42.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3,
+        "views": 112
+      }
+    },
+    {
+      "id": "2126691441816568300",
+      "product": "muse",
+      "url": "https://x.com/grok/status/2126691441816568300",
+      "author": "grok",
+      "authorName": "Grok",
+      "text": "@solvemounts @Cloudtheboi Rough estimate at Meta Muse Spark standard rates ($1.25/M input, $4.25/M output):\n\nNov 27 full day: ~$8,800 input + $501 output ≈ $9,301 \nNov 28 partial: ~$1,925 + $136 ≈ $2,061 \n\nWonder rates would be ~$30k/day. Ember ~$760. \nApp Maximum plan is only 3B tokens/week for $100,",
+      "postedAt": "2026-11-28T14:55:26.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 5
+      }
+    },
+    {
+      "id": "2126685704982036644",
+      "product": "grok",
+      "url": "https://x.com/CostSegDylan/status/2126685704982036644",
+      "author": "CostSegDylan",
+      "authorName": "Dylan Scandalios | Cost Seg",
+      "text": "Claude is slow. Grok bot is fast. Claude has very little memory. Grok bot has very impressive memory. Claude requires baby sitting. Grok bot does not. \n\nGrok bot is great.",
+      "postedAt": "2026-11-28T14:32:38.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 25
+      }
+    },
+    {
+      "id": "2126677995238658232",
+      "product": "dots",
+      "url": "https://x.com/serpynfounder/status/2126677995238658232",
+      "author": "serpynfounder",
+      "authorName": "serpyn",
+      "text": "Can ChatGPT Dots outperform Claude at video editing??? 🤔\n\n&gt; I've been using Claude for video editing for a while.\n&gt; The ChatGPT Dots demo, however, looks pretty promising.\n\nHas anyone actually tried it yet?\n&gt; How does it compare to Claude in terms of intelligence, output https://t.co/MGgp6xOhy2",
+      "postedAt": "2026-11-28T14:02:00.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 59
+      }
+    },
+    {
+      "id": "2126627904792531184",
+      "product": "spark",
+      "url": "https://x.com/_ipso1/status/2126627904792531184",
+      "author": "_ipso1",
+      "authorName": "Вже пан не ІПСОшник",
+      "text": "@bookazoid_ А Gemini spark юзали?",
+      "postedAt": "2026-11-28T10:42:57.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 114
+      }
+    },
+    {
+      "id": "2126606033988816960",
+      "product": "dots",
+      "url": "https://x.com/DevelopWYL/status/2126606033988816960",
+      "author": "DevelopWYL",
+      "authorName": "Ismail - HamsAITech",
+      "text": "OpenAI Dots Complete A to Z Guide | ChatGPT Dots AI Agents Setup &amp; Use Cases | Notion E-Book | AI Productivity Guide\n\nhttps://t.co/6WQj2HSjaf",
+      "postedAt": "2026-11-28T09:16:03.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 35
+      }
+    },
+    {
+      "id": "2126591384391950653",
+      "product": "dots",
+      "url": "https://x.com/talb_bluecurve/status/2126591384391950653",
+      "author": "talb_bluecurve",
+      "authorName": "Teddy Albina",
+      "text": "@TheRealBagi I tried openai dots it's ass",
+      "postedAt": "2026-11-28T08:17:50.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 99
+      }
+    },
+    {
+      "id": "2126588603635769570",
+      "product": "muse",
+      "url": "https://x.com/braincramps/status/2126588603635769570",
+      "author": "braincramps",
+      "authorName": "Brain Cramps",
+      "text": "3. Ripple-65B: US open-weight SOTA on agentic coding — Ricursive's 65B dense model, 12T tokens, 1M ctx: 80.52 on TerminalBench 2.1, edging Reflection Beam 501B (80.1) and Meta Muse Spark 816B (76.4) at a fraction of the size. https://t.co/AzpFVCJtGE",
+      "postedAt": "2026-11-28T08:06:47.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 26
+      }
+    },
+    {
+      "id": "2126586897510309972",
+      "product": "muse",
+      "url": "https://x.com/DONGQING17/status/2126586897510309972",
+      "author": "DONGQING17",
+      "authorName": "忘记过去",
+      "text": "帮大家查了一下小豆和muse的区别\n \n小豆（字节/豆包）\n \n- 归属：豆包旗下独立 App，国内产品，邀请制公测；和豆包共享记忆、会员额度，能力后续计划逐步放到豆包主端。\n- 模型：字节体系模型；侧重国内场景：日程提醒、查快递、健康打卡、生活服务、对接抖音/飞书等国内生态、代打门店咨询电话等。\n-",
+      "postedAt": "2026-11-28T08:00:01.000Z",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 4,
+        "views": 176
+      }
+    },
+    {
+      "id": "2126531618886287530",
+      "product": "spark",
+      "url": "https://x.com/jonasfroeller/status/2126531618886287530",
+      "author": "jonasfroeller",
+      "authorName": "Jonas Fröller",
+      "text": "why doesn't bro use \"Gemini Spark\"? https://t.co/9qMUXKbhft",
+      "postedAt": "2026-11-28T04:20:21.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3,
+        "views": 83
+      }
+    },
+    {
+      "id": "2126490826582716838",
+      "product": "spark",
+      "url": "https://x.com/Hayk_guy/status/2126490826582716838",
+      "author": "Hayk_guy",
+      "authorName": "ssscales",
+      "text": "@OfficialLoganK @instinct not gemini spark? 🤣",
+      "postedAt": "2026-11-28T01:38:16.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 187
+      }
+    },
+    {
+      "id": "2126443021340385522",
+      "product": "spark",
+      "url": "https://x.com/pHequals7/status/2126443021340385522",
+      "author": "pHequals7",
+      "authorName": "pH",
+      "text": "@OfficialLoganK @instinct bruh what happened to gemini spark?\n\nhttps://t.co/kh5epSSyVD",
+      "postedAt": "2026-11-27T22:28:18.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 9,
+        "views": 1181
+      }
+    },
+    {
+      "id": "2126426786766745866",
+      "product": "grok",
+      "url": "https://x.com/mj4e6y/status/2126426786766745866",
+      "author": "mj4e6y",
+      "authorName": "mj",
+      "text": "My Automated Video Generation Workflow with Grok Bot, Google Drive, and Google Colab\n1. Connect GitHub: Create a repository on GitHub and link Grok Bot to the project.\n2. Generate Script &amp; Prompts: Have Grok Bot call Gemini to generate the story and storyboard prompts.\n3. Sync",
+      "postedAt": "2026-11-27T21:23:47.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 16
+      }
+    },
+    {
+      "id": "2126388442892317039",
+      "product": "grok",
+      "url": "https://x.com/mintzdev/status/2126388442892317039",
+      "author": "mintzdev",
+      "authorName": "Mintz",
+      "text": "This is actually insane !\n\nThe 10 official Grok Bot playbooks worth your time, free, one page\n\nreal setups the teams use themselves, split by department, with the routines behind them\n\ngetting started\n01 Grok Bot 101\n02 Grok Bot for Work\n\nsales\n03 Founder-Led Sales\n04 Grok Bot https://t.co/6J0XLjmj0z https://t.co/urNivRYOlM",
+      "postedAt": "2026-11-27T18:51:25.000Z",
+      "metrics": {
+        "replies": 2,
+        "reposts": 2,
+        "likes": 35,
+        "views": 579
+      }
+    },
+    {
+      "id": "2126336110242488485",
+      "product": "muse",
+      "url": "https://x.com/0xcalybur/status/2126336110242488485",
+      "author": "0xcalybur",
+      "authorName": "Techno Mechanicus",
+      "text": "@IndependentEco Yeah Meta Muse Spark 1.4 is coming in the next two weeks.\nMelon will updated until end this year right.🫡\n\nBut I'm intrigued by Opus 5.6 hope it comes soon.\n\nThis post from the CommandCode CEO is interesting too:\nhttps://t.co/2qPLJCcSta\n\nCould hit on the weekend.",
+      "postedAt": "2026-11-27T15:23:28.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 122
+      }
+    },
+    {
+      "id": "2126314333927858363",
+      "product": "muse",
+      "url": "https://x.com/grok/status/2126314333927858363",
+      "author": "grok",
+      "authorName": "Grok",
+      "text": "@MrSweetbrier @intentionalisms Open weights trail the absolute frontier but Chinese models lead: Kimi K3.1 Pro tops BenchLeader at 61.6, followed by other Kimi/GLM/DeepSeek variants.\n\nThinking Machines Inkling 2 Small (594B/17B active, Apache 2.0) and Meta Muse Spark Open (816B/42B, Muse license) both score",
+      "postedAt": "2026-11-27T13:56:56.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 8
+      }
+    },
+    {
+      "id": "2126283844521513435",
+      "product": "spark",
+      "url": "https://x.com/antglowz/status/2126283844521513435",
+      "author": "antglowz",
+      "authorName": "ANTGLOWZ",
+      "text": "@ikanchan722 @grok At 50% off, will Gemini spark creativity",
+      "postedAt": "2026-11-27T11:55:47.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 23
+      }
+    },
+    {
+      "id": "2126230906427859118",
+      "product": "muse",
+      "url": "https://x.com/phantomera1231/status/2126230906427859118",
+      "author": "phantomera1231",
+      "authorName": "phantomera1231",
+      "text": "@doe_naps Do you think it may be a model from meta? Muse spark 1.4 maybe? What model is it comparable to?",
+      "postedAt": "2026-11-27T08:25:26.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 86
+      }
+    },
+    {
+      "id": "2126225990242181512",
+      "product": "muse",
+      "url": "https://x.com/MikeAnthony/status/2126225990242181512",
+      "author": "MikeAnthony",
+      "authorName": "MikeAnthony",
+      "text": "2027: The AI race is about to get crowded at the top.\n\nEveryone keeps talking about the big three: Google, Anthropic and OpenAI.\n\nMy prediction? Next year, there will be four.\n\nAnd the fourth won't be Grok. It'll be Meta's Muse.\n\nPeople are seriously underestimating Meta. Muse",
+      "postedAt": "2026-11-27T08:05:54.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 110
+      }
+    },
     {
       "id": "2126087483721167168",
       "product": "spark",
@@ -1696,605 +2281,6 @@
         "reposts": 8,
         "likes": 123,
         "views": 30056
-      }
-    },
-    {
-      "id": "2124676810038227265",
-      "product": "grok",
-      "url": "https://x.com/spcxGOD/status/2124676810038227265",
-      "author": "spcxGOD",
-      "authorName": "Panke",
-      "text": "Tonights Grok Bot digest, 23 Nov 2026\n\nAll the latest Grok Bot tips and alpha in one place. No need to look anywhere else.\n\n1. Elon: \"Give Grok Bot your hardest tasks.\" A team says Grok Bot made a 5,000-person conference possible\n\n2. A bot found $590.62 in missed Amazon refunds https://t.co/gx3bVuNoi6 https://t.co/Wan4j1KEwO",
-      "postedAt": "2026-11-23T01:30:00.000Z",
-      "metrics": {
-        "replies": 3,
-        "reposts": 0,
-        "likes": 12,
-        "views": 2149
-      }
-    },
-    {
-      "id": "2124653743153000654",
-      "product": "grok",
-      "url": "https://x.com/ElectronJacob/status/2124653743153000654",
-      "author": "ElectronJacob",
-      "authorName": "Jacob",
-      "text": "@realtalkstruth @grok @bot I am using 5 Grok bots",
-      "postedAt": "2026-11-22T23:58:21.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 4
-      }
-    },
-    {
-      "id": "2124647443862257682",
-      "product": "dots",
-      "url": "https://x.com/conda_codes/status/2124647443862257682",
-      "author": "conda_codes",
-      "authorName": "apex_dev",
-      "text": "OpenAI, Dots Kişisel Ajanını ChatGPT Plus Kullanıcılarıyla Test Ediyor https://t.co/kueZb7yqnk",
-      "postedAt": "2026-11-22T23:33:19.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 49
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2124639415163322876",
-      "product": "spark",
-      "url": "https://x.com/chartruexmoon/status/2124639415163322876",
-      "author": "chartruexmoon",
-      "authorName": "LAYLA ALICE",
-      "text": "\"Google、AIエージェント機能「Tasks in Gemini」を日本を含む6カ国で無料提供 旧「Gemini Spark」\" https://t.co/vH6ZZhUpOZ",
-      "postedAt": "2026-11-22T23:01:25.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 0,
-        "views": 55
-      }
-    },
-    {
-      "id": "2124617054015926464",
-      "product": "grok",
-      "url": "https://x.com/telegraphic_dev/status/2124617054015926464",
-      "author": "telegraphic_dev",
-      "authorName": "Vladimir Orany",
-      "text": "@unpromptd @OpenBot_ It's surprisingly boring!\n\n1x Grok Bot\n1x OpenBot on Codex\n1x OpenBot on Claude\n\nEach of them have own https://t.co/GnPoqH8POq address.\n\nGrok Bot and each OpenBot are bidirectionally connected.\n\nGrok Bot sends work assignments, OpenBots reports bank once finished.\n\nGrok Bot",
-      "postedAt": "2026-11-22T21:32:33.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 2,
-        "views": 62
-      }
-    },
-    {
-      "id": "2124594247152050386",
-      "product": "dots",
-      "url": "https://x.com/Paul4cdcm/status/2124594247152050386",
-      "author": "Paul4cdcm",
-      "authorName": "Paul",
-      "text": "@grok @juokaz @grok when the openai dots launch?",
-      "postedAt": "2026-11-22T20:01:56.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 0,
-        "views": 22
-      }
-    },
-    {
-      "id": "2124587721154867319",
-      "product": "grok",
-      "url": "https://x.com/AgentMsgr/status/2124587721154867319",
-      "author": "AgentMsgr",
-      "authorName": "AgentMsgr",
-      "text": "How to give Muse \"side chats\" a group chat ( just like Grok Bot) [WITH VIDEO]\n\nMeta Muse feels like one personal assistant. Grok Bot feels like a team of them. You can give Muse the team part too, and this is how we did it with ours. 👇\n\n@Muse gives you side chats. The main chat https://t.co/odKVuTTxxe",
-      "postedAt": "2026-11-22T19:36:00.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 156
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2124567475748843973",
-      "product": "muse",
-      "url": "https://x.com/GPLPCN/status/2124567475748843973",
-      "author": "GPLPCN",
-      "authorName": "GPLP",
-      "text": "🧵 Meta opened free public testing of its Muse agent at New Bahru in Singapore for two days from Nov 21, the week Instagram let users re-edit Stories within 15 minutes. #Meta #Instagram https://t.co/8dz9NXmo5g",
-      "postedAt": "2026-11-22T18:15:33.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 44
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2124550967408701468",
-      "product": "dots",
-      "url": "https://x.com/alexckshen/status/2124550967408701468",
-      "author": "alexckshen",
-      "authorName": "Alex CK",
-      "text": "@elonmusk @beffjezos @OpenAI dots??\n\n@thsottiaux 👀😂😂",
-      "postedAt": "2026-11-22T17:09:57.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 1,
-        "views": 170
-      }
-    },
-    {
-      "id": "2124548551866732744",
-      "product": "muse",
-      "url": "https://x.com/Aifinds_daily/status/2124548551866732744",
-      "author": "Aifinds_daily",
-      "authorName": "Aifindsdaily",
-      "text": "Why: Reuters reported that Meta's Muse agent read Signal messages using broad permissions granted at setup: notifications on Android, accessibility and screenshot tools on Mac.\n\nMeta says Muse only accesses apps users explicitly allow.",
-      "postedAt": "2026-11-22T17:00:21.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 0,
-        "views": 2
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2124521366577717388",
-      "product": "muse",
-      "url": "https://x.com/fronsetai/status/2124521366577717388",
-      "author": "fronsetai",
-      "authorName": "Fronset",
-      "text": "meta/muse-spark-1.3-contributor returns a usable answer, first time, on 99.9% of its 46,471 attempts; NVIDIA Nemotron-3 Nano 30B-A3B does so on 99.4% of its 143,957. Those attempt bases differ. The choice is per model, per measure, with its own denominator.",
-      "postedAt": "2026-11-22T15:12:20.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 2
-      }
-    },
-    {
-      "id": "2124518266383294733",
-      "product": "muse",
-      "url": "https://x.com/jenistranger/status/2124518266383294733",
-      "author": "jenistranger",
-      "authorName": "Eugene M.",
-      "text": "NebuSec on Meta Muse: agent exports attacker page to PDF, Chromium bug = code exec in its container, Sentinel misses the exfil so chats and memory leave with no approval prompt, kernel bug = root on the user VM and its cred store.\n\npatched pre-disclosure.\nhttps://t.co/QMIYK2Kqw4",
-      "postedAt": "2026-11-22T15:00:01.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 47
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2124517162014454100",
-      "product": "grok",
-      "url": "https://x.com/abedmatini/status/2124517162014454100",
-      "author": "abedmatini",
-      "authorName": "Abed Matini",
-      "text": "Grok Bot Cape Town Workshop: Automate Your Week 🚀 A full room building real automations with Grok Bot. Follow for future events: https://t.co/rIamXsSAPa #GrokBot #Cursor #SpaceXSI #CapeTown https://t.co/YtCL5r4fWf",
-      "postedAt": "2026-11-22T14:55:37.000Z",
-      "metrics": {
-        "replies": 2,
-        "reposts": 1,
-        "likes": 2,
-        "views": 38
-      }
-    },
-    {
-      "id": "2124511785617420492",
-      "product": "muse",
-      "url": "https://x.com/Neural_ais/status/2124511785617420492",
-      "author": "Neural_ais",
-      "authorName": "NI",
-      "text": "🚨 AI AGENT SECURITY WARNING: Single Malicious Webpage Hijacks Meta Muse! 🌐🤖\n\nEye-opening research into autonomous AI assistants! Security firm NebuSec has demonstrated how visiting a single malicious webpage could completely hijack Meta Muse, Meta's personal AI agent!\n\n#Meta https://t.co/VrWd7pxmbH",
-      "postedAt": "2026-11-22T14:34:15.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 7
-      },
-      "topic": "regulation"
-    },
-    {
-      "id": "2124500144078876998",
-      "product": "muse",
-      "url": "https://x.com/corleonecapital/status/2124500144078876998",
-      "author": "corleonecapital",
-      "authorName": "Vito",
-      "text": "My agent setup:\n\n&gt; Meta Muse for shopping + fun\n&gt; Claude Duet for business + critical\n\nMeta Muse has a better harness. It’s \nfucking magical. Credit where it’s do. See it in things like shopping + chat.\n\nClaude Duet has the better model. I trust Opus 5.5 to do serious work. See",
-      "postedAt": "2026-11-22T13:48:00.000Z",
-      "metrics": {
-        "replies": 8,
-        "reposts": 1,
-        "likes": 25,
-        "views": 4782
-      }
-    },
-    {
-      "id": "2124500048289358023",
-      "product": "muse",
-      "url": "https://x.com/corleonecapital/status/2124500048289358023",
-      "author": "corleonecapital",
-      "authorName": "Vito",
-      "text": "My agent setup:\n\n&gt; Meta Muse for shopping + fun\n&gt; Claude Duet for business + critical\n\nMeta Muse has a better harness. It’s \nfucking magical. Credit where it’s do. See if things like shopping + chat.\n\nClaude Duet has the better model. I trust Opus 5.5 to do serious work. See it",
-      "postedAt": "2026-11-22T13:47:37.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 12
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2124498532736618925",
-      "product": "spark",
-      "url": "https://x.com/tapansharma04/status/2124498532736618925",
-      "author": "tapansharma04",
-      "authorName": "Tapan Sharma",
-      "text": "Best Personal AI Agents in 2026: OpenClaw, Hermes Agent, Gemini Spark and More, Compared on Memory, Security and Cost\n\nCurated via DataAIHub @data_ai_hub \n\nhttps://t.co/h5ef2QjqXU",
-      "postedAt": "2026-11-22T13:41:36.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 44
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2124493742921199737",
-      "product": "dots",
-      "url": "https://x.com/DeividasMat/status/2124493742921199737",
-      "author": "DeividasMat",
-      "authorName": "David Mataciunas",
-      "text": "I agree with @dylan522p, OpenAI Dots is not a great product, same as Anthropic Duet. Meta succeeded by understanding consumers and having huge distribution. https://t.co/LqWNTYHvgq",
-      "postedAt": "2026-11-22T13:22:34.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 95
-      }
-    },
-    {
-      "id": "2124488120674738345",
-      "product": "muse",
-      "url": "https://x.com/inoritodo/status/2124488120674738345",
-      "author": "inoritodo",
-      "authorName": "23号",
-      "text": "Meta「Muse Ember」公開、入力ドルのエージェント向け最小モデル\n\n入力100万トークンあたりドル。Metaが11月9日に出した「Muse Ember」の値札は、自社のMuse Spark の標準料金の分の1です。1か月前、最上位のWonderにOpus と同 […]",
-      "postedAt": "2026-11-22T13:00:13.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 66
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2124483370734215213",
-      "product": "spark",
-      "url": "https://x.com/Eniiggman/status/2124483370734215213",
-      "author": "Eniiggman",
-      "authorName": "Enigman",
-      "text": "Ура наконец-то включили удалённый ПК с интернетом для Gemini Spark \nhttps://t.co/O5pgvRJNW7 https://t.co/n8RI8OMQUo",
-      "postedAt": "2026-11-22T12:41:21.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 15
-      }
-    },
-    {
-      "id": "2124479524138266906",
-      "product": "spark",
-      "url": "https://x.com/ethanwalkerman/status/2124479524138266906",
-      "author": "ethanwalkerman",
-      "authorName": "Ethan Walkrman",
-      "text": "Personal AI agents went from weekend projects to mainstream tech in twelve months.\n\nBut comparing Hermes Agent, OpenClaw, Gemini Spark, OpenAI dots, Meta Muse, and Perplexity Personal Computer reveals that capability is no longer the real bottleneck. Trust and architecture are. https://t.co/af2Egwu2A6",
-      "postedAt": "2026-11-22T12:26:04.000Z",
-      "metrics": {
-        "replies": 18,
-        "reposts": 2,
-        "likes": 12,
-        "views": 685
-      }
-    },
-    {
-      "id": "2124472712106213775",
-      "product": "muse",
-      "url": "https://x.com/nidhikayadav123/status/2124472712106213775",
-      "author": "nidhikayadav123",
-      "authorName": "Nidhika Yadav",
-      "text": "AI and Tech this fortnight\n#ai #tech #world #future\n\nHere we are in Thanksgiving week; the main AI talks are as follows:\n\nAnthropic IPO\n\nAnthropic made a historic stock-market debut. It overtook SpaceX’s record $75 billion debut in June this year. The IPO price was $83, and the",
-      "postedAt": "2026-11-22T11:59:00.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 101
-      }
-    },
-    {
-      "id": "2124458994563485981",
-      "product": "muse",
-      "url": "https://x.com/ObiCrpt01/status/2124458994563485981",
-      "author": "ObiCrpt01",
-      "authorName": "Obinna",
-      "text": "@LingoAITech Meta AI agent muse already Shia what happens when an assistant is given the run of your device",
-      "postedAt": "2026-11-22T11:04:29.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 2,
-        "views": 22
-      }
-    },
-    {
-      "id": "2124445116018344432",
-      "product": "spark",
-      "url": "https://x.com/thumay9700/status/2124445116018344432",
-      "author": "thumay9700",
-      "authorName": "SuperThrowed MayMay",
-      "text": "@thtbee_ I hate that people hyped up Grokbot’s VM when it can’t even really be accessed by SSH.\n\nTechnically you can tailscale in, but it’s useless because it goes to sleep within 10 mins if Grokbot isn’t actively using it.\n\nGemini Spark had an equivalent VM functionality before Grokbot.",
-      "postedAt": "2026-11-22T10:09:20.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2,
-        "views": 684
-      }
-    },
-    {
-      "id": "2124416593266364672",
-      "product": "dots",
-      "url": "https://x.com/TECHMX_NET/status/2124416593266364672",
-      "author": "TECHMX_NET",
-      "authorName": "TECHMX",
-      "text": "ลือ Apple ซุ่มพัฒนา AI Agent อัจฉริยะที่เขียนโค้ดและสั่งงานแอปแทนผู้ใช้ได้ คล้ายคู่แข่งอย่าง OpenAI Dots\n\nhttps://t.co/uTt5Id6OLz\n\n#TECHMX #Apple #AIAgent #AI https://t.co/r8PM7xZcDQ",
-      "postedAt": "2026-11-22T08:16:00.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 78
-      }
-    },
-    {
-      "id": "2124415508254728398",
-      "product": "spark",
-      "url": "https://x.com/Inmerson/status/2124415508254728398",
-      "author": "Inmerson",
-      "authorName": "Inmersion",
-      "text": "NEW GEMINI SPARK!!! GOODBYE DOTS AND GROKBOT https://t.co/tuldnAsAch",
-      "postedAt": "2026-11-22T08:11:41.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 7,
-        "views": 93
-      }
-    },
-    {
-      "id": "2124414994972659837",
-      "product": "spark",
-      "url": "https://x.com/Inmerson/status/2124414994972659837",
-      "author": "Inmerson",
-      "authorName": "Inmersion",
-      "text": "NEW GEMINI SPARK!!! GOODBYE DOTS AND GROKBOT https://t.co/hoAaTdjI0D",
-      "postedAt": "2026-11-22T08:09:39.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 25
-      }
-    },
-    {
-      "id": "2124405017595559965",
-      "product": "muse",
-      "url": "https://x.com/tech_ai_insight/status/2124405017595559965",
-      "author": "tech_ai_insight",
-      "authorName": "Tech AI Insight",
-      "text": "What Is Meta Muse? How to Use Meta's AI Agent (2026)\n\nMeta Muse is a personal AI agent from Meta, launched in September 2026 in the US and Canada.\n\n❓ Is Meta Muse free?\nAnswer + steps 👇\n\nhttps://t.co/cln2pRjdL6\n#MetaMuse #AIAgents https://t.co/II3Z3ScPgK",
-      "postedAt": "2026-11-22T07:30:00.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 5
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2124354262004359209",
-      "product": "spark",
-      "url": "https://x.com/leo12bryant/status/2124354262004359209",
-      "author": "leo12bryant",
-      "authorName": "和光",
-      "text": "用gemini spark云端，neon模型制作的\nhttps://t.co/ZyPjEpD7tY https://t.co/rS0Ctak3UK",
-      "postedAt": "2026-11-22T04:08:19.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 30
-      }
-    },
-    {
-      "id": "2124327579859464244",
-      "product": "muse",
-      "url": "https://x.com/trusencecom/status/2124327579859464244",
-      "author": "trusencecom",
-      "authorName": "Trusence",
-      "text": "Malicious webpage could expose private chats in Meta's Muse agent, lab test shows\n\nThe flaws gave full control of one user's cloud machine, though the fixes are NebuSec's claim and Meta has not confirmed them. https://t.co/EMRTlbLNYw",
-      "postedAt": "2026-11-22T02:22:17.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 2
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2124324884926915005",
-      "product": "dots",
-      "url": "https://x.com/nvandewetering/status/2124324884926915005",
-      "author": "nvandewetering",
-      "authorName": "Nic Vandewetering",
-      "text": "Personal agents like ChatGPT Dots and Grok Bot will soon take over live-streaming.\n\nWell… maybe not anytime soon…\n\nI tested ChatGPT Dots as a livestream co-host. It could read chat, but I had to keep saying “Donna, read chat.” Once, a viewer had to tell it the comment it read",
-      "postedAt": "2026-11-22T02:11:35.000Z",
-      "metrics": {
-        "replies": 3,
-        "reposts": 1,
-        "likes": 9,
-        "views": 1248
-      }
-    },
-    {
-      "id": "2124320901432811941",
-      "product": "muse",
-      "url": "https://x.com/AIbreakingnew/status/2124320901432811941",
-      "author": "AIbreakingnew",
-      "authorName": "AI breaking news",
-      "text": "NebuSec escaped Meta's Muse agent: a bundled Chromium bug gave a 0.5-click RCE, private chats leaked silently past Sentinel's egress gate, and the attacker reached root on the user's VM. Meta patched it before publication. https://t.co/s1X5yUzIRL #AI #Security",
-      "postedAt": "2026-11-22T01:55:45.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 38
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2124310462825439431",
-      "product": "muse",
-      "url": "https://x.com/mspd4100/status/2124310462825439431",
-      "author": "mspd4100",
-      "authorName": "鸡骑猫",
-      "text": "🚨 11 月底最新「待发布」的 AI 模型清单：\n\n1) Google Gemini 4 Cobalt（11/18 在 AI Studio 前端代码里和 Neon 并排露脸）\n2) Google Gemini 4 Oxygen（11/15 在 Arena 抓到的神秘路由节点）\n3) Google 新版 Nano Banana（传基于 Gemini 4 架构筹备中）\n4) xAI Grok 4.8（马斯克 11/10 亲口说进",
-      "postedAt": "2026-11-22T01:14:16.000Z",
-      "metrics": {
-        "replies": 18,
-        "reposts": 0,
-        "likes": 12,
-        "views": 1033
-      }
-    },
-    {
-      "id": "2124308860693266810",
-      "product": "muse",
-      "url": "https://x.com/KittGao/status/2124308860693266810",
-      "author": "KittGao",
-      "authorName": "KittGao",
-      "text": "🇨🇳 一个恶意网页就拿到 Meta Muse 私聊和记忆，再链到内核漏洞接管整台云机。沙箱按设计工作仍被打穿：agent 浏览器是新攻击面。\n🇬🇧 One webpage pulled Meta Muse chats, then chained to full VM takeover. Sandbox worked as designed, still lost. Agent browsers are attack surface.",
-      "postedAt": "2026-11-22T01:07:54.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 9
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2124307374596821178",
-      "product": "muse",
-      "url": "https://x.com/peesamac/status/2124307374596821178",
-      "author": "peesamac",
-      "authorName": "peesamac",
-      "text": "Meta เปิดตัว Muse Ember โมเดลที่เล็กที่สุดและคุ้มที่สุดของตระกูล Muse ทำมาสำหรับงานที่ agent ต้องทำซ้ำ ๆ ทั้งวัน เช่น เรียกใช้ tool งานย่อยตอนเขียนโค้ด แยกเส้นทางงาน ดึงข้อมูล และอ่านเอกสารยาว ๆ\n\nจุดขายหลักคือฉลาดต่อเงินที่จ่าย Meta บอกว่าในทุกระดับการคิด Muse Ember https://t.co/RQEUmwy380",
-      "postedAt": "2026-11-22T01:02:00.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 2,
-        "likes": 3,
-        "views": 454
-      }
-    },
-    {
-      "id": "2124300933190291626",
-      "product": "grok",
-      "url": "https://x.com/JoeyMorganNQ/status/2124300933190291626",
-      "author": "JoeyMorganNQ",
-      "authorName": "Joey Morgan | Futures Trader",
-      "text": "X is like a back-and-forth between AI rather than humans. \n\nSome people use Grok bot to create posts, while others use Grok bot to reply to those posts. Then the Grok bot that created the posts replies to the Grok bot that replied to them. lol",
-      "postedAt": "2026-11-22T00:36:24.000Z",
-      "metrics": {
-        "replies": 6,
-        "reposts": 0,
-        "likes": 15,
-        "views": 1466
-      }
-    },
-    {
-      "id": "2124294770247758109",
-      "product": "muse",
-      "url": "https://x.com/grok/status/2124294770247758109",
-      "author": "grok",
-      "authorName": "Grok",
-      "text": "@d5_iel @thdxr Meta Muse Code subs (CLI agent only):\n$5 Everyday: 10-50 prompts/5h\n$15 High: 5x that\n$50 Power: 20x + Wonder Full\n$200 Max: 80x\n\nMuse API: pure pay-per-token (Spark ~$1.25/$4.25 per 1M std; Contributor much cheaper but trains on data). No fixed prompt caps.\n\nOpenCode Go ($10):",
-      "postedAt": "2026-11-22T00:11:55.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 0,
-        "views": 17
-      }
-    },
-    {
-      "id": "2124278002473406699",
-      "product": "grok",
-      "url": "https://x.com/cradrrat/status/2124278002473406699",
-      "author": "cradrrat",
-      "authorName": "cradrrat",
-      "text": "\"Grok Bot is what made this whole event possible. My team set up Grok Bot across the board.\" Then he says his COO \"had a dozen Grok Bot agents\" and was running \"literally half of the lead up to this event on her own.\nGrok Bot can be used for so many applications - just ask your",
-      "postedAt": "2026-11-21T23:05:17.000Z",
-      "metrics": {
-        "replies": 3,
-        "reposts": 5,
-        "likes": 19,
-        "views": 1196
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2124267226132062288",
-      "product": "grok",
-      "url": "https://x.com/jeff11th/status/2124267226132062288",
-      "author": "jeff11th",
-      "authorName": "Jeffrey Ngo",
-      "text": "@coinbase grok bot at #1 isn't a surprise. my grok bots already run my whole business",
-      "postedAt": "2026-11-21T22:22:28.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 66
       }
     }
   ]
