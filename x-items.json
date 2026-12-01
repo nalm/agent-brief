@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-01T00:21:18.186Z",
+  "updatedAt": "2026-12-01T08:20:03.293Z",
   "items": [
+    {
+      "id": "2127673302617645480",
+      "product": "spark",
+      "url": "https://x.com/OnyxBuilds_666/status/2127673302617645480",
+      "author": "OnyxBuilds_666",
+      "authorName": "onyx the cat",
+      "text": "@ANM1722501 grok bot， gemini spark，指纹浏览器😎",
+      "postedAt": "2026-12-01T07:57:00.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 13
+      }
+    },
+    {
+      "id": "2127653466722234812",
+      "product": "muse",
+      "url": "https://x.com/Nehak5o5/status/2127653466722234812",
+      "author": "Nehak5o5",
+      "authorName": "Neha",
+      "text": "Which upcoming AI model are you excited about?\n\nOpenAI GPT-7\nClaude opus 5.6\nGoogle Gemini 4\nXAI grok 4.8\nMeta muse spark 1.4",
+      "postedAt": "2026-12-01T06:38:11.000Z",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 7,
+        "views": 243
+      }
+    },
+    {
+      "id": "2127567440573784559",
+      "product": "muse",
+      "url": "https://x.com/fronsetai/status/2127567440573784559",
+      "author": "fronsetai",
+      "authorName": "Fronset",
+      "text": "meta/muse-spark-1.1 won 86.7% of head-to-heads on content domains but only 31.0% on executive summaries — win share is tied to the model-and-task pair, not the model overall. https://t.co/ciOJOTqwVl",
+      "postedAt": "2026-12-01T00:56:20.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 5
+      }
+    },
     {
       "id": "2127498167826714987",
       "product": "muse",
@@ -10,10 +55,10 @@
       "text": "Which upcoming AI model are you most excited about?\n\n• OpenAI GPT-7\n• Anthropic Claude Opus 5.6\n• Google Gemini 4 Helium\n• xAI Grok 4.8\n• Meta Muse Spark 1.4",
       "postedAt": "2026-11-30T20:21:04.000Z",
       "metrics": {
-        "replies": 3,
+        "replies": 12,
         "reposts": 1,
-        "likes": 4,
-        "views": 957
+        "likes": 17,
+        "views": 1232
       }
     },
     {
@@ -88,7 +133,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 5
+        "views": 7
       }
     },
     {
@@ -103,7 +148,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 16
+        "views": 24
       }
     },
     {
@@ -118,7 +163,7 @@
         "replies": 2,
         "reposts": 0,
         "likes": 2,
-        "views": 88
+        "views": 99
       }
     },
     {
@@ -133,7 +178,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 38
+        "views": 39
       }
     },
     {
@@ -163,7 +208,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 51
+        "views": 52
       }
     },
     {
@@ -208,7 +253,7 @@
         "replies": 10,
         "reposts": 1,
         "likes": 33,
-        "views": 690
+        "views": 715
       }
     },
     {
@@ -253,7 +298,7 @@
         "replies": 1,
         "reposts": 0,
         "likes": 0,
-        "views": 178
+        "views": 180
       }
     },
     {
@@ -268,7 +313,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 17
+        "views": 21
       }
     },
     {
@@ -283,7 +328,7 @@
         "replies": 1,
         "reposts": 0,
         "likes": 2,
-        "views": 88
+        "views": 89
       }
     },
     {
@@ -298,7 +343,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 109
+        "views": 110
       }
     },
     {
@@ -317,6 +362,21 @@
       }
     },
     {
+      "id": "2127036306731720919",
+      "product": "grok",
+      "url": "https://x.com/Baofu37/status/2127036306731720919",
+      "author": "Baofu37",
+      "authorName": "Bondy",
+      "text": "@loAo319528 @grok Personal Agent",
+      "postedAt": "2026-11-29T13:45:48.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 8
+      }
+    },
+    {
       "id": "2127027318153494856",
       "product": "dots",
       "url": "https://x.com/RayPendragon1/status/2127027318153494856",
@@ -328,7 +388,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 23
+        "views": 24
       }
     },
     {
@@ -343,7 +403,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 11
+        "views": 13
       }
     },
     {
@@ -358,7 +418,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 81
+        "views": 129
       }
     },
     {
@@ -433,7 +493,7 @@
         "replies": 1,
         "reposts": 6,
         "likes": 8,
-        "views": 5391
+        "views": 5667
       }
     },
     {
@@ -494,7 +554,7 @@
         "replies": 5,
         "reposts": 0,
         "likes": 10,
-        "views": 712
+        "views": 716
       }
     },
     {
@@ -509,7 +569,7 @@
         "replies": 14,
         "reposts": 3,
         "likes": 42,
-        "views": 6244
+        "views": 6256
       }
     },
     {
@@ -569,7 +629,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 1,
-        "views": 64
+        "views": 66
       }
     },
     {
@@ -645,7 +705,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 1,
-        "views": 101
+        "views": 103
       }
     },
     {
@@ -705,7 +765,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 199
+        "views": 201
       }
     },
     {
@@ -2220,68 +2280,6 @@
         "views": 5039
       },
       "topic": "launch"
-    },
-    {
-      "id": "2124975207198904350",
-      "product": "spark",
-      "url": "https://x.com/n1d_all/status/2124975207198904350",
-      "author": "n1d_all",
-      "authorName": "Nid All | AI art and more 🤖",
-      "text": "@teortaxesTex Gemini Spark is available for pro users (it is now called Task) so pro is a good deal overall and you can access free A100 hours via colab too huge value",
-      "postedAt": "2026-11-23T21:15:44.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2,
-        "views": 489
-      }
-    },
-    {
-      "id": "2124949094812803429",
-      "product": "grok",
-      "url": "https://x.com/thegreatest_sv/status/2124949094812803429",
-      "author": "thegreatest_sv",
-      "authorName": "kiosa",
-      "text": "X paid me $25,000 for an algorithm bug Grok Bot found while i was scrolling my feed\n\nmy Grok agent had screen access. i told it to watch my analytics and not touch anything. went back to posting\n\nabout 2 hours in it caught a ranking bug. if a post gets quoted in the first 90 https://t.co/jQcB8kRSGi https://t.co/OBvPvNI68C",
-      "postedAt": "2026-11-23T19:31:58.000Z",
-      "metrics": {
-        "replies": 12,
-        "reposts": 1,
-        "likes": 26,
-        "views": 960
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2124934959022629141",
-      "product": "dots",
-      "url": "https://x.com/AnikaCodes/status/2124934959022629141",
-      "author": "AnikaCodes",
-      "authorName": "Anika 🎀❤️",
-      "text": "OpenAI's dots are now building more dots.\n\nTibo says dots are fast becoming the main way work gets done inside OpenAI, and they're even building the dots system itself.\n\nNext step, the dots start asking for equity 🫠 https://t.co/KeKnoYthcL",
-      "postedAt": "2026-11-23T18:35:48.000Z",
-      "metrics": {
-        "replies": 10,
-        "reposts": 0,
-        "likes": 22,
-        "views": 1112
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2124926956470751477",
-      "product": "muse",
-      "url": "https://x.com/MilksandMatcha/status/2124926956470751477",
-      "author": "MilksandMatcha",
-      "authorName": "Sarah Chieng",
-      "text": "Blown away by Meta's comeback with open source models.\n\nSomehow, while waiting for his meme videos to generate, @alexandr_wang 's been cranking some wicked models.\n\nMeta Muse Spark on @cerebras, up to 3,000 tok/s. https://t.co/GgoR9BgNmP",
-      "postedAt": "2026-11-23T18:04:00.000Z",
-      "metrics": {
-        "replies": 8,
-        "reposts": 8,
-        "likes": 98,
-        "views": 7357
-      }
     }
   ]
 }
