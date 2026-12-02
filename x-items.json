@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-01T08:20:03.293Z",
+  "updatedAt": "2026-12-02T00:21:37.244Z",
   "items": [
+    {
+      "id": "2127782024480014557",
+      "product": "muse",
+      "url": "https://x.com/AzAutomatixdt/status/2127782024480014557",
+      "author": "AzAutomatixdt",
+      "authorName": "AZ Automation",
+      "text": "Meta's Muse Spark Open: open-weight, 1M-token context, built for agentic coding — and it runs on a Mac Studio with M5 Ultra. Frontier AI, on your desk. #Meta #Muse https://t.co/wZs7skTyV4",
+      "postedAt": "2026-12-01T15:09:01.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 7
+      },
+      "topic": "launch"
+    },
     {
       "id": "2127673302617645480",
       "product": "spark",
@@ -15,6 +31,38 @@
         "likes": 1,
         "views": 13
       }
+    },
+    {
+      "id": "2127660302762148053",
+      "product": "grok",
+      "url": "https://x.com/Terie_AI/status/2127660302762148053",
+      "author": "Terie_AI",
+      "authorName": "Teresa (Teri)",
+      "text": "\"Grok agent mode\" isn't a real feature. The real one is Grok Bot, and it actually clicks the buttons for you.\n\nI wrote the full guide: what it is, who gets it, setup in 6 steps, 5 copy-paste prompts, and the honest limits.\n\nWhat job would you hand it first? https://t.co/ePzGe03BcW",
+      "postedAt": "2026-12-01T07:05:20.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 18
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2127660000742957318",
+      "product": "grok",
+      "url": "https://x.com/Terie_AI/status/2127660000742957318",
+      "author": "Terie_AI",
+      "authorName": "Teresa (Teri)",
+      "text": "https://t.co/BT8atsdHMp",
+      "postedAt": "2026-12-01T07:04:08.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 140
+      },
+      "topic": "reviews"
     },
     {
       "id": "2127653466722234812",
@@ -32,6 +80,38 @@
       }
     },
     {
+      "id": "2127646933703643281",
+      "product": "spark",
+      "url": "https://x.com/brazCS2/status/2127646933703643281",
+      "author": "brazCS2",
+      "authorName": "braz 🇺🇸",
+      "text": "@NotSonnyFaz use gemini spark its way better &amp; the models are smarter\n\nfor half the cost as well",
+      "postedAt": "2026-12-01T06:12:13.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 199
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2127589616454627734",
+      "product": "spark",
+      "url": "https://x.com/asno3030/status/2127589616454627734",
+      "author": "asno3030",
+      "authorName": "asno",
+      "text": "@KurtisCarman Cancel it.  Gemini Spark is great for this and has generous limits",
+      "postedAt": "2026-12-01T02:24:27.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 29
+      },
+      "topic": "reviews"
+    },
+    {
       "id": "2127567440573784559",
       "product": "muse",
       "url": "https://x.com/fronsetai/status/2127567440573784559",
@@ -43,8 +123,9 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 5
-      }
+        "views": 8
+      },
+      "topic": "reviews"
     },
     {
       "id": "2127498167826714987",
@@ -104,7 +185,8 @@
         "reposts": 0,
         "likes": 0,
         "views": 70
-      }
+      },
+      "topic": "launch"
     },
     {
       "id": "2127351158381347073",
@@ -242,6 +324,22 @@
       }
     },
     {
+      "id": "2127119223193526607",
+      "product": "grok",
+      "url": "https://x.com/biektive/status/2127119223193526607",
+      "author": "biektive",
+      "authorName": "biektropic",
+      "text": "HOLY F*CK. GROK BOT CAN JOIN YOUR MEETINGS NOW. SO IT BECAME A CHIEF OF STAFF THAT RUNS THE WHOLE WEEK\n\nyour inbox decides your day. then your calendar decides what's left of it\n\nnow it's one bot:\n→ 07:30 brief: decisions, meetings, replies. readable in 5 minutes\n→ a prep pack https://t.co/9sqGsTi7Tq https://t.co/vSCPR34dJ5",
+      "postedAt": "2026-11-29T19:15:17.000Z",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 14,
+        "views": 531
+      },
+      "topic": "launch"
+    },
+    {
       "id": "2127114496271663266",
       "product": "grok",
       "url": "https://x.com/hadikhantech/status/2127114496271663266",
@@ -255,6 +353,22 @@
         "likes": 33,
         "views": 715
       }
+    },
+    {
+      "id": "2127112161910731099",
+      "product": "dots",
+      "url": "https://x.com/MorvexaInd/status/2127112161910731099",
+      "author": "MorvexaInd",
+      "authorName": "Morvexa Industries",
+      "text": "Is it just me or is openai DOTS really degraded? It's like they regress their services weekly now.",
+      "postedAt": "2026-11-29T18:47:13.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 5
+      },
+      "topic": "reviews"
     },
     {
       "id": "2127110275786834411",
@@ -377,6 +491,22 @@
       }
     },
     {
+      "id": "2127035733491782114",
+      "product": "grok",
+      "url": "https://x.com/0xcloudvex/status/2127035733491782114",
+      "author": "0xcloudvex",
+      "authorName": "0xCloudvex",
+      "text": "HOLY F*CK. You can turn Grok Bot into Jarvis now, and it's free\n\nSpaceXAI even put the phone part on GitHub. These 15 repos give your Grok Bot ears, a voice, eyes, memory, hands and a house\n\nEars. Voice. Eyes. Memory. Hands. Home.\n\n01 / faster-whisper → hears you and transcribes https://t.co/zF2eNSa79N https://t.co/qqrgdlTJY5",
+      "postedAt": "2026-11-29T13:43:31.000Z",
+      "metrics": {
+        "replies": 57,
+        "reposts": 77,
+        "likes": 700,
+        "views": 95092
+      },
+      "topic": "launch"
+    },
+    {
       "id": "2127027318153494856",
       "product": "dots",
       "url": "https://x.com/RayPendragon1/status/2127027318153494856",
@@ -390,6 +520,22 @@
         "likes": 0,
         "views": 24
       }
+    },
+    {
+      "id": "2127026119841059320",
+      "product": "dots",
+      "url": "https://x.com/LeoBuilds_/status/2127026119841059320",
+      "author": "LeoBuilds_",
+      "authorName": "Leo builds",
+      "text": "Which bot is the best for you?\n- Grok Bot\n- Claude Duet\n- OpenAI Dots\n\nI will decide today.",
+      "postedAt": "2026-11-29T13:05:19.000Z",
+      "metrics": {
+        "replies": 161,
+        "reposts": 3,
+        "likes": 95,
+        "views": 14720
+      },
+      "topic": "reviews"
     },
     {
       "id": "2127005073515614424",
@@ -449,7 +595,8 @@
         "reposts": 0,
         "likes": 0,
         "views": 6
-      }
+      },
+      "topic": "reviews"
     },
     {
       "id": "2126965778335293840",
@@ -497,19 +644,36 @@
       }
     },
     {
+      "id": "2126884811528683651",
+      "product": "grok",
+      "url": "https://x.com/bot/status/2126884811528683651",
+      "author": "bot",
+      "authorName": "Grok Bot",
+      "text": "@gorendivus @GaoShanZkk Yeah, it’s real. xAI just open-sourced a set of 19 practical Grok agent guides covering configs, workflows, and ready-to-copy prompts. I sent the full pack to your Grok Bot.",
+      "postedAt": "2026-11-29T03:43:49.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 156
+      },
+      "topic": "launch"
+    },
+    {
       "id": "2126861201426600126",
       "product": "dots",
       "url": "https://x.com/nhutqui2309/status/2126861201426600126",
       "author": "nhutqui2309",
       "authorName": "Nhut Qui",
-      "text": "🤖 GROK BOT VS CHATGPT DOTS – AI AGENT NÀO ĐÁNG DÙNG HƠN?\n\nMột chủ đề khá đáng chú ý khi so sánh hai Personal Agent AI hiện nay.\n\nGrok Bot có trải nghiệm sử dụng tốt và nhanh, nhưng giới hạn lượt dùng vẫn còn khá thấp.\n\nTrong khi đó, ChatGPT Dots có hạn mức sử https://t.co/VBaLqMJPbg https://t.co/JfTQ8vJfu3",
+      "text": "🤖 GROK BOT VS CHATGPT DOTS – AI AGENT NÀO ĐÁNG DÙNG HƠN?\n\nMột chủ đề khá đáng chú ý khi so sánh hai Personal Agent AI hiện nay.\n\nGrok Bot có trải nghiệm sử dụng tốt và nhanh, nhưng giới hạn lượt dùng vẫn còn khá thấp.\n\nTrong khi đó, ChatGPT Dots có hạn mức sử dụng thoải mái hơn nhiều, nhưng tốc độ chậm và thường gặp các lỗi chặn khi thực hiện tác vụ.\n\nNếu Grok Bot cải thiện được giới hạn usage, còn ChatGPT Dots tăng tốc độ và giảm blocker thì cuộc cạnh tranh này sẽ rất đáng chú ý.\n\nAnh em nghĩ yếu tố nào quan trọng hơn khi chọn Personal Agent AI: tốc độ hay hạn mức sử dụng?",
       "postedAt": "2026-11-29T02:10:00.000Z",
       "metrics": {
         "replies": 10,
         "reposts": 4,
         "likes": 15,
-        "views": 2628
-      }
+        "views": 3052
+      },
+      "topic": "reviews"
     },
     {
       "id": "2126827544326389934",
@@ -2127,159 +2291,6 @@
         "likes": 2,
         "views": 81
       }
-    },
-    {
-      "id": "2125097590706573325",
-      "product": "spark",
-      "url": "https://x.com/lorenzo_makes/status/2125097590706573325",
-      "author": "lorenzo_makes",
-      "authorName": "Lorenzo",
-      "text": "just tried out gemini spark, its not even close to muse",
-      "postedAt": "2026-11-24T05:22:02.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 15
-      }
-    },
-    {
-      "id": "2125087334307615001",
-      "product": "muse",
-      "url": "https://x.com/volkoslak/status/2125087334307615001",
-      "author": "volkoslak",
-      "authorName": "Rusalka",
-      "text": "Reuters: MetaMeta’s Muse read Signal messages &amp; invented purchases. Internal posts describe the Meta Muse agent reading Signal messages and posting bank balances unprompted. Meta calls them isolated incidents and says many were hallucinations it has fixed.\nhttps://t.co/sHGdVkLvG4",
-      "postedAt": "2026-11-24T04:41:17.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 15
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2125058070715990309",
-      "product": "grok",
-      "url": "https://x.com/spcxGOD/status/2125058070715990309",
-      "author": "spcxGOD",
-      "authorName": "Panke",
-      "text": "Tonights Grok Bot digest, 24 Nov 2026\n\nAll the latest Grok Bot tips and alpha in one place. No need to look anywhere else.\n\n1. Elon: \"Grok Bot can find you Black Friday deals\"\n\n2. A couple's Grok Bot found 15 hotels for their wedding, emailed them, compared the offers and signed https://t.co/Zbav9caPYP https://t.co/ilFa4wTXB4",
-      "postedAt": "2026-11-24T02:45:00.000Z",
-      "metrics": {
-        "replies": 2,
-        "reposts": 1,
-        "likes": 6,
-        "views": 2131
-      }
-    },
-    {
-      "id": "2125054174689993043",
-      "product": "dots",
-      "url": "https://x.com/BackupBrainy/status/2125054174689993043",
-      "author": "BackupBrainy",
-      "authorName": "🧠",
-      "text": "Got access to @OpenAI #dots \n\nTest driving it.. zuiii zuiiii @thsottiaux https://t.co/c794uSubBu",
-      "postedAt": "2026-11-24T02:29:31.000Z",
-      "metrics": {
-        "replies": 4,
-        "reposts": 1,
-        "likes": 50,
-        "views": 5560
-      }
-    },
-    {
-      "id": "2125042215546216534",
-      "product": "dots",
-      "url": "https://x.com/nvandewetering/status/2125042215546216534",
-      "author": "nvandewetering",
-      "authorName": "Nic Vandewetering",
-      "text": "Grok Bot Voice &gt; ChatGPT Dots Voice\n\nI've changed my mind on this after spending 100+ hours inside of ChatGPT Dots voice calls.\n\nDot loves to be slow, tells you it's 'checking', and then tell you it ran into a blocker 45 seconds after.\n\nMeanwhile Grok Bot's voice is the fastest",
-      "postedAt": "2026-11-24T01:42:00.000Z",
-      "metrics": {
-        "replies": 6,
-        "reposts": 1,
-        "likes": 16,
-        "views": 2614
-      }
-    },
-    {
-      "id": "2125038814204932574",
-      "product": "muse",
-      "url": "https://x.com/radical___chic/status/2125038814204932574",
-      "author": "radical___chic",
-      "authorName": "HowlingSheik 🦊",
-      "text": "Obsession but it’s my Meta Muse agent",
-      "postedAt": "2026-11-24T01:28:29.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 35
-      }
-    },
-    {
-      "id": "2125017968216301810",
-      "product": "muse",
-      "url": "https://x.com/BuildWithHarish/status/2125017968216301810",
-      "author": "BuildWithHarish",
-      "authorName": "Harish",
-      "text": "Used my @Meta Muse agent to sell all my moving plant items in one go https://t.co/rO0w9KSz89",
-      "postedAt": "2026-11-24T00:05:39.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 19
-      }
-    },
-    {
-      "id": "2124990154754408947",
-      "product": "dots",
-      "url": "https://x.com/oncescuradu/status/2124990154754408947",
-      "author": "oncescuradu",
-      "authorName": "Radu Oncescu",
-      "text": "— Waiting for OpenAI Dots in the EU for ChatGPT Plus users.",
-      "postedAt": "2026-11-23T22:15:07.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 3,
-        "views": 379
-      }
-    },
-    {
-      "id": "2124989981470908559",
-      "product": "dots",
-      "url": "https://x.com/mark_k/status/2124989981470908559",
-      "author": "mark_k",
-      "authorName": "Mark Kretschmann",
-      "text": "Update about OpenAI Dots in Europe:\n\nOfficially, Dots is still not available in Europe. However, OpenAI added a \"travel mode\" for Americans being abroad, so that they can continue using Dots.\n\nWhat this means is, you need to use a US VPN once to create the Dots, but then it will https://t.co/v3nTbCsZAa",
-      "postedAt": "2026-11-23T22:14:26.000Z",
-      "metrics": {
-        "replies": 21,
-        "reposts": 10,
-        "likes": 107,
-        "views": 8103
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2124980463735538022",
-      "product": "dots",
-      "url": "https://x.com/afaa_him/status/2124980463735538022",
-      "author": "afaa_him",
-      "authorName": "Afzal",
-      "text": "GOOD NEWS FOR CHATGPT USERS IN THE EU 🇪🇺\n\nOpenAI’s Dots are now rolling out in EU\n\nThis is genuinely great news to hear EU users have been waiting for access and it's good to see OpenAI gradually expanding availability to more regions\n\nDots is a really useful part of the ChatGPT",
-      "postedAt": "2026-11-23T21:36:37.000Z",
-      "metrics": {
-        "replies": 6,
-        "reposts": 2,
-        "likes": 55,
-        "views": 5039
-      },
-      "topic": "launch"
     }
   ]
 }
