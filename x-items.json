@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-02T00:21:37.244Z",
+  "updatedAt": "2026-12-02T08:19:53.419Z",
   "items": [
+    {
+      "id": "2127945560892252303",
+      "product": "grok",
+      "url": "https://x.com/omeedtavakoli/status/2127945560892252303",
+      "author": "omeedtavakoli",
+      "authorName": "Omeed Tavakoli",
+      "text": "In case you need a refresher: \n\n&gt; @grok:  general chat assistant\n&gt; Grok @build: coding app, built for developers and enterprise teams\n&gt; Grok @bot: AI teammates for general knowledge work\n&gt; Grok API: products for voice, image, and more\n&gt; Grok Origin: agent-first code repository https://t.co/CTL1TEY3AF",
+      "postedAt": "2026-12-02T01:58:51.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 24,
+        "views": 826
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2127830356824817951",
+      "product": "grok",
+      "url": "https://x.com/mark_k/status/2127830356824817951",
+      "author": "mark_k",
+      "authorName": "Mark Kretschmann",
+      "text": "Grok Bot v1.4.0 is out, and your AI agent can now autonomously shop for you!\n\nYou can set up routines that automatically purchase products within a specified budget. Imagine telling your Bot to monitor a product and buy it as soon as the price drops below a certain threshold, https://t.co/oGjwkI51CG",
+      "postedAt": "2026-12-01T18:21:04.000Z",
+      "metrics": {
+        "replies": 17,
+        "reposts": 13,
+        "likes": 160,
+        "views": 6760
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2127818006193668595",
+      "product": "muse",
+      "url": "https://x.com/nvandewetering/status/2127818006193668595",
+      "author": "nvandewetering",
+      "authorName": "Nic Vandewetering",
+      "text": "2 ways to get work done with AI in 2027:\n\nNot at your desk: Call your Meta Muse Agent, connected to your Claude account.\n\nAt your desk: Claude Projects.\n\nStop paying for multiple subscriptions. \nStop trying to manage 40 different specialty Bots.\n\nIf you want to make money, you",
+      "postedAt": "2026-12-01T17:32:00.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 8,
+        "views": 1480
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2127806700933746968",
+      "product": "grok",
+      "url": "https://x.com/njess/status/2127806700933746968",
+      "author": "njess",
+      "authorName": "Noah Jessop",
+      "text": "I texted a Grok Bot a photo of a bill and a paper check went out. Here's why I think Grok Bot is the next OS. https://t.co/SNYcaBJiQt",
+      "postedAt": "2026-12-01T16:47:04.000Z",
+      "metrics": {
+        "replies": 13,
+        "reposts": 2,
+        "likes": 36,
+        "views": 3836
+      },
+      "topic": "reviews"
+    },
     {
       "id": "2127782024480014557",
       "product": "muse",
@@ -16,6 +80,38 @@
         "views": 7
       },
       "topic": "launch"
+    },
+    {
+      "id": "2127769921069211991",
+      "product": "muse",
+      "url": "https://x.com/AgenticAiSi/status/2127769921069211991",
+      "author": "AgenticAiSi",
+      "authorName": "Agentic.a.i.",
+      "text": "https://t.co/xW1IpLsK5R @BrainSozzi  Please interview @realDanWagner  $RZLV  RezolvePay Agent &amp; $META MUSE Agent, RezolveAi infrastructure layer that lets merchants respond accurately to consumer agents like Muse (live inventory, pricing, checkout, payments, and attribution).",
+      "postedAt": "2026-12-01T14:20:55.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 13,
+        "views": 725
+      },
+      "topic": "partnership"
+    },
+    {
+      "id": "2127764665325215765",
+      "product": "grok",
+      "url": "https://x.com/AIinPublic/status/2127764665325215765",
+      "author": "AIinPublic",
+      "authorName": "AI In Public",
+      "text": "SpaceX now sells its AI under 5 Grok names. Since 30 Nov, Cursor is one of them.\n\nHere's what each one does, from Grok's own announcement:\n\n1. Grok: the general chat assistant.\n\n2. Grok Build: the coding app. It's the old Cursor desktop app, rewritten from scratch, plus a https://t.co/aM6naiblDq",
+      "postedAt": "2026-12-01T14:00:02.000Z",
+      "metrics": {
+        "replies": 6,
+        "reposts": 11,
+        "likes": 21,
+        "views": 3403
+      },
+      "topic": "pricing"
     },
     {
       "id": "2127673302617645480",
@@ -141,6 +237,22 @@
         "likes": 17,
         "views": 1232
       }
+    },
+    {
+      "id": "2127396981903655023",
+      "product": "muse",
+      "url": "https://x.com/fintegrate/status/2127396981903655023",
+      "author": "fintegrate",
+      "authorName": "Sustainable Growth",
+      "text": "My wife got tired of interacting with my $META Muse agent Phil for scheduling and other stuff that Muse manages for me.\nSo for payback she got her Muse agent Iris.\nNow Iris and Phil smashig heads to get stuff worked out. 😭😭",
+      "postedAt": "2026-11-30T13:39:00.000Z",
+      "metrics": {
+        "replies": 7,
+        "reposts": 0,
+        "likes": 9,
+        "views": 1352
+      },
+      "topic": "reviews"
     },
     {
       "id": "2127391781612634605",
@@ -366,7 +478,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 1,
-        "views": 5
+        "views": 7
       },
       "topic": "reviews"
     },
@@ -474,6 +586,22 @@
         "likes": 0,
         "views": 121
       }
+    },
+    {
+      "id": "2127037928425549863",
+      "product": "muse",
+      "url": "https://x.com/nvandewetering/status/2127037928425549863",
+      "author": "nvandewetering",
+      "authorName": "Nic Vandewetering",
+      "text": "Meta Muse is the best value Personal Assistant Agent on the market. \n\nFolks on X are running businesses on it. \n\nPeople are organizing their personal lives on it. \n\nYou don’t need a $300/month SuperGrok Heavy Subscription for Grok Bot. \n\nYou don’t need a $100/month ChatGPT",
+      "postedAt": "2026-11-29T13:52:15.000Z",
+      "metrics": {
+        "replies": 95,
+        "reposts": 9,
+        "likes": 262,
+        "views": 28649
+      },
+      "topic": "pricing"
     },
     {
       "id": "2127036306731720919",
@@ -640,8 +768,9 @@
         "replies": 1,
         "reposts": 6,
         "likes": 8,
-        "views": 5667
-      }
+        "views": 6449
+      },
+      "topic": "reviews"
     },
     {
       "id": "2126884811528683651",
@@ -2168,129 +2297,6 @@
         "views": 452
       },
       "topic": "launch"
-    },
-    {
-      "id": "2125182112311791760",
-      "product": "spark",
-      "url": "https://x.com/VoltBuddy/status/2125182112311791760",
-      "author": "VoltBuddy",
-      "authorName": "电小二",
-      "text": "硅谷大厂彻底慌了！豆包个人Agent已悄悄上线杀疯了。\n\n按字节这卷王基因，不出一年直接拳打Muse，脚踢Dots，把Grok Bot和Gemini Spark全拍死在沙滩上。\n\n全球个人Agent的终局，还得看咱们小豆！不服来辩～ https://t.co/FXMZql2RIB",
-      "postedAt": "2026-11-24T10:57:54.000Z",
-      "metrics": {
-        "replies": 21,
-        "reposts": 1,
-        "likes": 19,
-        "views": 598
-      }
-    },
-    {
-      "id": "2125178369981456700",
-      "product": "grok",
-      "url": "https://x.com/tisma8109/status/2125178369981456700",
-      "author": "tisma8109",
-      "authorName": "keysaw7",
-      "text": "@DFintelligence @grok @bot Le form factor est idéal tout le monde le copie, tu verras Grok 5 changera beaucoup grâce à l’équipe de Cursor, et Duet, Dots, Muse et autres seront des alternatives pour tes besoins spécifiques.",
-      "postedAt": "2026-11-24T10:43:01.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 2,
-        "views": 1222
-      }
-    },
-    {
-      "id": "2125172083013394638",
-      "product": "grok",
-      "url": "https://x.com/ripthroughfrgx/status/2125172083013394638",
-      "author": "ripthroughfrgx",
-      "authorName": "ripthrough",
-      "text": "This is f*cking insane, Grok Bot:\n\n\"I think probably the best Agenda AI solution out there.\n\nAs much as I love my software engineers, they're not the ones crushing people related to cash flows, right? It's the hardware.\"\n\n54-second on how Grok Bot went from software buzz to https://t.co/NLFI2on8Tt https://t.co/cDRfCGnJ3q",
-      "postedAt": "2026-11-24T10:18:03.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 14,
-        "views": 386
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2125167549482500162",
-      "product": "grok",
-      "url": "https://x.com/tisma8109/status/2125167549482500162",
-      "author": "tisma8109",
-      "authorName": "keysaw7",
-      "text": "@DFintelligence @grok @bot T’as juste pas compris l’usage, grok bot est optimisé pour de l’agentique quotidien, pas pour construire des projets de pointe.\n\nPersonnellement je développe des solutions qui nécessitent une recherche web avancée, impossible de trouver un meilleur rapport qualité/prix.\n\nGrok 5",
-      "postedAt": "2026-11-24T10:00:02.000Z",
-      "metrics": {
-        "replies": 5,
-        "reposts": 2,
-        "likes": 31,
-        "views": 4053
-      }
-    },
-    {
-      "id": "2125160265872445605",
-      "product": "muse",
-      "url": "https://x.com/Kom_ccc/status/2125160265872445605",
-      "author": "Kom_ccc",
-      "authorName": "Kom.cc",
-      "text": "😮 同一天，两家巨头一起把「个人助手」推出来了\n\n🤖 Meta 的 Muse 今天在英国上线，18 岁以上就能用，iOS、Android、https://t.co/UGaxoTlK8p、WhatsApp 都能打开\n\n⚙️ 底子是 Muse Spark，Meta Superintelligence Labs 的首个模型。能购物、订票、发邮件、管日历，买东西和发邮件前要你批准\n\n🛒",
-      "postedAt": "2026-11-24T09:31:05.000Z",
-      "metrics": {
-        "replies": 2,
-        "reposts": 1,
-        "likes": 1,
-        "views": 803
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2125139478423704022",
-      "product": "dots",
-      "url": "https://x.com/mochafreddo/status/2125139478423704022",
-      "author": "mochafreddo",
-      "authorName": "목화",
-      "text": "openai dots 오늘 너무 멍청한 행동을 해서 모델이 심히 의심스러움",
-      "postedAt": "2026-11-24T08:08:29.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 82
-      }
-    },
-    {
-      "id": "2125137767311032732",
-      "product": "dots",
-      "url": "https://x.com/r3alai/status/2125137767311032732",
-      "author": "r3alai",
-      "authorName": "r3al.ai",
-      "text": "OpenAI's Dots just landed in EU business workspaces: always-on agents with their own computer, your connected apps and your ChatGPT memory.\n\nOn Enterprise they're on by default unless your admin opts out.\n\nYour files, working around the clock. On their computer. By their rules.",
-      "postedAt": "2026-11-24T08:01:41.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2125099910123196905",
-      "product": "dots",
-      "url": "https://x.com/le_spoderdude/status/2125099910123196905",
-      "author": "le_spoderdude",
-      "authorName": "Le Spoderdude",
-      "text": "@originalwololo i double text my chatgpt dots",
-      "postedAt": "2026-11-24T05:31:15.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2,
-        "views": 81
-      }
     }
   ]
 }
