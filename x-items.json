@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-03T08:26:47.549Z",
+  "updatedAt": "2026-12-04T00:24:13.707Z",
   "items": [
+    {
+      "id": "2128592934807253190",
+      "product": "muse",
+      "url": "https://x.com/kdnuggets/status/2128592934807253190",
+      "author": "kdnuggets",
+      "authorName": "KDnuggets",
+      "text": "Meta Muse plans tasks with Muse Spark 1.3, runs them in a per-user Linux VM and keeps going after you close the app. What it can do, and where it falls short.\n\nhttps://t.co/uOXWTDdyHo",
+      "postedAt": "2026-12-03T20:51:17.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 757
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2128517713647824982",
+      "product": "dots",
+      "url": "https://x.com/Vikramaditya_V1/status/2128517713647824982",
+      "author": "Vikramaditya_V1",
+      "authorName": "Vikram",
+      "text": "First Claude Duet, now OpenAI Dots. OpenAI Dots just opened up for me in India 🇮🇳\n\nI don't remember seeing India on the list in their last announcement. \n\nLooks like they're rolling it out quietly. https://t.co/jFnsB0o8M8 https://t.co/J94L2yZQOQ",
+      "postedAt": "2026-12-03T15:52:23.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 9,
+        "views": 314
+      },
+      "topic": "launch"
+    },
     {
       "id": "2128346123060613620",
       "product": "dots",
@@ -22,14 +54,31 @@
       "url": "https://x.com/Zero2HeroStocks/status/2128339972704895366",
       "author": "Zero2HeroStocks",
       "authorName": "Coop",
-      "text": "STOP WASTING GROK BOT TOKENS\n\nIf you're sitting down at your computer, and you have Cursor (Grok Build) open, then you need to be leveraging the IDE's chat box. Do not be messaging your bots unless you're away from the coding interface. Better yet, quickly say what you need done https://t.co/j4LhtkrGbl",
+      "text": "STOP WASTING GROK BOT TOKENS\n\nIf you're sitting down at your computer, and you have Cursor (Grok Build) open, then you need to be leveraging the IDE's chat box. Do not be messaging your bots unless you're away from the coding interface. Better yet, quickly say what you need done within Grok Build directly. \n\nThe reason is twofold:\n1. You're wasting the token cost to communicate from the Grok agent to the IDE\n2. Cut down the communication paths when the agents don't need to know the exact reason for a new PR. They can always be briefed later.\n\nI'm already 84% into my Grok Ultra plan for this week, and I learned that I need to cutback on how often I'm inside the Grok app vs. Grok Build App. \n\nMy Grok Bot was 29%, imagine how much I could save if I limit that communication vessel. It's a nice to have, not a requirement. \n\nLeverage your bots for asynchronous work!",
       "postedAt": "2026-12-03T04:06:06.000Z",
       "metrics": {
         "replies": 0,
         "reposts": 1,
         "likes": 1,
-        "views": 47
-      }
+        "views": 55
+      },
+      "topic": "pricing"
+    },
+    {
+      "id": "2128300298527780909",
+      "product": "dots",
+      "url": "https://x.com/horiemonAIcaca/status/2128300298527780909",
+      "author": "horiemonAIcaca",
+      "authorName": "ホリエモンAI学校クリエイターズアカデミー校",
+      "text": "OpenAI「dots」をPlusプラン全ユーザーが利用可能に\nhttps://t.co/TPk6UZKX9o\n(ITmedia AI+)\n#OpenAI\n#dots\nPlus Pro Business Enterprise プラン ユーザー 利用 可能\n#AI\n#ホリエモンＡＩ学校 #クリエイターズアカデミー\n2026/12/03",
+      "postedAt": "2026-12-03T01:28:27.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 28
+      },
+      "topic": "pricing"
     },
     {
       "id": "2128253626569388107",
@@ -131,13 +180,13 @@
       "url": "https://x.com/thewhitepageTR/status/2128159779583324229",
       "author": "thewhitepageTR",
       "authorName": "The White Page Türkiye",
-      "text": "OpenAI, Dots yapay zekâ ajanlarını ChatGPT Plus abonelerine ayda 20 dolara sunuyor\n\nNe oldu?\nOpenAI, Dots yapay zekâ ajanlarını 2 Aralık 2026'dan itibaren ayda 20 dolarlık ChatGPT Plus abonelerine sunduğunu açıkladı. Dots eylülde piyasaya sürüldü; ilk olarak Pro, Business Premium https://t.co/zWm6DjyvY9",
+      "text": "OpenAI, Dots yapay zekâ ajanlarını ChatGPT Plus abonelerine ayda 20 dolara sunuyor\n\nNe oldu?\nOpenAI, Dots yapay zekâ ajanlarını 2 Aralık 2026'dan itibaren ayda 20 dolarlık ChatGPT Plus abonelerine sunduğunu açıkladı. Dots eylülde piyasaya sürüldü; ilk olarak Pro, Business Premium ve Enterprise kullanıcılarına sunulmuştu.\n\nNeden önemli?\nPro katmanları ayda 100 dolardan başladığı için Plus, Dots'a daha düşük aylık fiyatla erişim sağlıyor. Dots, kullanıcıların görev devredebileceği, sürekli açık kişisel yapay zekâ asistanları olarak tanımlanıyor.\n\n#Teknoloji #OpenAI",
       "postedAt": "2026-12-02T16:10:05.000Z",
       "metrics": {
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 20
+        "views": 22
       },
       "topic": "pricing"
     },
@@ -446,8 +495,9 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 9
-      }
+        "views": 10
+      },
+      "topic": "launch"
     },
     {
       "id": "2127769921069211991",
@@ -495,6 +545,22 @@
         "views": 3403
       },
       "topic": "pricing"
+    },
+    {
+      "id": "2127757109768933595",
+      "product": "grok",
+      "url": "https://x.com/8no0x8/status/2127757109768933595",
+      "author": "8no0x8",
+      "authorName": "no0x",
+      "text": "this is an actual f*cking gold Still building Grok bots from scratch?\n\nxAI just dropped their complete official playbook — 19 free guides with the real workflows their own teams actually use.\n\nEverything is live on the site. Here’s the full list:\n\n1.  Grok Bot for Legal Ops https://t.co/vmMizUChR3…\n\n2.  Grok Bot for Recruiting https://t.co/vmMizUChR3…\n\n3.  Grok Bot for Support https://t.co/vmMizUChR3…\n\n4.  Designing Grok Bot with Grok Bot https://t.co/ni2NowSPIX…\n\n5.  Grok Bot for PMs https://t.co/vmMizUChR3…\n\n6.  Grok Bot for Linear https://t.co/vmMizUChR3…\n\n7.  Grok Bot for mobile app development https://t.co/vmMizUChR3…\n\n8.  How I run multiple teams of Grok Bots https://t.co/Bh2WSAqlPc…\n\n9.  Grok Bot for Engineering https://t.co/vmMizUChR3…\n\n10.  Performance Marketing https://t.co/vmMizUChR3…\n\n11.  Grok Bot for Marketing https://t.co/vmMizUChR3…\n\n12.  Grok Bot for GTM https://t.co/vmMizUChR3…\n\n13.  Grok Bot for SDRs https://t.co/vmMizUChR3…\n\n14.  Grok Bot for Clay https://t.co/vmMizUChR3…\n\n15.  Post-Sales https://t.co/vmMizUChR3…\n\n16.  Founder-Led Sales https://t.co/vmMizUChR3…\n\n17.  Templates for Grok Bot https://t.co/5pYBSAZOHn…\n\n18.  Grok Bot for Work https://t.co/vmMizUChR3…\n\n19.  Grok Bot 101 https://t.co/vmMizUChR3…\n\nThis is currently the most complete official resource if you want to build anything on top of Grok Bot.\n\nBookmark it and open the first link now.",
+      "postedAt": "2026-12-01T13:30:01.000Z",
+      "metrics": {
+        "replies": 19,
+        "reposts": 3,
+        "likes": 33,
+        "views": 916
+      },
+      "topic": "launch"
     },
     {
       "id": "2127757060406186037",
@@ -557,6 +623,22 @@
       }
     },
     {
+      "id": "2127703105668092084",
+      "product": "dots",
+      "url": "https://x.com/_unfoquito/status/2127703105668092084",
+      "author": "_unfoquito",
+      "authorName": "luz",
+      "text": "@montonenico imo, dots by openai still wins. pretty clean, incredibly proactive if well-connected to your tools (and actually useful). they kinda rock in consumer oriented things",
+      "postedAt": "2026-12-01T09:55:25.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 96
+      },
+      "topic": "reviews"
+    },
+    {
       "id": "2127673302617645480",
       "product": "spark",
       "url": "https://x.com/OnyxBuilds_666/status/2127673302617645480",
@@ -599,7 +681,8 @@
         "reposts": 0,
         "likes": 1,
         "views": 19
-      }
+      },
+      "topic": "launch"
     },
     {
       "id": "2127660000742957318",
@@ -629,7 +712,8 @@
         "reposts": 0,
         "likes": 0,
         "views": 17
-      }
+      },
+      "topic": "launch"
     },
     {
       "id": "2127653466722234812",
@@ -667,14 +751,15 @@
       "url": "https://x.com/staroaeg/status/2127598584837165258",
       "author": "staroaeg",
       "authorName": "之安|AI✖️ Agent",
-      "text": "三个词，超过 150 万浏览：Hire Grok @Bot。\n\n这句爆帖背后，比产品发布更值得注意——AI 的交互正在从“打开工具”变成“雇一个人”。\n\n工具需要你学习功能，员工只需要你交代目标、权限和验收标准。\n\n当产品开始用“招聘语言”包装自己，竞争的就不只是模型能力，而是谁更像一个能被信任的同事。\n#AI #Grok",
+      "text": "三个词，超过 150 万浏览：Hire Grok @Bot。\n\n这句爆帖背后，比产品发布更值得注意——AI 的交互正在从“打开工具”变成“雇一个人”。\n\n工具需要你学习功能，员工只需要你交代目标、权限和验收标准。\n\n当产品开始用“招聘语言”包装自己，竞争的就不只是模型能力，而是谁更像一个能被信任的同事。\n#AI #Grok #Agent #人工智能",
       "postedAt": "2026-12-01T03:00:06.000Z",
       "metrics": {
         "replies": 2,
         "reposts": 0,
         "likes": 0,
         "views": 34
-      }
+      },
+      "topic": "reviews"
     },
     {
       "id": "2127589616454627734",
@@ -689,7 +774,8 @@
         "reposts": 0,
         "likes": 0,
         "views": 30
-      }
+      },
+      "topic": "reviews"
     },
     {
       "id": "2127567440573784559",
@@ -704,7 +790,8 @@
         "reposts": 0,
         "likes": 0,
         "views": 9
-      }
+      },
+      "topic": "reviews"
     },
     {
       "id": "2127498167826714987",
@@ -2213,83 +2300,6 @@
         "reposts": 0,
         "likes": 14,
         "views": 458
-      }
-    },
-    {
-      "id": "2125699799458398349",
-      "product": "muse",
-      "url": "https://x.com/RoundtableSpace/status/2125699799458398349",
-      "author": "RoundtableSpace",
-      "authorName": "0xMarioNawfal",
-      "text": "ALL AI MODELS RUMORED TO BE RELEASING NEXT MONTH (DECEMBER):\n\n•⁠  ⁠GPT-6.1 Luna\n•⁠  ⁠GPT-6.2 Luna\n•⁠  ⁠Claude Opus 5.6\n•⁠  ⁠Claude Sonnet 5.6\n•⁠  ⁠Grok 4.8\n•⁠  ⁠Grok 4.9\n•⁠  ⁠Grok 5\n•⁠  ⁠Gemini 4.1 Neon\n•⁠  ⁠Gemini 4.1 Carbon\n•⁠  ⁠Gemini 4.1 Argon",
-      "postedAt": "2026-11-25T21:15:00.000Z",
-      "metrics": {
-        "replies": 22,
-        "reposts": 6,
-        "likes": 189,
-        "views": 44878
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2125676333380301067",
-      "product": "grok",
-      "url": "https://x.com/Bober_smart/status/2125676333380301067",
-      "author": "Bober_smart",
-      "authorName": "Bober_smart",
-      "text": "I don't understand why everyone isn't doing this yet. Elon Musk’s team just published their complete Grok Bot playbook, which includes 19 free guides\n\nEverything is live on their official site. You'll find the actual bots their internal teams use across every department, complete https://t.co/8SrQH7IuRy https://t.co/M9JJzNXTnF",
-      "postedAt": "2026-11-25T19:41:45.000Z",
-      "metrics": {
-        "replies": 18,
-        "reposts": 15,
-        "likes": 111,
-        "views": 5588
-      }
-    },
-    {
-      "id": "2125665856793326044",
-      "product": "dots",
-      "url": "https://x.com/0xdierich/status/2125665856793326044",
-      "author": "0xdierich",
-      "authorName": "Imadierich",
-      "text": "Muse sells your data.\nGrokBot hits limits way too fast.\nOpenAI Dots is ridiculously expensive.\nClaude Cowork blocks half your prompts.\n\njust switch to Hermes Agent.\n\nfree, open-source, runs any model you want and gets smarter as you use it.\n\neasily the agent of the year. give it",
-      "postedAt": "2026-11-25T19:00:07.000Z",
-      "metrics": {
-        "replies": 51,
-        "reposts": 22,
-        "likes": 414,
-        "views": 50037
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2125658784257180049",
-      "product": "dots",
-      "url": "https://x.com/EriksRemess/status/2125658784257180049",
-      "author": "EriksRemess",
-      "authorName": "Ēriks",
-      "text": "Looks like OpenAI Dots started working without VPN in EU / Latvia...",
-      "postedAt": "2026-11-25T18:32:01.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 6,
-        "views": 1950
-      }
-    },
-    {
-      "id": "2125641417787646119",
-      "product": "grok",
-      "url": "https://x.com/maestrooth/status/2125641417787646119",
-      "author": "maestrooth",
-      "authorName": "maestro",
-      "text": "This is f*cking gold... \n\nElon Musk’s team just published their whole Grok Bot playbook. 19 guides, free.\n\nIt’s all on the official site: real bots their own people run, department by department, with the routines and setups behind them.\n\nThe full list:\n\nGetting started\n01 Grok https://t.co/0fki5G8AGR https://t.co/bQtBPM1Czp",
-      "postedAt": "2026-11-25T17:23:01.000Z",
-      "metrics": {
-        "replies": 5,
-        "reposts": 8,
-        "likes": 103,
-        "views": 10201
       }
     }
   ]
