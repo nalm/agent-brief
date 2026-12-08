@@ -1,6 +1,134 @@
 {
-  "updatedAt": "2026-12-08T00:33:38.364Z",
+  "updatedAt": "2026-12-08T08:25:40.961Z",
   "items": [
+    {
+      "id": "2130209605334839755",
+      "product": "dots",
+      "url": "https://x.com/techflamess/status/2130209605334839755",
+      "author": "techflamess",
+      "authorName": "Asif",
+      "text": "Bloomberg’s Mark Gurman reports that OpenAI’s first device will be built around ChatGPT Dots. Earlier reporting described a doughnut-shaped smart speaker. OpenAI hasn’t confirmed the design or a launch date.\n\n#OpenAI #ChatGPT #TechFlames https://t.co/nqfJS3EpMe",
+      "postedAt": "2026-12-08T07:55:21.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 4
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2130202692144218449",
+      "product": "grok",
+      "url": "https://x.com/SerenejayX/status/2130202692144218449",
+      "author": "SerenejayX",
+      "authorName": "Serenejay 🌱",
+      "text": "Grok Bot 1.30.0: the best bits 📱\n\nThe changelog now covers iPhone and Android, so here's what stood out 👇\n\nOn both apps:\n• Flight search shows results as cards, round trips included ✈️\n• Spending, Balances and Transactions cards for connected accounts\n• Holdings and stock cards with price charts 📈\n• A full-screen editor for long messages\n• Change and adjust your profile photo\n• Replies that came in while the app was closed are waiting when you open it\n\niPhone extras 🍎:\n• Apple Health: the Bot can read heart rate, activity and sleep (only what you allow)\n• Add to cart, with a Cart button and checkout\n• Long press a link for a page preview\n• AirPods stem mutes you on voice calls\n• Nicer home screen widget in dark mode\n\nAndroid 🤖:\n• Same core features as iPhone\n• Fixed: tapping a second Bot while a chat opens no longer closes the app\n• Screen readers read menus more clearly\n\nNice to finally see what's new on mobile.\n\nFor more check out:\nhttps://t.co/L0bUt2QhDq",
+      "postedAt": "2026-12-08T07:27:53.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 1,
+        "likes": 1,
+        "views": 23
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2130195456621986294",
+      "product": "spark",
+      "url": "https://x.com/zebratechieszts/status/2130195456621986294",
+      "author": "zebratechieszts",
+      "authorName": "Zebra Techies Solution(ZTS Infotech Pvt Ltd)",
+      "text": "Google just made Tasks in Gemini, its background AI agent, free in about 190 countries and territories. On 17 Nov it was free in only six 🧵\nA day for a small travel agency in Dubai: 7 AM, the inbox is summarised and confirmations become calendar events. 10 AM, hotel prices are watched, with an alert under budget.\nFriday: the week's bookings pulled from Drive into a spreadsheet for the accountant. It keeps working even after the laptop closes.\nIt asks before sending, deleting or paying, even with \"always allow\" on.\nFree limits reported: 15 tasks at once, 10 schedules running once a day. 18+, personal accounts. Not in the EEA, Switzerland, UK or Nigeria yet.\nNo API to plug into your own systems, and web pages can try to trick agents. Great free admin assistant; your business workflows still need their own agent. First task you'd give it?\n\n#Gemini #AIagents #Automation #ZTSInfotech",
+      "postedAt": "2026-12-08T06:59:08.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 26
+      },
+      "topic": "pricing"
+    },
+    {
+      "id": "2130188199117181087",
+      "product": "muse",
+      "url": "https://x.com/gaze_observer/status/2130188199117181087",
+      "author": "gaze_observer",
+      "authorName": "The Cloaked Gaze 👀",
+      "text": "Meta Likely to Bring Muse to India This December: Personal AI Agent Already Live in Eight Markets Including Brazil, Would Reach Meta's Biggest User Base, with Purchases Needing User Approval Under RBI Rules\n\nCore Theme \nMeta is preparing to bring its Muse AI agent to India in December, putting task-handling and purchasing automation in front of its largest WhatsApp, Instagram and Meta AI audience, with a custom approval step for payments to comply with RBI authentication rules, as rival agent products already crowd the market.\n\nThe Launch: Muse Heads to India\nMeta is weighing the launch of its personal AI agent Muse in India this month, having already rolled it out in eight markets, including Brazil, according to two people aware of the matter\n\nMeta first launched Muse in the US in September; users in India who sign up are currently being put on a waitlist\n\nIndia is one of Meta's largest markets for WhatsApp and Instagram and the biggest user base for Meta AI\n\nA launch would put Muse in front of Meta's biggest user bases, where its AI is already part of daily messaging\n\nMeta did not respond to Business Standard's queries until press time\n\nWhat the Tool Does\nExpected to help users manage emails, schedule appointments, complete tasks and make purchases\n\nA personal AI agent can take actions and get things done on your behalf, not just answer questions\n\nMuse, for example, can browse the web, connect to your apps, complete multi-step tasks and keep working in the background with the user's direction and oversight, according to its website\n\nIndia-Specific Design: Human-in-the-Loop Purchases\nIn India, Muse is likely to ask users to approve each purchase, since the Reserve Bank of India (RBI) requires an additional authentication step, such as a one-time password (OTP), for domestic card payments\n\nA person with knowledge of the matter: the launch is \"an interesting callout\" and is likely to be launched in December\n\nThe flow is very custom, a human-in-the-loop flow the company will launch with\n\nCompetitive Backdrop\nEntry comes at a time when multiple AI players have already rolled out agents, such as OpenAI's Dots, SpaceXAI's Grok Bot and Spear Street Technology's Instinct",
+      "postedAt": "2026-12-08T06:30:18.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 3,
+        "views": 1476
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2130167509827387504",
+      "product": "muse",
+      "url": "https://x.com/omiszk/status/2130167509827387504",
+      "author": "omiszk",
+      "authorName": "鈴木大海 Omi Suzuki",
+      "text": "MetaのMuseがEUへ。買い物AIは、現地の店とどうつながるか\n\nフランスではCarrefourやAccor、ドイツでは価格比較のidealoやレンタカーのSIXT。Metaが個人向けAI「Muse」をEUに広げるにあたり、国ごとに顔ぶれの違うパートナーをそろえた。\n\n#Meta #Muse #AgenticCommerce https://t.co/0ArObJJwzW",
+      "postedAt": "2026-12-08T05:08:05.000Z",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 0,
+        "views": 36
+      },
+      "topic": "partnership"
+    },
+    {
+      "id": "2130153753726853305",
+      "product": "grok",
+      "url": "https://x.com/connerpu2000/status/2130153753726853305",
+      "author": "connerpu2000",
+      "authorName": "Conner",
+      "text": "Grok Bot 1.9.0 正在推送（About：Built Dec 5, 2026）。\n\n官方 changelog 目前还停在 1.7.0，下面 10 条是从社区整理出来的一些发现，不是官方说明，可用性因账号而异：\n\nTeams 里用 Bot\n自定义连接器（云端 / 本机）\n机票扣款失败原因更清楚\n桌面 Passkey 批准购买\nApp 发布前安全审查\n按团队开关 1Password\n密钥挂到团队\n会议账号短码绑定（Zoom / Teams / Meet / X）\n菜单栏指哪聊哪 + 语音\n购物搭配 / 同品牌推荐\n\nhttps://t.co/1URirFERU7",
+      "postedAt": "2026-12-08T04:13:25.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 26
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2130141063340073309",
+      "product": "grok",
+      "url": "https://x.com/nvandewetering/status/2130141063340073309",
+      "author": "nvandewetering",
+      "authorName": "Nic Vandewetering",
+      "text": "Still can’t believe Elon replied and agreed with me on this one…\n\nGrok Bot is simply going to get out priced by the competition. \n\nMuse is branded as a normie personal assistant, but is just as capable as Grok Bot. \n\nChatGPT Dots is the most comparable to Grok Bot, but still feels like you’re getting more per dollar than Grok Bot. \n\nWhere does your work belong??",
+      "postedAt": "2026-12-08T03:23:00.000Z",
+      "metrics": {
+        "replies": 9,
+        "reposts": 0,
+        "likes": 25,
+        "views": 11854
+      },
+      "topic": "pricing"
+    },
+    {
+      "id": "2130130493756653733",
+      "product": "dots",
+      "url": "https://x.com/XiaomanDaily/status/2130130493756653733",
+      "author": "XiaomanDaily",
+      "authorName": "林小满",
+      "text": "【OpenAI将在韩国开设快闪店，推广智能体服务Dots】12月17日到20日，OpenAI将在韩国首尔圣水洞的文化空间Scene开设快闪店，推广ChatGPT里的智能体功能Dots。Dots根据用户保存的记忆和偏好处理购物、排期、旅行规划等持续任务，关键步骤之前先征求用户同意。\n韩国本地八家购物平台与Dots合作，到场的用户可以让它安排健身计划、挑选新爱好需要的装备。电商平台拿到新的流量入口，代价是把购物决策的起点交给了OpenAI。\n我猜测OpenAI把线下推广放在韩国，是想先在一个市场跑通智能体下单的链路。Dots替人购物离不开本地平台的接口，快闪店让用户当场看到新年计划变成订单，比线上宣传更直观。\nOpenAI没有披露合作分成，影响先落在合作平台上：智能体带来的订单越多，平台对OpenAI的依赖越深。Dots上周四已向韩国的ChatGPT Plus用户开放。\n来源：https://t.co/W2ZQCncXGD · 2026-12-07\nhttps://t.co/QWSKrd69IJ",
+      "postedAt": "2026-12-08T02:41:00.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 63
+      },
+      "topic": "partnership"
+    },
     {
       "id": "2130084782151524401",
       "product": "dots",
@@ -94,6 +222,22 @@
         "reposts": 41,
         "likes": 611,
         "views": 35798
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2129985640980746473",
+      "product": "muse",
+      "url": "https://x.com/Muse/status/2129985640980746473",
+      "author": "Muse",
+      "authorName": "Muse",
+      "text": "Arriving with Swiss precision. https://t.co/KBjYWfshGo is here, Switzerland 🇨🇭 https://t.co/qH4uDzgltU",
+      "postedAt": "2026-12-07T17:05:24.000Z",
+      "metrics": {
+        "replies": 110,
+        "reposts": 41,
+        "likes": 1068,
+        "views": 68309
       },
       "topic": "launch"
     },
@@ -408,6 +552,22 @@
         "likes": 0,
         "views": 12
       }
+    },
+    {
+      "id": "2129644484980085159",
+      "product": "dots",
+      "url": "https://x.com/sama/status/2129644484980085159",
+      "author": "sama",
+      "authorName": "Sam Altman",
+      "text": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+      "postedAt": "2026-12-06T18:29:46.000Z",
+      "metrics": {
+        "replies": 2550,
+        "reposts": 830,
+        "likes": 26825,
+        "views": 4510126
+      },
+      "topic": "pricing"
     },
     {
       "id": "2129633343893348809",
@@ -2157,161 +2317,6 @@
         "reposts": 0,
         "likes": 0,
         "views": 261
-      }
-    },
-    {
-      "id": "2127598584837165258",
-      "product": "grok",
-      "url": "https://x.com/staroaeg/status/2127598584837165258",
-      "author": "staroaeg",
-      "authorName": "之安|AI✖️ Agent",
-      "text": "三个词，超过 150 万浏览：Hire Grok @Bot。\n\n这句爆帖背后，比产品发布更值得注意——AI 的交互正在从“打开工具”变成“雇一个人”。\n\n工具需要你学习功能，员工只需要你交代目标、权限和验收标准。\n\n当产品开始用“招聘语言”包装自己，竞争的就不只是模型能力，而是谁更像一个能被信任的同事。\n#AI #Grok #Agent #人工智能",
-      "postedAt": "2026-12-01T03:00:06.000Z",
-      "metrics": {
-        "replies": 2,
-        "reposts": 0,
-        "likes": 0,
-        "views": 34
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2127589616454627734",
-      "product": "spark",
-      "url": "https://x.com/asno3030/status/2127589616454627734",
-      "author": "asno3030",
-      "authorName": "asno",
-      "text": "@KurtisCarman Cancel it.  Gemini Spark is great for this and has generous limits",
-      "postedAt": "2026-12-01T02:24:27.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 0,
-        "views": 30
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2127567440573784559",
-      "product": "muse",
-      "url": "https://x.com/fronsetai/status/2127567440573784559",
-      "author": "fronsetai",
-      "authorName": "Fronset",
-      "text": "meta/muse-spark-1.1 won 86.7% of head-to-heads on content domains but only 31.0% on executive summaries — win share is tied to the model-and-task pair, not the model overall. https://t.co/ciOJOTqwVl",
-      "postedAt": "2026-12-01T00:56:20.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 9
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2127498167826714987",
-      "product": "muse",
-      "url": "https://x.com/Goura_vk/status/2127498167826714987",
-      "author": "Goura_vk",
-      "authorName": "Gourav",
-      "text": "Which upcoming AI model are you most excited about?\n\n• OpenAI GPT-7\n• Anthropic Claude Opus 5.6\n• Google Gemini 4 Helium\n• xAI Grok 4.8\n• Meta Muse Spark 1.4",
-      "postedAt": "2026-11-30T20:21:04.000Z",
-      "metrics": {
-        "replies": 21,
-        "reposts": 1,
-        "likes": 25,
-        "views": 1517
-      }
-    },
-    {
-      "id": "2127446718749020621",
-      "product": "spark",
-      "url": "https://x.com/chd/status/2127446718749020621",
-      "author": "chd",
-      "authorName": "Chad Woodford",
-      "text": "@CaseyNewton @WSJ My current workflow is to have Gemini Spark synthesize and summarize my various newsletters periodically. That works pretty well but does mean I don't read most of them.",
-      "postedAt": "2026-11-30T16:56:38.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 71
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2127415668798873732",
-      "product": "dots",
-      "url": "https://x.com/RiderLDA/status/2127415668798873732",
-      "author": "RiderLDA",
-      "authorName": "Rider.Lite 🔥",
-      "text": "Which AI bot is actually the best?\n\n- Grok Bot\n- Claude Duet\n- OpenAI Dots\n\nWhat's your pick? 👇",
-      "postedAt": "2026-11-30T14:53:15.000Z",
-      "metrics": {
-        "replies": 16,
-        "reposts": 5,
-        "likes": 22,
-        "views": 595
-      }
-    },
-    {
-      "id": "2127396981903655023",
-      "product": "muse",
-      "url": "https://x.com/fintegrate/status/2127396981903655023",
-      "author": "fintegrate",
-      "authorName": "Sustainable Growth",
-      "text": "My wife got tired of interacting with my $META Muse agent Phil for scheduling and other stuff that Muse manages for me.\nSo for payback she got her Muse agent Iris.\nNow Iris and Phil smashig heads to get stuff worked out. 😭😭",
-      "postedAt": "2026-11-30T13:39:00.000Z",
-      "metrics": {
-        "replies": 7,
-        "reposts": 0,
-        "likes": 9,
-        "views": 1382
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2127391781612634605",
-      "product": "muse",
-      "url": "https://x.com/gadi_neelesh/status/2127391781612634605",
-      "author": "gadi_neelesh",
-      "authorName": "Neelesh",
-      "text": "December 2026 could be another insane month for AI.\n\nGoogle\n• Gemini 4 Helium\n• Gemini Cobalt\n• Gemini Krypton\n\nOpenAI\n• GPT-6.5 Astra\n• GPT-6.5 Sol\n• GPT-6.5 Terra\n• GPT-6.5 Luna\n\nAnthropic\n• Claude Opus 5.6\n• Claude Sonnet 5.6\n• Claude Haiku 5.6\n• Claude Fable 5.5",
-      "postedAt": "2026-11-30T13:18:20.000Z",
-      "metrics": {
-        "replies": 7,
-        "reposts": 2,
-        "likes": 28,
-        "views": 1159
-      }
-    },
-    {
-      "id": "2127391650892911080",
-      "product": "muse",
-      "url": "https://x.com/gadi_neelesh/status/2127391650892911080",
-      "author": "gadi_neelesh",
-      "authorName": "Neelesh",
-      "text": "December 2026 could be another insane month for AI.\n\nGoogle\n• Gemini 4 Helium\n• Gemini Cobalt\n• Gemini Krypton\nOpenAI\n• GPT-6.5 Astra\n• GPT-6.5 Sol\n• GPT-6.5 Terra\n• GPT-6.5 Luna\nAnthropic\n• Claude Opus 5.6\n• Claude Sonnet 5.6\n• Claude Haiku 5.6\n• Claude Fable 5.5\nMeta",
-      "postedAt": "2026-11-30T13:17:49.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 18
-      }
-    },
-    {
-      "id": "2127364318660559113",
-      "product": "dots",
-      "url": "https://x.com/xxkitanxx/status/2127364318660559113",
-      "author": "xxkitanxx",
-      "authorName": "AyaseYu@BufferiN",
-      "text": "ChatGPT Dots can no longer check how many Codex reset vouchers remain or when they expire, even though it used to.\n\nChecking usage and remaining resources across OpenAI’s own services should be a basic feature. Please fix this.\n\n#ChatGPT #Dots #Codex #OpenAI",
-      "postedAt": "2026-11-30T11:29:12.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2,
-        "views": 37
       }
     }
   ]
