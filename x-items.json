@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-12-08T08:25:40.961Z",
+  "updatedAt": "2026-12-09T00:40:34.702Z",
   "items": [
+    {
+      "id": "2130453938168287452",
+      "product": "dots",
+      "url": "https://x.com/vaibhavbalkundi/status/2130453938168287452",
+      "author": "vaibhavbalkundi",
+      "authorName": "Vaibhav",
+      "text": "Your Dot having its own email address is not a convenience feature. It is a permission change.\n\nEmail is the one channel where anyone can write to you, and now your agent reads it and acts on it. A forwarded thread is not just context anymore. It is instructions from strangers, landing straight in your agent's inbox.\n\nThe people who get real value from Dots will be the ones who set rules before they forward a single thread. Everyone else is about to find out what prompt injection looks like at inbox scale.",
+      "postedAt": "2026-12-09T00:06:15.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 11
+      },
+      "topic": "regulation"
+    },
+    {
+      "id": "2130424188087533570",
+      "product": "dots",
+      "url": "https://x.com/ChatGPT/status/2130424188087533570",
+      "author": "ChatGPT",
+      "authorName": "ChatGPT",
+      "text": "You’ve got dotmail! Your dot can now have its own email address.\n\nEmail it a task, forward it a message, or cc it on a thread, and your dot can do the work and reply from its own email.\n\nRolling out today for Pro and Business users, and in preview for Enterprise. To get started, just ask your dot to set it up or click on your dot’s profile on web or desktop.\n\nComing soon to Plus users 👀",
+      "postedAt": "2026-12-08T22:08:02.000Z",
+      "metrics": {
+        "replies": 289,
+        "reposts": 399,
+        "likes": 4373,
+        "views": 430816
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2130403096794677741",
+      "product": "grok",
+      "url": "https://x.com/thegritzo/status/2130403096794677741",
+      "author": "thegritzo",
+      "authorName": "Nur",
+      "text": "everyone on X is talking about \"Grok Bots.\"\n\nso I put everything in one place: what it is, what it costs, the free Builders program most people missed, and 5 real setups creators are using.\n\nread it before you set up your first bot 👇 https://t.co/GexSUu6pfA",
+      "postedAt": "2026-12-08T20:44:13.000Z",
+      "metrics": {
+        "replies": 21,
+        "reposts": 0,
+        "likes": 15,
+        "views": 191
+      },
+      "topic": "pricing"
+    },
+    {
+      "id": "2130383041503560133",
+      "product": "grok",
+      "url": "https://x.com/kiaraplds/status/2130383041503560133",
+      "author": "kiaraplds",
+      "authorName": "Kiara",
+      "text": "New to Grok Bot? I wrote a guide that walks through the basics: how to get set up and what the terms mean.\n\nIn the Q&A, I answer your questions, including how to keep your usage low.\n\nHappy Botting 🚀 https://t.co/Sx6J3Toyhr",
+      "postedAt": "2026-12-08T19:24:32.000Z",
+      "metrics": {
+        "replies": 15,
+        "reposts": 8,
+        "likes": 126,
+        "views": 5827
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2130342713832669537",
+      "product": "muse",
+      "url": "https://x.com/Muse/status/2130342713832669537",
+      "author": "Muse",
+      "authorName": "Muse",
+      "text": "@DoorDash and @Grubhub are now on Muse 🍽️\n\nyou’ve made enough decisions today. let Muse help with your dinner cravings, all based on your favorites and your schedule. https://t.co/6Uj0QP70Lj",
+      "postedAt": "2026-12-08T16:44:17.000Z",
+      "metrics": {
+        "replies": 39,
+        "reposts": 24,
+        "likes": 362,
+        "views": 14228
+      },
+      "topic": "partnership"
+    },
+    {
+      "id": "2130316470185812001",
+      "product": "muse",
+      "url": "https://x.com/Muse/status/2130316470185812001",
+      "author": "Muse",
+      "authorName": "Muse",
+      "text": "A little extra cash deserves a little extra time. \n\nShop with Muse and get $25 back on your first eligible purchase over $100 using @Link, built by Stripe, or Shop Pay from @shopify.\n\nAfter your purchase, you’ll get an email with a link. Follow it to claim your $25 back. https://t.co/XPfe2lLQhV",
+      "postedAt": "2026-12-08T15:00:00.000Z",
+      "metrics": {
+        "replies": 45,
+        "reposts": 13,
+        "likes": 444,
+        "views": 36444
+      },
+      "topic": "partnership"
+    },
+    {
+      "id": "2130228472098271559",
+      "product": "spark",
+      "url": "https://x.com/BullRush__/status/2130228472098271559",
+      "author": "BullRush__",
+      "authorName": "BullRush",
+      "text": "Morgan Stanley's 2027 outlook ranks four leading consumer AI agents (lower is better):\n\n→ Google's Tasks in Gemini: 1.8\n→ Meta's Muse: 2.4\n→ OpenAI's Dots: 2.8\n→ Apple's Siri: 3.0\n\nGemini leads in cross-app execution and multimodal assistance, Muse in commerce, Dots in https://t.co/ddK69vUynC",
+      "postedAt": "2026-12-08T09:10:20.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 7,
+        "likes": 35,
+        "views": 25661
+      },
+      "topic": "reviews"
+    },
     {
       "id": "2130209605334839755",
       "product": "dots",
@@ -130,6 +242,22 @@
       "topic": "partnership"
     },
     {
+      "id": "2130102026449322049",
+      "product": "muse",
+      "url": "https://x.com/AlexFinn/status/2130102026449322049",
+      "author": "AlexFinn",
+      "authorName": "Alex Finn",
+      "text": "I got the Meta Muse Charm a week ago and I actually think it's awesome\n\nBeing able to shout commands at my cartoon zombie has been a blast and improved my productivity a ton\n\nIn this video I cover what the Meta Muse Charm is, how it works, and why it's cooler than any AI app: https://t.co/umYaM2GWZc",
+      "postedAt": "2026-12-08T00:47:53.000Z",
+      "metrics": {
+        "replies": 51,
+        "reposts": 15,
+        "likes": 295,
+        "views": 37416
+      },
+      "topic": "reviews"
+    },
+    {
       "id": "2130084782151524401",
       "product": "dots",
       "url": "https://x.com/runes_leo/status/2130084782151524401",
@@ -238,6 +366,22 @@
         "reposts": 41,
         "likes": 1068,
         "views": 68309
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2129970816309739941",
+      "product": "muse",
+      "url": "https://x.com/Muse/status/2129970816309739941",
+      "author": "Muse",
+      "authorName": "Muse",
+      "text": "Meet Charm. The most delightful way to use your Muse. More personality on your keychain. Less on your to-do list. Now available on https://t.co/NKv64w1muL https://t.co/qtxHImxwnO",
+      "postedAt": "2026-12-07T16:06:30.000Z",
+      "metrics": {
+        "replies": 138,
+        "reposts": 136,
+        "likes": 1944,
+        "views": 360741
       },
       "topic": "launch"
     },
@@ -2180,144 +2324,6 @@
         "views": 74
       },
       "topic": "pricing"
-    },
-    {
-      "id": "2127718680033468611",
-      "product": "grok",
-      "url": "https://x.com/leon_mindhack/status/2127718680033468611",
-      "author": "leon_mindhack",
-      "authorName": "かわの｜在宅セールス会社経営",
-      "text": "META広告運用では、\n複数のAIを使いながら運用中。\n\n動画クリエイティブ編集→claude\nLP台本→grok bot\nLPデザイン→chat GPT\nLPのサーバー管理→grok bot\nLINE動線設計→grok bot\nLINEハーネス構築→grok bot\n動画視聴ページ作成→grok bot\nVSL動画編集→claude\n申し込みフォーム作成→grok bot",
-      "postedAt": "2026-12-01T10:57:19.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 338
-      }
-    },
-    {
-      "id": "2127703105668092084",
-      "product": "dots",
-      "url": "https://x.com/_unfoquito/status/2127703105668092084",
-      "author": "_unfoquito",
-      "authorName": "luz",
-      "text": "@montonenico imo, dots by openai still wins. pretty clean, incredibly proactive if well-connected to your tools (and actually useful). they kinda rock in consumer oriented things",
-      "postedAt": "2026-12-01T09:55:25.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 96
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2127673302617645480",
-      "product": "spark",
-      "url": "https://x.com/OnyxBuilds_666/status/2127673302617645480",
-      "author": "OnyxBuilds_666",
-      "authorName": "onyx the cat",
-      "text": "@ANM1722501 grok bot， gemini spark，指纹浏览器😎",
-      "postedAt": "2026-12-01T07:57:00.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 2,
-        "views": 77
-      }
-    },
-    {
-      "id": "2127670396291817647",
-      "product": "spark",
-      "url": "https://x.com/Scailara_SI/status/2127670396291817647",
-      "author": "Scailara_SI",
-      "authorName": "Stefko🇪🇺🪐",
-      "text": "@DevAndrej01 Bei Gemini Spark auf dem Mac: Arbeitet der Agent wirklich in den lokalen Dateien, oder liegt eine Kopie in der Cloud?",
-      "postedAt": "2026-12-01T07:45:27.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 4
-      }
-    },
-    {
-      "id": "2127660302762148053",
-      "product": "grok",
-      "url": "https://x.com/Terie_AI/status/2127660302762148053",
-      "author": "Terie_AI",
-      "authorName": "Teresa (Teri)",
-      "text": "\"Grok agent mode\" isn't a real feature. The real one is Grok Bot, and it actually clicks the buttons for you.\n\nI wrote the full guide: what it is, who gets it, setup in 6 steps, 5 copy-paste prompts, and the honest limits.\n\nWhat job would you hand it first? https://t.co/ePzGe03BcW",
-      "postedAt": "2026-12-01T07:05:20.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 19
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2127660000742957318",
-      "product": "grok",
-      "url": "https://x.com/Terie_AI/status/2127660000742957318",
-      "author": "Terie_AI",
-      "authorName": "Teresa (Teri)",
-      "text": "https://t.co/BT8atsdHMp",
-      "postedAt": "2026-12-01T07:04:08.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 164
-      }
-    },
-    {
-      "id": "2127658852984541604",
-      "product": "spark",
-      "url": "https://x.com/DevAndrej01/status/2127658852984541604",
-      "author": "DevAndrej01",
-      "authorName": "Andrej 🇩🇪",
-      "text": "Google hat Gemini Spark für die Mac-App gestartet. Laut MacRumors automatisiert der Agent Aufgaben mit lokalen Dateien und Desktop-Abläufen, statt nur Fragen zu beantworten. Quelle: MacRumors (über PulseTech)\nhttps://t.co/TwRbvI7wAf",
-      "postedAt": "2026-12-01T06:59:35.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 17
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2127653466722234812",
-      "product": "muse",
-      "url": "https://x.com/Nehak5o5/status/2127653466722234812",
-      "author": "Nehak5o5",
-      "authorName": "Neha",
-      "text": "Which upcoming AI model are you excited about?\n\nOpenAI GPT-7\nClaude opus 5.6\nGoogle Gemini 4\nXAI grok 4.8\nMeta muse spark 1.4",
-      "postedAt": "2026-12-01T06:38:11.000Z",
-      "metrics": {
-        "replies": 10,
-        "reposts": 1,
-        "likes": 14,
-        "views": 655
-      }
-    },
-    {
-      "id": "2127646933703643281",
-      "product": "spark",
-      "url": "https://x.com/brazCS2/status/2127646933703643281",
-      "author": "brazCS2",
-      "authorName": "braz 🇺🇸",
-      "text": "@NotSonnyFaz use gemini spark its way better &amp; the models are smarter\n\nfor half the cost as well",
-      "postedAt": "2026-12-01T06:12:13.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 261
-      }
     }
   ]
 }
