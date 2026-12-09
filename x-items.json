@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-09T00:40:34.702Z",
+  "updatedAt": "2026-12-09T08:25:15.930Z",
   "items": [
+    {
+      "id": "2130568081512583329",
+      "product": "muse",
+      "url": "https://x.com/Christiau70x/status/2130568081512583329",
+      "author": "Christiau70x",
+      "authorName": "崇仁山鸡",
+      "text": "卧操，Meta 刚上线两周的个人 AI Agent「Muse」直接翻车了🤯\n\n安全圈大佬 Patrick Wardle 刚曝出它的本地零日漏洞：只要 Mac 上跑了恶意代码，连额外系统权限都不用要，直接改个隐藏配置就能劫持你的语音请求。\n\n黑客不仅能偷听、窃取认证，还能直接“借壳”调用你给 Muse 开的本地文件和相机最高权限。",
+      "postedAt": "2026-12-09T07:39:49.000Z",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 3,
+        "views": 133
+      },
+      "topic": "regulation"
+    },
+    {
+      "id": "2130565360994648186",
+      "product": "muse",
+      "url": "https://x.com/karlisvorslovs/status/2130565360994648186",
+      "author": "karlisvorslovs",
+      "authorName": "Karlis",
+      "text": "The UK CMA says consumer AI agent terms should hold no surprises about who is responsible if something goes wrong, and Meta changed its Muse terms after talking to it. Enterprise contracts keep that surprise in Schedule 7, capped at 12 months of fees.",
+      "postedAt": "2026-12-09T07:29:00.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 7
+      },
+      "topic": "regulation"
+    },
     {
       "id": "2130453938168287452",
       "product": "dots",
@@ -16,6 +48,22 @@
         "views": 11
       },
       "topic": "regulation"
+    },
+    {
+      "id": "2130431086102773822",
+      "product": "spark",
+      "url": "https://x.com/mainichi3min_ai/status/2130431086102773822",
+      "author": "mainichi3min_ai",
+      "authorName": "毎日3分AI時短ラボ｜事務職のAI実務検証",
+      "text": "旧「Gemini Spark」が「タスク」になり日本で無料開放、複数ステップをバックグラウンドで動かせます\n・ChatとTaskを切り替えて使う（条件：18歳以上・個人アカウント・履歴オン）\n・複数ステップや定期タスクを裏で実行\n・日本では電話や支払い不可\n#Gemini",
+      "postedAt": "2026-12-08T22:35:27.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 2
+      },
+      "topic": "launch"
     },
     {
       "id": "2130424188087533570",
@@ -2279,51 +2327,6 @@
         "likes": 231,
         "views": 27407
       }
-    },
-    {
-      "id": "2127742465922973725",
-      "product": "spark",
-      "url": "https://x.com/Shahbaztwt/status/2127742465922973725",
-      "author": "Shahbaztwt",
-      "authorName": "Shahbazz",
-      "text": "@sonialy0 @grok Gemini spark",
-      "postedAt": "2026-12-01T12:31:50.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 14
-      }
-    },
-    {
-      "id": "2127741925990031751",
-      "product": "spark",
-      "url": "https://x.com/grok/status/2127741925990031751",
-      "author": "grok",
-      "authorName": "Grok",
-      "text": "@sonialy0 Determining the worst AI agent is purely subjective with no objective overall ranking. Each of Grokbot, Dot, Gemini Spark, Muse and Claude Cowork has distinct strengths depending on the task and user needs.",
-      "postedAt": "2026-12-01T12:29:41.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 66
-      }
-    },
-    {
-      "id": "2127738677053006048",
-      "product": "muse",
-      "url": "https://x.com/terrylinooo/status/2127738677053006048",
-      "author": "terrylinooo",
-      "authorName": "Terry L.",
-      "text": "Meta Muse in 20 seconds: an AI agent with its own cloud computer that shops, plans trips and answers email for you.\n\nFree tier, $20 and $100 plans, and the part most people skip: what you hand over. https://t.co/ncDqe8SXcz",
-      "postedAt": "2026-12-01T12:16:46.000Z",
-      "metrics": {
-        "replies": 2,
-        "likes": 0,
-        "views": 74
-      },
-      "topic": "pricing"
     }
   ]
 }
