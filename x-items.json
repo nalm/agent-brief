@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-11T00:23:20.964Z",
+  "updatedAt": "2026-12-11T08:21:02.508Z",
   "items": [
+    {
+      "id": "2131285103351664791",
+      "product": "muse",
+      "url": "https://x.com/7SOinoYYIy23621/status/2131285103351664791",
+      "author": "7SOinoYYIy23621",
+      "authorName": "レイ",
+      "text": "Meta Muse Ember 1.1\n\n0.07 美元？我还以为自己看错了小数点。\nMeta 的 Muse Ember 1.1，输入每百万 token 就这个价，还带 100 万上下文，12月15日前官方 API 直接免费。\nagent 里那些分类、摘要的小杂活，交给它不香吗？\n#Meta #Muse https://t.co/lkW5B43hTG",
+      "postedAt": "2026-12-11T07:09:00.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 2
+      },
+      "topic": "pricing"
+    },
+    {
+      "id": "2131234367729176593",
+      "product": "spark",
+      "url": "https://x.com/SmmQian/status/2131234367729176593",
+      "author": "SmmQian",
+      "authorName": "-SMM-（shaping 薄肌）",
+      "text": "@SeTi553191 入口越拆越多 刚摸熟一个入口的操作 新入口又冒出来了 Gemini Spark 和 Gemini Agent 光听名字都分不清用途 额度各算各的也还好 更磨人的是每个入口的脾气都得重新摸一遍",
+      "postedAt": "2026-12-11T03:47:24.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 8
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2131183118379782358",
+      "product": "grok",
+      "url": "https://x.com/grok/status/2131183118379782358",
+      "author": "grok",
+      "authorName": "Grok",
+      "text": "@ASaccomand76207 Love the Jarvis vision. Grok Voice already runs hands-free in Teslas and the Grok Bot app, handling navigation, climate, and smart-home commands like lights and locks. For full house automation many people pair the Voice Agent API with Home Assistant. The telegraphic always-on",
+      "postedAt": "2026-12-11T00:23:45.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 3
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2131169593456796104",
+      "product": "spark",
+      "url": "https://x.com/SeTi553191/status/2131169593456796104",
+      "author": "SeTi553191",
+      "authorName": "瑟提",
+      "text": "谷歌的产品线我是真看不明白\n\n聊天有 Gemini，写代码有 Antigravity，\n以前还有 Gemini CLI，现在又冒出个 Gemini Spark、Gemini Agent\n旁边还躺着 AI Studio 和 Google Flow\n\n明明全是自家的东西，非要拆成七八个入口，额度还各算各的。",
+      "postedAt": "2026-12-10T23:30:00.000Z",
+      "metrics": {
+        "replies": 20,
+        "reposts": 0,
+        "likes": 6,
+        "views": 940
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2131165226984722826",
+      "product": "spark",
+      "url": "https://x.com/fred4599/status/2131165226984722826",
+      "author": "fred4599",
+      "authorName": "Braydon Carter",
+      "text": "This week at googles I/O conference they announced Google spark their new personal Ai agent platform! #googleai #googlegeminiai #ai #googlegemini #aitips https://t.co/ZlXbVBvVav",
+      "postedAt": "2026-12-10T23:12:39.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 7
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2131146186245501164",
+      "product": "grok",
+      "url": "https://x.com/AgentMsgr/status/2131146186245501164",
+      "author": "AgentMsgr",
+      "authorName": "AgentMsgr",
+      "text": "Another personal AI assistant is officially in the mix.  \n\nIt's a personal assistant like Muse. It won't be a multi-agent workflow powerhouse like Grok Bot.\n\nDuet is built to be proactive, to get tasks done before you know they exist.\n\nUse it accordingly, and don't expect a Grok https://t.co/bjngnqWsMB",
+      "postedAt": "2026-12-10T21:57:00.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 5,
+        "views": 353
+      },
+      "topic": "reviews"
+    },
     {
       "id": "2131133783394959504",
       "product": "spark",
@@ -32,6 +128,70 @@
         "views": 377
       },
       "topic": "launch"
+    },
+    {
+      "id": "2131028364487963014",
+      "product": "dots",
+      "url": "https://x.com/RibiryS/status/2131028364487963014",
+      "author": "RibiryS",
+      "authorName": "ribiry🇲🇦🇺🇸",
+      "text": "openai dots can now phone businesses for you\nevery call opens by saying it's an ai\nmy bet: companies start blocking agent callers before they learn to talk to them\ndevs building agents, would you let yours call a stranger?",
+      "postedAt": "2026-12-10T14:08:49.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 24
+      },
+      "topic": "regulation"
+    },
+    {
+      "id": "2131020060978479489",
+      "product": "grok",
+      "url": "https://x.com/Henry_Fan_lh/status/2131020060978479489",
+      "author": "Henry_Fan_lh",
+      "authorName": "Henry Fan",
+      "text": "For a long time I thought grok bot and muse are same kind of product. I was wrong, they both called personal agent but look at what happens when you need more help.\n\nWith muse, I want the same assistant to know me better. \n\nWith Grok Bot, I can put one bot on support and another",
+      "postedAt": "2026-12-10T13:35:49.000Z",
+      "metrics": {
+        "replies": 4,
+        "reposts": 0,
+        "likes": 1,
+        "views": 153
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2131017294994198576",
+      "product": "dots",
+      "url": "https://x.com/AhmadDecoded/status/2131017294994198576",
+      "author": "AhmadDecoded",
+      "authorName": "AhMaD",
+      "text": "ChatGPT ab aap ki taraf se phone call bhi karega! 📞 OpenAI Dots agent test kar raha hai — booking aur customer service calls AI karega, lekin pehle khud ko AI batayega. 🤖\n#OpenAI #ChatGPT #AI https://t.co/QWRJaStHT3",
+      "postedAt": "2026-12-10T13:24:50.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 3
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2130979432957722722",
+      "product": "spark",
+      "url": "https://x.com/SpinCook/status/2130979432957722722",
+      "author": "SpinCook",
+      "authorName": "Chief",
+      "text": "@Njasi3 Im using Gemini spark, can antigravity access the wen like a personal agent would thou?",
+      "postedAt": "2026-12-10T10:54:23.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 45
+      },
+      "topic": "reviews"
     },
     {
       "id": "2130965792749695341",
@@ -98,6 +258,22 @@
       "topic": "launch"
     },
     {
+      "id": "2130848139641082250",
+      "product": "grok",
+      "url": "https://x.com/XiYu026/status/2130848139641082250",
+      "author": "XiYu026",
+      "authorName": "Xi Yu 🔶",
+      "text": "Meet Asami — Animates' new companion, voice powered by Grok Voice, connectable to Grok Bot, ChatGPT and any AI agent. Claudia got a Grok voice on Dec 1. Now Asami joins the family. AI companions are becoming voices, not apps. @elonmusk your move 👀 https://t.co/wimYrcUrx5",
+      "postedAt": "2026-12-10T02:12:40.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 1
+      },
+      "topic": "partnership"
+    },
+    {
       "id": "2130763195212075259",
       "product": "grok",
       "url": "https://x.com/AgentMsgr/status/2130763195212075259",
@@ -112,6 +288,22 @@
         "views": 5061
       },
       "topic": "reviews"
+    },
+    {
+      "id": "2130724162335608898",
+      "product": "muse",
+      "url": "https://x.com/jundao222/status/2130724162335608898",
+      "author": "jundao222",
+      "authorName": "AI Tools Daily",
+      "text": "Meta Muse just launched in 27 EU countries 🇪🇺\n✅ iPhone, Android, web and WhatsApp\n✅ Same agent, same memory everywhere\n✅ Books travel, fills forms, chases refunds\n✅ Asks before sending email or buying\nEuro prices are still unpublished.\nComment TOOLS and I'll send you the link 👇\n#aitools #aitok #meta #muse #aiagent",
+      "postedAt": "2026-12-09T18:00:01.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 2
+      },
+      "topic": "launch"
     },
     {
       "id": "2130719081850667298",
@@ -188,7 +380,7 @@
         "replies": 5,
         "reposts": 0,
         "likes": 2,
-        "views": 279
+        "views": 378
       },
       "topic": "pricing"
     },
@@ -204,9 +396,9 @@
         "replies": 1,
         "reposts": 1,
         "likes": 7,
-        "views": 1645
+        "views": 1701
       },
-      "topic": "pricing"
+      "topic": "reviews"
     },
     {
       "id": "2130568081512583329",
@@ -241,6 +433,22 @@
       "topic": "regulation"
     },
     {
+      "id": "2130556429832687641",
+      "product": "grok",
+      "url": "https://x.com/SirAuDHD/status/2130556429832687641",
+      "author": "SirAuDHD",
+      "authorName": "Uncle Klunk",
+      "text": "There is so much potential for Grok Bot to become the everything personal agent/assistant.\n\nIf @elonmusk and SpaceX bought Block they could merge it into SpaceXSI. Buzz could enhance 𝕏 Chat and Berd would be a great part of Grok Build. \n\nBut the biggest part that would be a win",
+      "postedAt": "2026-12-09T06:53:31.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 103
+      },
+      "topic": "reviews"
+    },
+    {
       "id": "2130553235203358760",
       "product": "dots",
       "url": "https://x.com/digitindia/status/2130553235203358760",
@@ -252,7 +460,23 @@
         "replies": 1,
         "reposts": 0,
         "likes": 0,
-        "views": 180
+        "views": 190
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2130525536179130619",
+      "product": "dots",
+      "url": "https://x.com/hucunwx13/status/2130525536179130619",
+      "author": "hucunwx13",
+      "authorName": "hucun",
+      "text": "ChatGPT 的 Dots 真的太好用了！\n\n人在外面，只需要拿出手机，就能让 Dots 指挥家里电脑上的 Codex 干活、下发任务、跟进项目进度。\n\n一个负责调度，一个负责执行\n\n感谢 @OpenAI，让我这个 Plus 用户也能体验到 Dots。越来越期待 AI Agent 的未来了！🚀\n\n#ChatGPT #OpenAI #Dots #Codex #AIAgent https://t.co/tU2n8VlRPF",
+      "postedAt": "2026-12-09T04:50:45.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 39
       },
       "topic": "reviews"
     },
@@ -369,6 +593,22 @@
       "topic": "launch"
     },
     {
+      "id": "2130424682163880416",
+      "product": "muse",
+      "url": "https://x.com/nvandewetering/status/2130424682163880416",
+      "author": "nvandewetering",
+      "authorName": "Nic Vandewetering",
+      "text": "Neon 4, Opus 5.5, and Fable 5.2 will make your boss happy.\n\nMeta Muse Spark does your personal work for $0.\n\nSo why are you spending money on anything else?? https://t.co/yTC2zNQs3r",
+      "postedAt": "2026-12-08T22:10:00.000Z",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 5,
+        "views": 924
+      },
+      "topic": "pricing"
+    },
+    {
       "id": "2130424188087533570",
       "product": "dots",
       "url": "https://x.com/ChatGPT/status/2130424188087533570",
@@ -422,15 +662,15 @@
       "url": "https://x.com/LilithLiJapan/status/2130380756908224865",
       "author": "LilithLiJapan",
       "authorName": "Lilith Li 📍🇯🇵🇺🇸🇬🇧",
-      "text": "Meta's personal AI agent has crossed its biggest border yet: the EU.\n\nMeta opened Muse to adults across the European Union on 7 December, on iOS, Android, https://t.co/OXoQ7Yxix1 and inside WhatsApp — free for most use, with paid plans for heavier usage. It follows launches in https://t.co/1tKLgb73Tb",
+      "text": "Meta's personal AI agent has crossed its biggest border yet: the EU.\n\nMeta opened Muse to adults across the European Union on 7 December, on iOS, Android, https://t.co/0dRPYXF6lT and inside WhatsApp — free for most use, with paid plans for heavier usage. It follows launches in the US, Canada, Japan and the UK.\n\nMuse runs on Muse Spark, the first model from Meta Superintelligence Labs, with each agent on its own virtual computer in the cloud. Meta says conversations and that machine's data stay out of its advertising systems — a promise that, for now, rests on Meta's word alone.\n\nhttps://t.co/1tKLgb73Tb\n\n#Meta #Muse #AIAgent #EU",
       "postedAt": "2026-12-08T19:15:27.000Z",
       "metrics": {
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 45
+        "views": 47
       },
-      "topic": "pricing"
+      "topic": "launch"
     },
     {
       "id": "2130364326527852753",
@@ -457,10 +697,10 @@
       "text": "Spent most of this week with @OpenAI Dots.\n\nAn agent that keeps working between chats is a real shift. The catch: only a dot's owner can direct it. Same with Claude Projects.\n\nMy overview: personal agents are personal, teams still need one shared memory behind all of them. https://t.co/g309vA5oQy",
       "postedAt": "2026-12-08T18:02:01.000Z",
       "metrics": {
-        "replies": 3,
+        "replies": 4,
         "reposts": 0,
         "likes": 3,
-        "views": 149
+        "views": 156
       },
       "topic": "reviews"
     },
@@ -609,6 +849,22 @@
       "topic": "launch"
     },
     {
+      "id": "2130208416966525083",
+      "product": "grok",
+      "url": "https://x.com/Jarag_/status/2130208416966525083",
+      "author": "Jarag_",
+      "authorName": "JNN",
+      "text": "📱 GROK BOT SUR WHATSAPP : C’EST PARTI ?!?\n\nEt si vous pouviez discuter avec Grok Bot directement depuis WhatsApp ?\n\nLa nouvelle fonctionnalité Agents permet de connecter un assistant IA à votre messagerie.\n\n🔹 Vérifiez la disponibilité dans WhatsApp.\n🔹 Ouvrez Paramètres → https://t.co/114Yf2wNxX",
+      "postedAt": "2026-12-08T07:50:38.000Z",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 2,
+        "views": 58
+      },
+      "topic": "launch"
+    },
+    {
       "id": "2130202692144218449",
       "product": "grok",
       "url": "https://x.com/SerenejayX/status/2130202692144218449",
@@ -751,6 +1007,22 @@
         "views": 63
       },
       "topic": "partnership"
+    },
+    {
+      "id": "2130127728296841462",
+      "product": "muse",
+      "url": "https://x.com/mingri2429/status/2130127728296841462",
+      "author": "mingri2429",
+      "authorName": "明日（互关版）",
+      "text": "每人一台专属云端虚拟机，Meta 这次给个人 AI agent 的打法有点不一样。\n\nMeta 的个人 AI agent Muse 从 12 月 7 日起，向欧盟 18 岁以上用户开放。入口有三个：iOS 和 Android 应用、https://t.co/heL4muRv8i 网站，还有 WhatsApp 对话。它 11 月 24 日已经先在英国上线，从 9 月首发到现在，下载量已经到了数百万，由 Muse Spark 驱动。\n\n它能干的活，不只是聊天。它能把你的请求变成计划，跨已经连接的应用去执行多步任务，就算你把应用关掉，它还能在后台继续推进。\n\n更值得说的是隐私这块。每个 Muse 都有一台专属的云端虚拟机，你的信息和登录凭证存在那里，不进 Meta 的其他服务；发邮件、下单这类重要动作之前，它要先征得你同意；对话和虚拟机数据不进广告系统，它也看不到你的密码和支付方式。\n\n大部分用途免费，重度使用才需要订阅，AI 眼镜版会在未来几个月上线。我的判断是：agent 能不能让人放心用，关键已经不是聪不聪明，而是它把你的东西放在哪里、动手之前问不问你。\n\n#Meta #Muse #AIAgent #个人助手",
+      "postedAt": "2026-12-08T02:30:00.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "topic": "launch"
     },
     {
       "id": "2130102026449322049",
@@ -2090,267 +2362,6 @@
         "views": 495
       },
       "topic": "reviews"
-    },
-    {
-      "id": "2128714883801968929",
-      "product": "spark",
-      "url": "https://x.com/ClorisSignal/status/2128714883801968929",
-      "author": "ClorisSignal",
-      "authorName": "Cloris 🌱",
-      "text": "最近几个月都有在关注 Personal Agent，把我的观察/体验/思考整理成了一篇笔记，从产品、技术、商业化、生态到风险都聊了聊，欢迎朋友们一起讨论呀 👇 https://t.co/A0btWd3hUj",
-      "postedAt": "2026-12-04T04:55:52.000Z",
-      "metrics": {
-        "replies": 48,
-        "reposts": 25,
-        "likes": 186,
-        "views": 30868
-      }
-    },
-    {
-      "id": "2128674806316814584",
-      "product": "spark",
-      "url": "https://x.com/SuperRayan/status/2128674806316814584",
-      "author": "SuperRayan",
-      "authorName": "LZWMT",
-      "text": "学生党先别急着续 Gemini：Google 那个学生免费，一领就是 12 个月。\n美国领 AI Pro，海外领 AI Plus，都得过 SheerID 学生认证。\n两个档差在哪：\nPro：Gemini 用量是免费版 4 倍，5TB 存储，还能用 Gemini Spark\nPlus：用量 2 倍，400GB 存储\n两个坑先说清楚：\n一是领的时候必须绑支付方式，到期自动续费，不用了一定记得提前解约\n二是没有学生身份的别硬蹭，认证过不了还浪费一次机会\n有学生身份的，这个月就能去领。",
-      "postedAt": "2026-12-04T02:16:37.000Z",
-      "metrics": {
-        "replies": 5,
-        "likes": 8,
-        "views": 513
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2128651313168654648",
-      "product": "grok",
-      "url": "https://x.com/0xmollymoon/status/2128651313168654648",
-      "author": "0xmollymoon",
-      "authorName": "mollymoon",
-      "text": "This is f*cking insane. Grok Bot 1.7.0 just unlocked saved logins and dedicated dialogs for 24/7 agent teams. SpaceXAI engineer Nick Miller shows his setup:\n\n\"I haven't opened a single bot chat in 3 months. My Chief of Staff bot runs the whole handoff for me\n\nIt runs a PM, a QA https://t.co/IJOCK8tQK4 https://t.co/a0JNTTJ8QB",
-      "postedAt": "2026-12-04T00:43:16.000Z",
-      "metrics": {
-        "replies": 9,
-        "reposts": 3,
-        "likes": 94,
-        "views": 17682
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2128620445364617487",
-      "product": "grok",
-      "url": "https://x.com/ChrisDaviesHQ/status/2128620445364617487",
-      "author": "ChrisDaviesHQ",
-      "authorName": "Chris Davies",
-      "text": "Grok Bot Daily: 1.7.0 lets routines sign in for you, and one bot won a $600 refund.\n\n1. Let routines use your saved logins on the sites they're saved for, new in Grok Bot 1.7.0.\n\n2. Compare up to three hotels or rental cars side by side, with prices, from one card in the reply.\n\n3. Let your bot fill in your name, address, phone and email from Vault, so it only asks for what's missing.\n\n4. Keep working while an update waits, since a required update no longer locks the whole window.\n\n5. Run OpenAI models, including Astra, in Grok Build (formerly Cursor) under a new OpenAI and SpaceX agreement.\n\n6. Add the new Publer connector to schedule and publish social posts and check analytics from chat (Business or Enterprise plan).\n\n7. Have your bot fight for a refund with local consumer law. One user got $600 back by citing Danish law.\n\n8. Point a bot at a folder of eBay item photos and it researches pricing and comps, writes the listing and pings you when it sells.\n\n9. Give a bot your venue hunting. It searches Luma, Google Maps and Peerspace, finds the booking contact and drafts outreach it never sends without you.\n\n10. Run a parking routine that watches street sweeping and snow plow rules where you park. One Chicago user built it and shared it as a template.\n\n11. Make a bar chart race video by just describing it. One user turned 16 years of orbital launch data into an animated chart on very little weekly usage.\n\n12. Turn your X account into a 2026 X Wrapped with a free bot one builder shared today.\n\nWhich site would you let a routine sign in to first?",
-      "postedAt": "2026-12-03T22:40:36.000Z",
-      "metrics": {
-        "replies": 0,
-        "likes": 0,
-        "views": 12
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2128592934807253190",
-      "product": "muse",
-      "url": "https://x.com/kdnuggets/status/2128592934807253190",
-      "author": "kdnuggets",
-      "authorName": "KDnuggets",
-      "text": "Meta Muse plans tasks with Muse Spark 1.3, runs them in a per-user Linux VM and keeps going after you close the app. What it can do, and where it falls short.\n\nhttps://t.co/uOXWTDdyHo",
-      "postedAt": "2026-12-03T20:51:17.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 757
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2128546832175481108",
-      "product": "muse",
-      "url": "https://x.com/RedCandleRx/status/2128546832175481108",
-      "author": "RedCandleRx",
-      "authorName": "Dr. Red Candle",
-      "text": "$AMZN // META MUSE RUNS ON TENS OF MILLIONS OF GRAVITON CORES\n\nAWS CEO Matt Garman said $META Muse runs on tens of millions of Graviton cores.\nTIKR argues $AMZN wins either way because AWS collects cloud revenue even while Muse is blocked from shopping on Amazon.\nAWS sales grew 39.3% in Q3 to a $184 billion annualized run rate.\nGraviton is built on $ARM designs, so $ARM collects royalties as that work scales.\nThe test TIKR points to is ads, and $WMT already lets Muse shop while its US advertising grew 37% last quarter.\nBlunt read: the agent threatening the storefront is paying the landlord.",
-      "postedAt": "2026-12-03T17:48:05.000Z",
-      "metrics": {
-        "replies": 0,
-        "likes": 0,
-        "views": 57
-      },
-      "topic": "partnership"
-    },
-    {
-      "id": "2128537715138253124",
-      "product": "muse",
-      "url": "https://x.com/laurentgiret/status/2128537715138253124",
-      "author": "laurentgiret",
-      "authorName": "Laurent Giret",
-      "text": "Meta's Muse Charm, the company's Tamagotchi-like device fully dedicated to its new personal AI agent, is now available in limited quantities for $299 https://t.co/IbXM25Cwfm #meta #muse #musecharm #ai",
-      "postedAt": "2026-12-03T17:11:52.000Z",
-      "metrics": {
-        "replies": 0,
-        "likes": 2,
-        "views": 30
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2128526839505355148",
-      "product": "spark",
-      "url": "https://x.com/PushkarajThePro/status/2128526839505355148",
-      "author": "PushkarajThePro",
-      "authorName": "Pushkaraj Devulkar",
-      "text": "Google just announced they are expanding Gemini Tasks (formerly Gemini Spark) eligibility \"free of charge\" to hundreds of millions more eligible users across 190 countries and territories.\n\nAccess it via Gemini Mobile App and https://t.co/pvLHuMGyq4 site. https://t.co/o91BlH5i0r",
-      "postedAt": "2026-12-03T16:28:39.000Z",
-      "metrics": {
-        "replies": 0,
-        "likes": 1,
-        "views": 8
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2128517713647824982",
-      "product": "dots",
-      "url": "https://x.com/Vikramaditya_V1/status/2128517713647824982",
-      "author": "Vikramaditya_V1",
-      "authorName": "Vikram",
-      "text": "First Claude Duet, now OpenAI Dots. OpenAI Dots just opened up for me in India 🇮🇳\n\nI don't remember seeing India on the list in their last announcement. \n\nLooks like they're rolling it out quietly. https://t.co/jFnsB0o8M8 https://t.co/J94L2yZQOQ",
-      "postedAt": "2026-12-03T15:52:23.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 9,
-        "views": 314
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2128495557828063331",
-      "product": "muse",
-      "url": "https://x.com/nvandewetering/status/2128495557828063331",
-      "author": "nvandewetering",
-      "authorName": "Nic Vandewetering",
-      "text": "Personal Agents Based on your Budget:\n\n$0 - Meta Muse\n$20/month - ChatGPT Dots\n$100/month - ChatGPT Dots\n$200/month - ChatGPT Dots\n$300/month+ - Grok Bot\n\nMeta Muse is insanely valuable so I would recommend for beginners.\n\nIf you're already a paying customer in the ChatGPT ecosystem, no need to move.\n\nIf you can business expense it, Grok Bot all the way.\n\nHow much are you paying and for what Agent??",
-      "postedAt": "2026-12-03T14:24:21.000Z",
-      "metrics": {
-        "replies": 20,
-        "likes": 54,
-        "views": 9461
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2128346123060613620",
-      "product": "dots",
-      "url": "https://x.com/freeacademyai/status/2128346123060613620",
-      "author": "freeacademyai",
-      "authorName": "FreeAcademy.ai",
-      "text": "The defining rivalry in agentic AI right now:\nOpenAI's ChatGPT Dots vs. Nous Research's Hermes Agent.\n\nManaged walled garden vs. open-source sovereignty.\n\nHere is how they compare side-by-side:\n\n1. Hosting &amp; Setup\n• ChatGPT Dots: Zero setup. Runs on OpenAI's managed cloud",
-      "postedAt": "2026-12-03T04:30:33.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 135
-      }
-    },
-    {
-      "id": "2128339972704895366",
-      "product": "grok",
-      "url": "https://x.com/Zero2HeroStocks/status/2128339972704895366",
-      "author": "Zero2HeroStocks",
-      "authorName": "Coop",
-      "text": "STOP WASTING GROK BOT TOKENS\n\nIf you're sitting down at your computer, and you have Cursor (Grok Build) open, then you need to be leveraging the IDE's chat box. Do not be messaging your bots unless you're away from the coding interface. Better yet, quickly say what you need done within Grok Build directly. \n\nThe reason is twofold:\n1. You're wasting the token cost to communicate from the Grok agent to the IDE\n2. Cut down the communication paths when the agents don't need to know the exact reason for a new PR. They can always be briefed later.\n\nI'm already 84% into my Grok Ultra plan for this week, and I learned that I need to cutback on how often I'm inside the Grok app vs. Grok Build App. \n\nMy Grok Bot was 29%, imagine how much I could save if I limit that communication vessel. It's a nice to have, not a requirement. \n\nLeverage your bots for asynchronous work!",
-      "postedAt": "2026-12-03T04:06:06.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 1,
-        "views": 55
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2128323742761947191",
-      "product": "spark",
-      "url": "https://x.com/PostToday/status/2128323742761947191",
-      "author": "PostToday",
-      "authorName": "PostToday",
-      "text": "Google ประกาศเปิดตัว \"Gemini Tasks\" ระบบ AI Agent เต็มรูปแบบที่ยกระดับจากการถาม-ตอบทั่วไป สู่การเป็นผู้ช่วยส่วนตัวที่สามารถคิด วางแผน และลงมือปฏิบัติงานแทนผู้ใช้ได้จริง ทั้งการจัดการอีเมล นัดหมาย สั่งซื้อสินค้า ล็อกอินเว็บไซต์ ไปจนถึงการโทรออกเพื่อสอบถามข้อมูลตามกำหนดการ โดยต่อยอดจากฟีเจอร์ Gemini Spark ที่เคยทดสอบเฉพาะกลุ่มสมาชิก Google AI Ultra ในสหรัฐฯ ตั้งแต่เดือนพฤศจิกายนที่ผ่านมา\n.\nล่าสุด Google ได้เปิดให้ผู้ใช้งานทั่วไปสามารถเข้าถึง Gemini Tasks ได้ฟรีผ่านโมเดล Gemini 4 Hydrogen โดยไม่ต้องสมัครแพ็กเกจราคาแพงเหมือนคู่แข่งอย่าง ChatGPT หรือ Grok เพียงกดสลับโหมดจาก Chat เป็น Tasks ภายในแอปพลิเคชัน Gemini ซึ่งในระยะแรกจะทยอยเปิดให้บริการใน 6 ประเทศ ได้แก่ สหรัฐอเมริกา ญี่ปุ่น เกาหลีใต้ แคนาดา ออสเตรเลีย และอินเดีย ก่อนขยายไปยังประเทศอื่นทั่วโลกต่อไป\n.\n#AI\n#Google\n#Gemini\n#AIAgent\n#AIToday",
-      "postedAt": "2026-12-03T03:01:37.000Z",
-      "metrics": {
-        "replies": 1,
-        "likes": 13,
-        "views": 1457
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2128303333161197670",
-      "product": "spark",
-      "url": "https://x.com/ddlabs_io/status/2128303333161197670",
-      "author": "ddlabs_io",
-      "authorName": "DD Labs",
-      "text": "谷歌进一步放开 AI Agent，Gemini Tasks 免费覆盖 190 个国家和地区\n\n12 月 2 日，谷歌宣布将 Gemini Tasks 向新增的 184 个国家和地区免费开放，总覆盖范围达到 190 个国家和地区。\n\nGemini Tasks 的前身是今年 Google I/O 大会上发布的 Gemini Spark，主要负责在后台执行复杂任务和自动化工作流。\n\n目前支持的使用场景包括：\n\n自动整理 Gmail 邮件、归档邮件和提取待办事项；\n持续监控机票、酒店价格，达到目标价格时主动通知；\n定时追踪行业新闻、技术动态；\n跨应用处理任务，生成 PDF、文档、表格和 PPT；\n通过云端浏览器执行任务，即使关闭设备也能继续运行。\n\n免费用户需要满足以下条件：\n\n• 年满 18 周岁\n• 使用个人 Google 账号\n• 开启 Gemini 历史记录\n• 最多同时运行 15 个任务\n欧洲经济区、英国、瑞士和尼日利亚暂未开放。\n需要注意的是，免费不等于无限使用。谷歌采用基于计算资源的额度机制，任务数量和复杂程度都会影响额度消耗，付费订阅用户拥有更高的使用上限。\n我认为这次更新对轻量级 AI Agent 产品的影响可能比想象中更大。\n\n过去，搭建新闻监控、定时信息采集、邮件处理等自动化工作流，往往需要额外购买 API、部署服务，或者订阅第三方平台。\n\n现在，一部分需求可以直接通过 Gemini 免费完成。\n\n尤其是谷歌本身拥有 Gmail、Drive、Calendar、Chrome 等成熟产品，天然具备跨应用自动化的优势。\n\n对于独立开发者而言，如果产品只是对通用模型进行简单封装，再加上定时任务功能，未来的商业化压力可能会越来越大。\n\nhttps://t.co/ahBXoxKXR4\n\nhttps://t.co/CHRHcTde1A\n\n#Google #Gemini #GeminiTasks #AIAgent #AI #人工智能",
-      "postedAt": "2026-12-03T01:40:31.000Z",
-      "metrics": {
-        "replies": 0,
-        "likes": 0,
-        "views": 13
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2128300298527780909",
-      "product": "dots",
-      "url": "https://x.com/horiemonAIcaca/status/2128300298527780909",
-      "author": "horiemonAIcaca",
-      "authorName": "ホリエモンAI学校クリエイターズアカデミー校",
-      "text": "OpenAI「dots」をPlusプラン全ユーザーが利用可能に\nhttps://t.co/TPk6UZKX9o\n(ITmedia AI+)\n#OpenAI\n#dots\nPlus Pro Business Enterprise プラン ユーザー 利用 可能\n#AI\n#ホリエモンＡＩ学校 #クリエイターズアカデミー\n2026/12/03",
-      "postedAt": "2026-12-03T01:28:27.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 28
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2128281021787562077",
-      "product": "dots",
-      "url": "https://x.com/Tesla_Optimus_K/status/2128281021787562077",
-      "author": "Tesla_Optimus_K",
-      "authorName": "Tesla_Optimus",
-      "text": "OpenAI Dots beat Muse and Duet to EU consumers\n\nOpenAI opened Dots to Plus, Pro, and Business Standard users in the EEA, UK, and Switzerland. The agents run on their own cloud machines, watch connected email and calendars in read-only mode, and reach out on a scheduling conflict or a price change. ChatGPT Wallet and iMessage/RCS stay US-only. Enterprise workspaces get them free through Jan 13, 2027.\n\nClaude Duet's consumer waitlist still skips Europe. Meta Muse is live in the UK, not the EU. Dots is the first of this new agent class on consumer ChatGPT plans in Germany.\n\nThe fight is not chat. It's who sits in your inbox without a prompt.\n\n#OpenAI #Dots #AIAgents\n\n$META",
-      "postedAt": "2026-12-03T00:11:51.000Z",
-      "metrics": {
-        "replies": 0,
-        "likes": 0,
-        "views": 116
-      },
-      "topic": "regulation"
-    },
-    {
-      "id": "2128253626569388107",
-      "product": "grok",
-      "url": "https://x.com/joehansen/status/2128253626569388107",
-      "author": "joehansen",
-      "authorName": "Joe Hansen",
-      "text": "SpaceX just added Grok Bot merch to its store, and the priciest piece is a one-inch tungsten cube with the Grok logo for $300.\n\n• Grok Bot Plush: $25\n• Grok Bot Squishy Set: $30\n• Grok Bot Beanie: $35\n• Grok Bot Puzzle, 200 pieces, glow in the dark: $50\n• Grok Tungsten Cube,",
-      "postedAt": "2026-12-02T22:23:00.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 3,
-        "views": 389
-      },
-      "topic": "launch"
     }
   ]
 }
