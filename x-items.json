@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-15T08:26:37.384Z",
+  "updatedAt": "2026-12-15T08:27:50.109Z",
   "items": [
+    {
+      "id": "2132754283682746789",
+      "product": "grok",
+      "url": "https://x.com/OJBK_Global/status/2132754283682746789",
+      "author": "OJBK_Global",
+      "authorName": "Lee桑",
+      "text": "@Eason__08 短期看還是軟件端 Muse和Grok Bot就是很好的例子 硬件端 豆包已經做了反面教材了 用戶隱私和App大廠之間的壁壘太厚了 阿里騰訊都有Ai生態 字節做智能體手機 但是這兩個支付平台和平台生態就是卡你脖子 你的實體智能體手機就沒有價值了 本身的模型能力也垃圾",
+      "postedAt": "2026-12-15T08:27:00.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 2
+      },
+      "topic": "reviews"
+    },
     {
       "id": "2132754110860652772",
       "product": "spark",
@@ -10,10 +26,10 @@
       "text": "三家都加快了产品速度，不知道用哪个了\n\nOpenAI 出了 Skydive，直接读取用户屏幕的实时画面，让用户说话来操作电脑，Windows 版本还没推出\n\nGemini Agent 在美国、加拿大、澳大利亚、韩国正式推出，用户的对话在一个连续线程里，能读写 Gmail、Drive、日历，经用户的确认后可以登录网站、用 Google Pay 购物（打电话和支付仅限美国），免费用户也能用\n\nClaude 上线了手机桌面小组件，用户可以用一句话去描述你想要的内容，Claude 会根据你需求去生成一个 iPhone、iPad 或安卓桌面小组件，已开放给 Pro、Max、Ultra 订阅用户",
       "postedAt": "2026-12-15T08:26:19.000Z",
       "metrics": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
-        "likes": 0,
-        "views": 0
+        "likes": 1,
+        "views": 92
       },
       "topic": "launch"
     },
@@ -32,6 +48,22 @@
         "views": 1
       },
       "topic": "pricing"
+    },
+    {
+      "id": "2132753847747776719",
+      "product": "grok",
+      "url": "https://x.com/warfield_pls/status/2132753847747776719",
+      "author": "warfield_pls",
+      "authorName": "Warfield",
+      "text": "@TTrimoreau Technically Grok bot doesn't allow you to automate posting itself, you still have to click",
+      "postedAt": "2026-12-15T08:25:16.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 4
+      },
+      "topic": "reviews"
     },
     {
       "id": "2132753575906263428",
@@ -125,7 +157,7 @@
         "replies": 2,
         "reposts": 0,
         "likes": 0,
-        "views": 13
+        "views": 16
       },
       "topic": "reviews"
     },
@@ -151,7 +183,7 @@
       "url": "https://x.com/Kazuko888/status/2132751725333299568",
       "author": "Kazuko888",
       "authorName": "国際占い師カズコ",
-      "text": "Fbを開くと、やたら、「Muse」を使ってみませんか？とポップアップが何度も出て来る。友達で使っている人のアイコンも表示される。\nAI版のたまごっちと思ってしまう。正直アナログ派の私にはピンとこない。\nMetaのAIエージェントで、タスクを代わりにやってくれるらしい。専用端末のMuse",
+      "text": "Fbを開くと、やたら、「Muse」を使ってみませんか？とポップアップが何度も出て来る。友達で使っている人のアイコンも表示される。\nAI版のたまごっちと思ってしまう。正直アナログ派の私にはピンとこない。\nMetaのAIエージェントで、タスクを代わりにやってくれるらしい。専用端末のMuse は可愛いが、サーバー障害で逆に代行されて変な配信されてしまいそう？\nオーストラリアに住む友人がwhat’s up?を利用してご主人に連絡を入れた２日後にメッセージが届いたと言っていた。サーバー障害だったそうだ。\nここ最近頻繁に起きているサーバー障害を見ていると、逆に自分から大事なデーターを流出してしまいそうです。\n複数のプラットフォームを利用している私はついていけそうにないからアナログでいいかな？\nダメですか？",
       "postedAt": "2026-12-15T08:16:50.000Z",
       "metrics": {
         "replies": 0,
@@ -199,7 +231,7 @@
       "url": "https://x.com/XXYYCC88/status/2132750514940981658",
       "author": "XXYYCC88",
       "authorName": "XXYY.cc 🔶 Crypto Alpha",
-      "text": "佛罗里达州向Meta发出传票，调查AI智能体Muse。\n\n佛州总检察长12月14日表示，已就Muse向Meta Platforms发出传票，原因是外界报道称Muse未获明确许可便访问用户短信；佛州加入其他州调查，蒙大拿州上月已牵头多州调查Muse收集未注册联系人信息。 https://t.co/3qK7Y8QK5m",
+      "text": "佛罗里达州向Meta发出传票，调查AI智能体Muse。\n\n佛州总检察长12月14日表示，已就Muse向Meta Platforms发出传票，原因是外界报道称Muse未获明确许可便访问用户短信；佛州加入其他州调查，蒙大拿州上月已牵头多州调查Muse收集未注册联系人信息。\n\nMeta回应称安全为首要事项、已做员工及红队测试。目前仍属取证阶段、未认定违规。但AI智能体读短信的许可问题，已经从产品争议变成州级调查。",
       "postedAt": "2026-12-15T08:12:02.000Z",
       "metrics": {
         "replies": 0,
@@ -221,7 +253,7 @@
         "replies": 1,
         "reposts": 0,
         "likes": 1,
-        "views": 21
+        "views": 22
       },
       "topic": "regulation"
     },
@@ -247,7 +279,7 @@
       "url": "https://x.com/thuctinh_01/status/2132749539689799901",
       "author": "thuctinh_01",
       "authorName": "Thức Tỉnh",
-      "text": "OpenAI’s Dots is actually crazy.\n\nWhenever you're working on a project, it automatically tracks related updates and pings you right away.\n\nWhile I was working on a university project, it monitored the site I'm building and alerted me that my class schedule had moved—with a direct https://t.co/fUFZNrm4d2",
+      "text": "OpenAI’s Dots is actually crazy.\n\nWhenever you're working on a project, it automatically tracks related updates and pings you right away.\n\nWhile I was working on a university project, it monitored the site I'm building and alerted me that my class schedule had moved—with a direct link to verify. Bro, this is nuts.\n\nIt also remembers context from regular chats. OpenAI finally integrated a true personal agent into the ChatGPT ecosystem—something Grok Bot still hasn't pulled off.\n\nOpenAI, gotta say—you've earned my respect.",
       "postedAt": "2026-12-15T08:08:09.000Z",
       "metrics": {
         "replies": 0,
@@ -269,7 +301,7 @@
         "replies": 1,
         "reposts": 0,
         "likes": 1,
-        "views": 53
+        "views": 55
       },
       "topic": "reviews"
     },
@@ -288,6 +320,22 @@
         "views": 8
       },
       "topic": "regulation"
+    },
+    {
+      "id": "2132747880809320759",
+      "product": "dots",
+      "url": "https://x.com/xiehengheng/status/2132747880809320759",
+      "author": "xiehengheng",
+      "authorName": "xiehengheng",
+      "text": "Google 推出全新 Gemini Agent！AI 助理進入主動服務時代\n\nGoogle 正式推出新一代個人 AI 助理 Gemini Agent，將人工智慧從傳統的問答工具，進一步轉型為能夠主動提醒、跨應用程式協作及自主執行任務的數位助理。\n\n全新 Gemini Agent 五大功能：\n\n01｜持續性對話\n透過獨立的 Agent 分頁，保留長期對話脈絡，使用者不必反覆建立新聊天室或重新交代任務背景。\n\n02｜個人化晨報與主動提醒\n整合 Gmail 與 Google Calendar，每天整理重要郵件、待辦事項及行程衝突，甚至主動提醒即將到期的帳單。\n\n03｜多任務背景執行\n使用者可同時交辦資料搜尋、商品比價、郵件撰寫及文件製作等工作，無須等待單一任務完成。\n\n04｜即時語音協作\n新版 Gemini Live 搭載 Gemini 4 Live 模型，支援超過 70 種語言及方言，即使結束語音通話，已交辦的任務仍可持續執行。\n\n05｜安全與權限管理\n背景網頁操作透過硬體隔離的雲端虛擬機器執行，傳送訊息及完成購買等重要操作仍須經過使用者核准。\n\n目前新版 Gemini Agent 率先於美國、加拿大、澳洲及韓國免費開放，支援網頁、Android、iOS、macOS 與 Windows，台灣尚未列入首波開放名單。Google 預計於 2027 年初擴展至更多國家。\n\n隨著 OpenAI Dots、Meta Muse 等個人 AI 助理陸續登場，科技巨頭的競爭正在從模型能力轉向個人化服務與自主執行能力。\n\n下一場 AI 戰爭，比的不再只是誰更聰明，而是誰能真正替使用者完成工作。\n\n#Google #Gemini #GeminiAgent #AIAgent #人工智慧 #AIMedia",
+      "postedAt": "2026-12-15T08:01:33.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 34
+      },
+      "topic": "launch"
     },
     {
       "id": "2132747492823646515",
@@ -338,12 +386,28 @@
       "topic": "reviews"
     },
     {
+      "id": "2132743398914228474",
+      "product": "dots",
+      "url": "https://x.com/michael_kove/status/2132743398914228474",
+      "author": "michael_kove",
+      "authorName": "𝗠𝗶𝗰𝗵𝗮𝗲𝗹 𝗞𝗼𝘃𝗲",
+      "text": "This is very smart thing OpenAI did. \n\nAfter trying to help casual computer users get GrokBot or Dots, and them experiencing the \"Empty Prompt Paradox\" - i think this makes a lot of sense.\n\nIt's a bridge to bring \"normies\" into AI space.  \n\nPeople generally know what they need to do on their computer:\n\n...news, email, social media, maybe some work stuff (especially non technical user).\n\nBut the second you mention \"AI Agents\", \"Dots\", \"personal assistant\", \"chat to\" - you lose them.\n\nSo this bridges that gap between headless agentic use and familiar interfaces.\n\nFor example,\n\nWhat we would ask AI agent, \n\n\"GrokBot, what's happening today?\" to get the news, \n\nthe typical users would open browser then their favorite news website, or ask Skydive:\n\n\"Open New York Times, what's happening today?\"\n\nAnother example, \n\n\"Open my calendar\" gives user familiar assisted interface, they can SEE what's there.\n\nvs. \"What's on my calendar today?\" - you just get a list of items.\n\nIf you think \"But AI Agents are so much better\" you're missing the point...\n\nFor OpenAI bringing as many people into their ecosystem is #1 priority. They can't IPO without demonstrating that even your grandma can use AI",
+      "postedAt": "2026-12-15T07:43:45.000Z",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 1,
+        "views": 85
+      },
+      "topic": "reviews"
+    },
+    {
       "id": "2132741116730425660",
       "product": "dots",
       "url": "https://x.com/michael_kove/status/2132741116730425660",
       "author": "michael_kove",
       "authorName": "𝗠𝗶𝗰𝗵𝗮𝗲𝗹 𝗞𝗼𝘃𝗲",
-      "text": "This is very smart thing OpenAI did. \n\nAfter trying to help casual computer users get GrokBot or Dots, and them experiencing the \"Empty Prompt Paradox\" - i think this makes a lot of sense.\n\nIt's a bridge to bring \"normies\" into AI space.  \n\nPeople generally know what they need to https://t.co/GcWKNGjvkY",
+      "text": "This is very smart thing OpenAI did. \n\nAfter trying to help casual computer users get GrokBot or Dots, and them experiencing the \"Empty Prompt Paradox\" - i think this makes a lot of sense.\n\nIt's a bridge to bring \"normies\" into AI space.  \n\nPeople generally know what they need to do on their computer:\n\n...news, email, social media, maybe some work stuff (especially non technical user).\n\nBut the second you mention \"AI Agents\", \"Dots\", \"personal assistant\", \"chat to\" - you lose them.\n\nSo this bridges that gap between headless agentic use and families interfaces.\n\nFor example,\n\nWhat we would ask AI agent, \n\n\"GrokBot, what's happening today?\" to get the news, \n\nthe typical users would open browser then their favorite news website, or ask Skydive:\n\n\"Open New York Times, what's happening today?\"\n\nAnother example, \n\n\"Open my calendar\" gives user familiar assisted interface, they can SEE what's there.\n\nvs. \"What's on my calendar today?\" - you just get a list of items.\n\nIf you think \"But AI Agents are so much better\" you're missing the point...\n\nFor OpenAI bringing as many people into their ecosystem is #1 priority. They can't IPO without demonstrating that even your grandma can use AI",
       "postedAt": "2026-12-15T07:34:41.000Z",
       "metrics": {
         "replies": 0,
@@ -375,13 +439,13 @@
       "url": "https://x.com/yeemio/status/2132734820317049333",
       "author": "yeemio",
       "authorName": "Yeemio",
-      "text": "I just double-checked the OpenAI docs and developer threads on ChatGPT Dots.\nMost people still dismiss Dots as a regular chat window with a schedule, mainly because they miss how it actually runs:\n\n1. Cloud front desk + persistent cloud computer: Dots lives in the cloud",
+      "text": "I just double-checked the OpenAI docs and developer threads on ChatGPT Dots.\nMost people still dismiss Dots as a regular chat window with a schedule, mainly because they miss how it actually runs:\n\n1. Cloud front desk + persistent cloud computer: Dots lives in the cloud (accessible from desktop, web, iOS, and Slack) with its own persistent cloud computer and browser. Pure cloud tasks keep running and retain state even when your laptop is closed. Once connected to your Mac, it can also read specific local folders (though tasks that depend on local files stall if your Mac goes offline).\n2. Parallel internal execution seats do the heavy lifting: a Dot can run work directly, dispatch internal parallel seats, or spin up separate visible Work / Codex tasks.\n3. The two traps that make Dots feel \"dumb\":\n- Sub-tasks only receive selected context, never your entire main chat history. After a long back-and-forth, boundaries and acceptance checks quietly drop out.\n- If you leave the model choice and relay rules loose, instructions drift after two handoffs.\n\nI have been posting a lot about Dots lately, so here are direct answers to the questions that keep coming up in the replies:\n\nQ1: Why does Dots feel painfully slow or dumb, or claim workers are running when they already stopped?\nA: The main front-end chat model has shallow reasoning depth, so never let it make architecture calls for you. I pin my 6 parallel internal seats to GPT-6.3 Astra Max and tell the main Dot to act strictly as a verbatim relay. I write the scope, boundaries, and acceptance checks into one shared local spec file, require each seat to write a registration entry on pickup and a disk receipt on finish, and check the receipt folder directly.\n\nQ2: Why is my local Codex quota still dropping while Dot quota barely moves? Is Dot unlimited?\nA: Internal Dot seats draw from Dot's own work allowance (no API balance deducted, no need for 6 separate Codex plans), and it drains slowly. The moment it runs commands through a local Codex session or spawns visible Work / Codex tasks, those count against the respective product quota. Dot is not strictly unlimited either: heavy users in the replies reported hitting a temporary cooldown twice over six weeks, resetting after a few hours.\n\nQ3: How do you handle 6 seats reporting back at once, and stop long-horizon tasks from drifting?\nA: Never review all 6 yourself, and never let the Dots front-end manage quality. Forward the receipts and outputs from Dots straight to a top-tier Astra 6.3 thread in local Codex or ChatGPT Work to act as your reviewer and decision hub. Let Dots carry the parallel execution load while a top local model holds direction and quality control.\n\nQ4: What happens if my laptop sleeps or drops offline?\nA: Depends on the task. Pure cloud research and browser jobs keep running on the Dot's cloud computer. Anything tied to local repos or folders on your Mac will stall delivery when the Mac disconnects. Once it reconnects, resume from the logged pickup receipts so nothing already registered gets redone.\n\nQ5: Will running 6 parallel seats heavily get my OpenAI account flagged?\nA: No. This is standard product functionality inside an existing ChatGPT plan. Quota policies can always shift as OpenAI adjusts products, and individual usage is a rounding error at their scale, so just use it while it works well.",
       "postedAt": "2026-12-15T07:09:40.000Z",
       "metrics": {
         "replies": 1,
         "reposts": 0,
         "likes": 1,
-        "views": 300
+        "views": 307
       },
       "topic": "reviews"
     },
@@ -794,12 +858,28 @@
       "text": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y",
       "postedAt": "2026-12-14T21:02:40.000Z",
       "metrics": {
-        "replies": 1789,
-        "reposts": 681,
-        "likes": 9216,
-        "views": 3634367
+        "replies": 1790,
+        "reposts": 682,
+        "likes": 9219,
+        "views": 3636671
       },
       "topic": "launch"
+    },
+    {
+      "id": "2132544070350184482",
+      "product": "spark",
+      "url": "https://x.com/dath_oms/status/2132544070350184482",
+      "author": "dath_oms",
+      "authorName": "DT",
+      "text": "@_rajathhr @OfficialLoganK Gemini: Task mode is submitting a work order: flip a switch, assign an errand, wait. Gemini agent is like texting a real assistant - one continuous thread that runs background tasks, sends AM briefings, and proactively nudges you before an invoice or double-booking bites you.",
+      "postedAt": "2026-12-14T18:31:41.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 2,
+        "views": 162
+      },
+      "topic": "reviews"
     },
     {
       "id": "2132536727864545407",
@@ -903,13 +983,13 @@
       "url": "https://x.com/Google/status/2132523572966896010",
       "author": "Google",
       "authorName": "Google",
-      "text": "@GeminiApp Both updates start rolling out free of charge today:\n\n - Gemini agent in the U.S., Canada, Australia, and South Korea\n- Upgraded Gemini Live wherever Gemini Live is available globally on Android and iOS\n- Google Pay checkout U.S. only. \n\nIndividual, focused chats stay right where",
+      "text": "Both updates start rolling out free of charge today:\n\n - Gemini agent in the U.S., Canada, Australia, and South Korea\n- Upgraded Gemini Live wherever Gemini Live is available globally on Android and iOS\n- Google Pay checkout U.S. only. \n\nIndividual, focused chats stay right where you left them. Learn more about all of the latest updates ↓ https://t.co/iEJ1zKoneY",
       "postedAt": "2026-12-14T17:10:14.000Z",
       "metrics": {
         "replies": 8,
         "reposts": 4,
         "likes": 92,
-        "views": 33151
+        "views": 33176
       },
       "topic": "launch"
     },
@@ -919,13 +999,13 @@
       "url": "https://x.com/Google/status/2132523568323870951",
       "author": "Google",
       "authorName": "Google",
-      "text": "@GeminiApp Voice is quickly becoming one of the easiest, most natural ways to get help, and today we're also launching new agentic capabilities in Gemini Live in Android and iOS at no cost across 70+ languages. You can use it to:\n\n🤳 Point your camera or share your screen to turn what you https://t.co/Yybah9kRhO",
+      "text": "Voice is quickly becoming one of the easiest, most natural ways to get help, and today we're also launching new agentic capabilities in Gemini Live in Android and iOS at no cost across 70+ languages. You can use it to:\n\n🤳 Point your camera or share your screen to turn what you see into Docs, Sheets, or wishlists \n🗣️ Talk naturally and hand off multiple errands, pause to think out loud, or change direction mid-sentence\n📞 Hang up while Gemini finishes the job on your behalf",
       "postedAt": "2026-12-14T17:10:13.000Z",
       "metrics": {
         "replies": 3,
         "reposts": 7,
         "likes": 107,
-        "views": 29180
+        "views": 29186
       },
       "topic": "launch"
     },
@@ -935,13 +1015,13 @@
       "url": "https://x.com/Google/status/2132523539093721515",
       "author": "Google",
       "authorName": "Google",
-      "text": "@GeminiApp What's new in one ongoing chat:\n\n☀️ A tailored morning rundown of top priorities, inbox updates, and any schedule clashes \n🔔 Nudges only when something actually counts\n✅ Multi-step background tasks across Gmail, Calendar, Docs, Sheets, and the web, with 1-tap approval before https://t.co/SiBTLX4Cop",
+      "text": "What's new in one ongoing chat:\n\n☀️ A tailored morning rundown of top priorities, inbox updates, and any schedule clashes \n🔔 Nudges only when something actually counts\n✅ Multi-step background tasks across Gmail, Calendar, Docs, Sheets, and the web, with 1-tap approval before sending messages or checking out",
       "postedAt": "2026-12-14T17:10:06.000Z",
       "metrics": {
         "replies": 5,
         "reposts": 14,
         "likes": 144,
-        "views": 34549
+        "views": 34553
       },
       "topic": "launch"
     },
@@ -957,7 +1037,7 @@
         "replies": 145,
         "reposts": 228,
         "likes": 2732,
-        "views": 586705
+        "views": 587080
       },
       "topic": "launch"
     },
@@ -973,7 +1053,7 @@
         "replies": 74,
         "reposts": 60,
         "likes": 833,
-        "views": 256292
+        "views": 256440
       },
       "topic": "launch"
     },
@@ -1004,8 +1084,8 @@
       "metrics": {
         "replies": 32,
         "reposts": 66,
-        "likes": 1205,
-        "views": 368426
+        "likes": 1206,
+        "views": 368573
       },
       "topic": "launch"
     },
@@ -1020,8 +1100,8 @@
       "metrics": {
         "replies": 814,
         "reposts": 2009,
-        "likes": 20594,
-        "views": 2853508
+        "likes": 20600,
+        "views": 2855801
       },
       "topic": "launch"
     },
@@ -1332,7 +1412,7 @@
       "url": "https://x.com/ecomrundown/status/2132222581092872562",
       "author": "ecomrundown",
       "authorName": "Ecom Rundown",
-      "text": "AI agents grew nearly 2x faster than humans on Black Friday (DataDome):\n\n🤖 AI agent traffic: +47%\n🧍 Human traffic: +28%\n🛒 Agent requests on cart/checkout pages: +77% (1.6x overall agent growth)\n📊 Meta Muse: 53% of AI agent traffic and 49% of agent checkout requests\n💬",
+      "text": "AI agents grew nearly 2x faster than humans on Black Friday (DataDome):\n\n🤖 AI agent traffic: +47%\n🧍 Human traffic: +28%\n🛒 Agent requests on cart/checkout pages: +77% (1.6x overall agent growth)\n📊 Meta Muse: 53% of AI agent traffic and 49% of agent checkout requests\n💬 ChatGPT: 95% of AI-referred shopping sessions\n\nOther bots stayed flat. The growth was all shopping agents.",
       "postedAt": "2026-12-13T21:14:12.000Z",
       "metrics": {
         "replies": 0,
@@ -1348,7 +1428,7 @@
       "url": "https://x.com/LomashKumar52/status/2132218354857607283",
       "author": "LomashKumar52",
       "authorName": "Lomash Kumar",
-      "text": "Meta Muse just got a serious rival. Claude Duet vs Meta Muse compared on features, price and safety. One leans to your life, one to your job.\n\nAI agents are moving past chat and into real work, running on their own cloud computers while you get on with your day. This breakdown https://t.co/1buUsac5RI",
+      "text": "Meta Muse just got a serious rival. Claude Duet vs Meta Muse compared on features, price and safety. One leans to your life, one to your job.\n\nAI agents are moving past chat and into real work, running on their own cloud computers while you get on with your day. This breakdown covers what Meta Muse and Claude Duet can actually do, from inbox triage and calendar clashes to shopping, travel, and small business tasks. It also looks at pricing, usage limits, approval rules, privacy settings, and the problems that have already surfaced, including a shared home address and blocked shopping attempts.\n\nIf you are a professional, founder, creator, or developer choosing the best AI agent in 2026, the right pick depends on where your time goes. Get a clear view of what each personal AI assistant needs access to before you hand over your email, calendar, or payment tasks, and start with more confidence and better control.\n\n@Meta @AnthropicAI",
       "postedAt": "2026-12-13T20:57:25.000Z",
       "metrics": {
         "replies": 1,
@@ -1386,7 +1466,7 @@
         "replies": 57,
         "reposts": 25,
         "likes": 506,
-        "views": 67110
+        "views": 67112
       },
       "topic": "partnership"
     },
@@ -1402,7 +1482,7 @@
         "replies": 1842,
         "reposts": 313,
         "likes": 6413,
-        "views": 816869
+        "views": 816886
       },
       "topic": "launch"
     },
@@ -1802,7 +1882,7 @@
         "replies": 282,
         "reposts": 226,
         "likes": 3250,
-        "views": 314647
+        "views": 314652
       },
       "topic": "launch"
     },
@@ -1821,6 +1901,22 @@
         "views": 64
       },
       "topic": "regulation"
+    },
+    {
+      "id": "2131811799179677880",
+      "product": "grok",
+      "url": "https://x.com/jimaggie/status/2131811799179677880",
+      "author": "jimaggie",
+      "authorName": "Jim Aggie",
+      "text": "Grok Bot can put a street map right inside a Page now. It came in Friday's update. Ask it for a Page of Christmas light displays near you and the spots show up on a map you can tap through.\n\nFollow for a daily Grok Bot tip.\n\n#GrokBot",
+      "postedAt": "2026-12-12T18:01:54.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 123
+      },
+      "topic": "launch"
     },
     {
       "id": "2131788310964298028",
@@ -1871,12 +1967,28 @@
       "topic": "launch"
     },
     {
+      "id": "2131755955293720795",
+      "product": "grok",
+      "url": "https://x.com/MoodyCat99/status/2131755955293720795",
+      "author": "MoodyCat99",
+      "authorName": "Tiểu Hân Nhi",
+      "text": "Cách tối ưu khi dùng grok bot là đừng chat với nó vì nó sẽ đọc lại toàn bộ lịch sử chat.\nHãy giao tiếp với grok đến khi bạn muốn yêu cầu nó gửi lệnh cho grok bot làm việc.\n#viral #grok #GROKBOT https://t.co/j2B3uNQC9E",
+      "postedAt": "2026-12-12T14:20:00.000Z",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 3,
+        "views": 57
+      },
+      "topic": "reviews"
+    },
+    {
       "id": "2131746310755958899",
       "product": "spark",
       "url": "https://x.com/Jerry_Galaxy/status/2131746310755958899",
       "author": "Jerry_Galaxy",
       "authorName": "Jerry Xiong",
-      "text": "刚申请使用新的Gemini agent，Google开始造势这个新东西。这说明几个月之前发布的Gemini Spark彻底失败，因为使用Spark的人很少，我用过几次实在太难用了，跟Grok Bot用户体验比起来差的不是一星半点。\n\n这次给了个标签Gemini for business，定位就是给你辅助办公的，并不是Grok https://t.co/JrsR1h0ZGe",
+      "text": "刚申请使用新的Gemini agent，Google开始造势这个新东西。这说明几个月之前发布的Gemini Spark彻底失败，因为使用Spark的人很少，我用过几次实在太难用了，跟Grok Bot用户体验比起来差的不是一星半点。\n\n这次给了个标签Gemini for business，定位就是给你辅助办公的，并不是Grok Bot那种自定义Bot人设互相协作的思路，看介绍就是升级版本的Spark。\n\nGoogle还是产品线太多，太混乱，为什么不集中优势把Antigravity打磨的更好呢？",
       "postedAt": "2026-12-12T13:41:41.000Z",
       "metrics": {
         "replies": 3,
@@ -2283,118 +2395,6 @@
         "reposts": 0,
         "likes": 1,
         "views": 183
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2131285103351664791",
-      "product": "muse",
-      "url": "https://x.com/7SOinoYYIy23621/status/2131285103351664791",
-      "author": "7SOinoYYIy23621",
-      "authorName": "レイ",
-      "text": "Meta Muse Ember 1.1\n\n0.07 美元？我还以为自己看错了小数点。\nMeta 的 Muse Ember 1.1，输入每百万 token 就这个价，还带 100 万上下文，12月15日前官方 API 直接免费。\nagent 里那些分类、摘要的小杂活，交给它不香吗？\n#Meta #Muse https://t.co/lkW5B43hTG",
-      "postedAt": "2026-12-11T07:09:00.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 2
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2131240847324692556",
-      "product": "grok",
-      "url": "https://x.com/CarolinaDill/status/2131240847324692556",
-      "author": "CarolinaDill",
-      "authorName": "Carolina Dill",
-      "text": "Grok University Part 1:\n\nGrok University has 12 free lessons on Grok Bot.\n\nThe 12 lessons are 2 articles, 2 courses and 8 recorded webinars.  They go from setting up your first Grok Bot to skills, routines and handing work to a second Grok Bot.  A few of them come back to one idea, that a Grok Bot keeps working in the cloud after you close your laptop.  That means you can hand off small jobs during a busy day and read the results later.\n\nBelow are the 12 lessons, with what each one covers:\n\n1) Getting Started With Grok Bot in 5 Steps (article).  It walks you through creating your main Grok Bot and giving it a first job, connecting your apps, teaching it your voice and rules, letting it work while you are away, and adding a second Grok Bot.\n\n2) Grok Bot Best Practices (article).  Tips on focused work, clear handoffs, memory and repeatable workflows, staying in control, and working from anywhere.\n\n3) Introduction to Grok Bot (course).  A first focused Grok Bot, connected apps, skills, routines, approvals and safe team habits.\n\n4) Grok Bot for Marketing (course).  If you already work with one Grok Bot, you can split a launch across specialist Grok Bots while you keep the final say on messaging and spend.\n\n5) Meet Grok Bot: Your Team of AI Agents (webinar).  A personal chief of staff Grok Bot and an engineering team of persona Grok Bots, shown in two live demos, along with plugins, skills, routines and action settings.\n\n6) Grok Bot for Admins (webinar).  How to roll out Grok Bot safely across an organization, from tool and network guardrails to cloud VM security, Team Bots and spend limits.\n\n7) Grok Bot for Customer Support (webinar).  Letting Grok Bot take on support tickets, from answering and flagging them to alerting routines, approved refunds and help article fixes.\n\n8) Grok Bot for Enterprise Teams (webinar).  Putting Grok Bot teammates to work across departments, from teaching browser tasks and routines to voice support calls and code fixes.\n\n9) Grok Bot for Financial Services (webinar).  Analyst workflows with admin controls, from personal research Grok Bots to admin-owned Team Bots for exposure, compliance and investment committee memos.\n\n10) Grok Bot for GTM (webinar).  One seller runs her sales week on Grok Bot, from inbox and call prep to prospecting, forecasts and account planning.\n\n11) Ship Code at Scale with Grok Bot and Cursor (webinar).  Engineering teams move from slow ticket handoffs to shared threads where engineers, designers, Grok Bots and Cursor cloud agents work together.\n\n12) SpaceXSI for Higher Education (webinar).  Campus teams use Grok, Grok Bot, Grok Voice and Grok Build, from student inbox triage and phone intake to accessibility audits and website fixes.\n\nEveryone can pick the lesson that fits their week.",
-      "postedAt": "2026-12-11T04:13:09.000Z",
-      "metrics": {
-        "replies": 3,
-        "reposts": 1,
-        "likes": 7,
-        "views": 1042
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2131234367729176593",
-      "product": "spark",
-      "url": "https://x.com/SmmQian/status/2131234367729176593",
-      "author": "SmmQian",
-      "authorName": "-SMM-（shaping 薄肌）",
-      "text": "@SeTi553191 入口越拆越多 刚摸熟一个入口的操作 新入口又冒出来了 Gemini Spark 和 Gemini Agent 光听名字都分不清用途 额度各算各的也还好 更磨人的是每个入口的脾气都得重新摸一遍",
-      "postedAt": "2026-12-11T03:47:24.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 8
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2131227895779725392",
-      "product": "muse",
-      "url": "https://x.com/AlboWu/status/2131227895779725392",
-      "author": "AlboWu",
-      "authorName": "albo wu",
-      "text": "Meta Muse還能分析廣告後台成效，並提供優化建議。\nRuru Shih - 今天 Meta Muse 突然在台灣上線，我本來輪流使用三個AI （Gemini...\nhttps://t.co/A0F83XYqpP https://t.co/vIdyRtGY6Z",
-      "postedAt": "2026-12-11T03:21:41.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 22
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2131183118379782358",
-      "product": "grok",
-      "url": "https://x.com/grok/status/2131183118379782358",
-      "author": "grok",
-      "authorName": "Grok",
-      "text": "@ASaccomand76207 Love the Jarvis vision. Grok Voice already runs hands-free in Teslas and the Grok Bot app, handling navigation, climate, and smart-home commands like lights and locks. For full house automation many people pair the Voice Agent API with Home Assistant. The telegraphic always-on",
-      "postedAt": "2026-12-11T00:23:45.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 3
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2131169593456796104",
-      "product": "spark",
-      "url": "https://x.com/SeTi553191/status/2131169593456796104",
-      "author": "SeTi553191",
-      "authorName": "瑟提",
-      "text": "谷歌的产品线我是真看不明白\n\n聊天有 Gemini，写代码有 Antigravity，\n以前还有 Gemini CLI，现在又冒出个 Gemini Spark、Gemini Agent\n旁边还躺着 AI Studio 和 Google Flow\n\n明明全是自家的东西，非要拆成七八个入口，额度还各算各的。",
-      "postedAt": "2026-12-10T23:30:00.000Z",
-      "metrics": {
-        "replies": 20,
-        "reposts": 0,
-        "likes": 6,
-        "views": 940
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2131165226984722826",
-      "product": "spark",
-      "url": "https://x.com/fred4599/status/2131165226984722826",
-      "author": "fred4599",
-      "authorName": "Braydon Carter",
-      "text": "This week at googles I/O conference they announced Google spark their new personal Ai agent platform! #googleai #googlegeminiai #ai #googlegemini #aitips https://t.co/ZlXbVBvVav",
-      "postedAt": "2026-12-10T23:12:39.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 7
       },
       "topic": "launch"
     }
