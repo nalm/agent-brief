@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-16T00:27:28.889Z",
+  "updatedAt": "2026-12-16T08:28:23.657Z",
   "items": [
+    {
+      "id": "2133061674160808016",
+      "product": "muse",
+      "url": "https://x.com/Muse/status/2133061674160808016",
+      "author": "Muse",
+      "authorName": "Muse",
+      "text": "chai’ll be there soon, India 🍵 Muse is headed your way!\n\navailable on iOS, coming soon to Android https://t.co/xmNVu6hVuE",
+      "postedAt": "2026-12-16T04:48:28.000Z",
+      "metrics": {
+        "replies": 120,
+        "reposts": 80,
+        "likes": 1215,
+        "views": 51070
+      },
+      "topic": "launch"
+    },
     {
       "id": "2132995582096552262",
       "product": "grok",
@@ -199,13 +215,13 @@
       "url": "https://x.com/ChatGPT/status/2132955232338424057",
       "author": "ChatGPT",
       "authorName": "ChatGPT",
-      "text": "Plus users, time to claim your dotmail! \n\nIt's your turn to give your dot its own email address. Just ask your dot to help you set it up.\n\nAlso, Plus, Pro, and Business users can now ask their dot to email others on their behalf. \n\nYour dot can also receive emails from others, but will only act or reply with your permission or based on your prior instructions.\n\nYour dot will always introduce itself, and you stay in cc by default, unless you ask otherwise.",
+      "text": "Plus users, time to claim your dotmail! \n\nIt's your turn to give your dot its own email address. Just ask your dot to help you set it up.\n\nAlso, Plus, Pro, and Business users can now ask their dot to email others on their behalf. \n\nYour dot can also receive emails from others, https://t.co/7yr63v4Fo4",
       "postedAt": "2026-12-15T21:45:30.000Z",
       "metrics": {
-        "replies": 167,
-        "reposts": 223,
-        "likes": 3010,
-        "views": 212016
+        "replies": 306,
+        "reposts": 406,
+        "likes": 5596,
+        "views": 567662
       },
       "topic": "launch"
     },
@@ -218,10 +234,26 @@
       "text": "Your Grok Bot usage now goes much further.\n\nUsing code mode, we transform routines into repeatable scripts. Routines now run twice as fast and uses 30% fewer tokens on complex tasks. https://t.co/aZu3117SZG",
       "postedAt": "2026-12-15T21:06:37.000Z",
       "metrics": {
-        "replies": 2705,
-        "reposts": 494,
-        "likes": 9818,
-        "views": 707375
+        "replies": 6466,
+        "reposts": 768,
+        "likes": 15389,
+        "views": 2000334
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2132902769111798061",
+      "product": "muse",
+      "url": "https://x.com/Muse/status/2132902769111798061",
+      "author": "Muse",
+      "authorName": "Muse",
+      "text": "You’ve heard of Elf on the Shelf, now get ready for… https://t.co/LBjHUgBcha",
+      "postedAt": "2026-12-15T18:17:02.000Z",
+      "metrics": {
+        "replies": 59,
+        "reposts": 40,
+        "likes": 781,
+        "views": 41955
       },
       "topic": "launch"
     },
@@ -250,10 +282,10 @@
       "text": "Your desktop’s newest resident. Muse is rolling out on @Windows. https://t.co/Aj2f6XhCTG",
       "postedAt": "2026-12-15T16:13:24.000Z",
       "metrics": {
-        "replies": 478,
-        "reposts": 1390,
-        "likes": 10589,
-        "views": 566317
+        "replies": 613,
+        "reposts": 2136,
+        "likes": 15019,
+        "views": 945897
       },
       "topic": "launch"
     },
@@ -1178,10 +1210,10 @@
       "text": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y",
       "postedAt": "2026-12-14T21:02:40.000Z",
       "metrics": {
-        "replies": 2445,
-        "reposts": 871,
-        "likes": 11326,
-        "views": 7002607
+        "replies": 2552,
+        "reposts": 906,
+        "likes": 11670,
+        "views": 7975619
       },
       "topic": "launch"
     },
@@ -1370,10 +1402,10 @@
       "text": "Meet the new @GeminiApp agent, built to stay steps ahead whether you're typing or talking it out Live ✨\n\nQuick questions, ongoing plans, and background errands now live together in one continuous conversation that remembers where you left off 🧵 https://t.co/kbzEwrN74b",
       "postedAt": "2026-12-14T17:09:58.000Z",
       "metrics": {
-        "replies": 165,
-        "reposts": 282,
-        "likes": 3314,
-        "views": 828534
+        "replies": 167,
+        "reposts": 286,
+        "likes": 3356,
+        "views": 838892
       },
       "topic": "launch"
     },
@@ -1386,10 +1418,10 @@
       "text": "Ready to try it out? The new Gemini agent is rolling out today and ramping up over the coming days, free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Select the new \"Agent\" tab from the left menu in Gemini and tell us what you think!\n\nRead up on https://t.co/3K4nhSM8Bm",
       "postedAt": "2026-12-14T17:06:44.000Z",
       "metrics": {
-        "replies": 84,
+        "replies": 88,
         "reposts": 71,
-        "likes": 937,
-        "views": 307916
+        "likes": 948,
+        "views": 319268
       },
       "topic": "launch"
     },
@@ -1419,9 +1451,9 @@
       "postedAt": "2026-12-14T17:04:10.000Z",
       "metrics": {
         "replies": 34,
-        "reposts": 81,
-        "likes": 1332,
-        "views": 439094
+        "reposts": 83,
+        "likes": 1361,
+        "views": 449349
       },
       "topic": "launch"
     },
@@ -1434,10 +1466,10 @@
       "text": "Introducing the new Gemini agent: personal, proactive & powerful, now in one continuous conversation, whether you’re typing or talking.\n\nRolling out starting today, it’s a big step towards our vision of making Gemini a universal AI assistant.\n\nWhat's new & what’s not changing 👇 https://t.co/cDhwPBCrYx",
       "postedAt": "2026-12-14T17:02:14.000Z",
       "metrics": {
-        "replies": 986,
-        "reposts": 2317,
-        "likes": 23409,
-        "views": 3916310
+        "replies": 1010,
+        "reposts": 2359,
+        "likes": 23768,
+        "views": 4157679
       },
       "topic": "launch"
     },
@@ -1815,10 +1847,10 @@
       "text": "Grok Bot also now connects to Coinbase, Polymarket, Mercury, eToro, Robinhood, and more.",
       "postedAt": "2026-12-13T20:31:37.000Z",
       "metrics": {
-        "replies": 62,
+        "replies": 67,
         "reposts": 23,
-        "likes": 527,
-        "views": 72422
+        "likes": 545,
+        "views": 75212
       },
       "topic": "partnership"
     },
@@ -1831,10 +1863,10 @@
       "text": "We've improved how Grok Bot works with your finances.\n\nView your balances, spending, and transactions in chat or in the new dashboard. https://t.co/LYJUAU6ML1",
       "postedAt": "2026-12-13T20:30:06.000Z",
       "metrics": {
-        "replies": 1872,
-        "reposts": 314,
-        "likes": 6495,
-        "views": 836970
+        "replies": 1885,
+        "reposts": 316,
+        "likes": 6516,
+        "views": 842546
       },
       "topic": "launch"
     },
@@ -2363,38 +2395,6 @@
         "reposts": 0,
         "likes": 3,
         "views": 57
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2131746310755958899",
-      "product": "spark",
-      "url": "https://x.com/Jerry_Galaxy/status/2131746310755958899",
-      "author": "Jerry_Galaxy",
-      "authorName": "Jerry Xiong",
-      "text": "刚申请使用新的Gemini agent，Google开始造势这个新东西。这说明几个月之前发布的Gemini Spark彻底失败，因为使用Spark的人很少，我用过几次实在太难用了，跟Grok Bot用户体验比起来差的不是一星半点。\n\n这次给了个标签Gemini for business，定位就是给你辅助办公的，并不是Grok Bot那种自定义Bot人设互相协作的思路，看介绍就是升级版本的Spark。\n\nGoogle还是产品线太多，太混乱，为什么不集中优势把Antigravity打磨的更好呢？",
-      "postedAt": "2026-12-12T13:41:41.000Z",
-      "metrics": {
-        "replies": 3,
-        "reposts": 0,
-        "likes": 5,
-        "views": 1127
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2131744996852449731",
-      "product": "dots",
-      "url": "https://x.com/Na1btc/status/2131744996852449731",
-      "author": "Na1btc",
-      "authorName": "新垣奈奈",
-      "text": "🥰哇！个人 agent 口碑榜来了！\n\nMuse 断层第一，OpenAI 和 Google 连平均线都没过。\n\nEnterpret刚更新的Feedback Bench 1.1，扒了 8月底到 12月初 Reddit、X、YouTube 和应用商店里的 38 万多条公开帖，按热度+ 用户喜爱度各占一半打分，50 分算均线。\n\n直接看结果：\n\nMuse 77.7 分\n\nHermes Agent（开源，Nous Research）63.0 分\n\nHark 53.4 分\n\nGrok Bot 和 OpenClaw 并列 50.2 分，勉强卡线\n\n50 分以下：Claude Duet 48.6，ChatGPT Dots 44.8，Gemini Spark 44.3，Poke 37.4 垫底。\n\nGrok Bot 讨论度高居前排，但用户喜爱度直接掉到后半段，全是吐槽额度烧得快。ChatGPT Dots 更惨，好感度直接垫底，被喷又慢又贵。OpenClaw 则是配置太折磨，每次更新都怕把原来的环境搞崩。\n\n开源的 Hermes Agent 总分排第二，拆到 9 个细分维度里，Hermes 拿了 4 项用户喜爱度第一（比 Muse 还多一项），自选模型、可控性、数据安全、长期稳定运行全是榜首。在直接拿它跟 OpenClaw 二选一的帖子里，82% 的人投给了 Hermes。\n\nMuse是唯一热度和好感双第一的，因为使用门槛低、语气像人、免费额度给得大方。尤其是虚拟形象太深得人心了。难怪都说小扎不懂AI，但是小扎懂用户。不过用户对它的数据隐私信任度排在倒数。\n\n其实 Hark Pro 也很好用，榜单里它在自主运行和稳定性上其实排第一，比Grok聪明得多，唯一的硬伤就是额度太少了，和 Grok Bot 一样。\n\n不过这阵子大厂也跟进，ChatGPT Dots 刚下放给 20 刀的 Plus 用户，日常对话不扣主套餐额度，拿它当管家给 Codex 派活很顺手，口碑已经反转了。Google 刚推出了企业版Minis，后续的个人版还是值得期待一下。\n\n你们现在主力在用哪几款Agent？",
-      "postedAt": "2026-12-12T13:36:27.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 3,
-        "views": 636
       },
       "topic": "reviews"
     }
