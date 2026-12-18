@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-12-18T00:26:17.555Z",
+  "updatedAt": "2026-12-18T08:24:45.881Z",
   "items": [
+    {
+      "id": "2133840399869653092",
+      "product": "grok",
+      "url": "https://x.com/muniocc/status/2133840399869653092",
+      "author": "muniocc",
+      "authorName": "Munio",
+      "text": "Source, Grok Bot docs on approvals and privacy: https://t.co/xZXgPYA3XB",
+      "postedAt": "2026-12-18T08:22:50.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "topic": "regulation"
+    },
+    {
+      "id": "2133840349852483933",
+      "product": "grok",
+      "url": "https://x.com/muniocc/status/2133840349852483933",
+      "author": "muniocc",
+      "authorName": "Munio",
+      "text": "Your YubiKey can sign your Grok Bot into sites. Per the docs, its browser can use a security key plugged into your desktop. On by default on macOS and Windows; each use asks you first.\n\nNot your sign-in? Don't approve. Never use it? Settings, General, Security key: off. https://t.co/KWroLH4mQW",
+      "postedAt": "2026-12-18T08:22:38.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 3
+      },
+      "topic": "regulation"
+    },
+    {
+      "id": "2133839804538507697",
+      "product": "muse",
+      "url": "https://x.com/sudeepsriv/status/2133839804538507697",
+      "author": "sudeepsriv",
+      "authorName": "Sudeep Srivastava",
+      "text": "Meta just introduced Muse Video 2, its latest AI video generation model, and it can do much more than turn text into videos.\n\nYou can now:\n\n• Generate videos up to 30 seconds long with synchronised dialogue, sound effects and music.\n• Turn text prompts and reference images into video.\n• Keep characters, products and visual styles consistent across scenes.\n• Extend existing clips with new footage.\n• Edit videos by changing the visuals, camera movements, motion or sound.\n• Create multi-scene stories from a single prompt.\n\nIt also works with reference videos and audio, giving creators more control over the final output.\n\nMuse Video 2 generates clips at 720p and is available through Meta’s Muse experience and Meta Model API.",
+      "postedAt": "2026-12-18T08:20:28.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 6
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2133827103275823359",
+      "product": "spark",
+      "url": "https://x.com/T71112z/status/2133827103275823359",
+      "author": "T71112z",
+      "authorName": "Adrian Tu",
+      "text": "发布前 — \"Gemini Agent 拳打 Muse 脚踩 Dot。\"\n\n体验第一天 — \"嗯……连 Camoufox 都搭不了？\"\n\n第二天 — \"运行环境是临时的？？那我部署的东西第二天就没了？\"\n\n第三天 — \"而且固定用 Hydrogen，模型都选不了？？\"\n\n今天 — 算了。免费的果然不能指望太多 😮‍💨",
+      "postedAt": "2026-12-18T07:30:00.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 76
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2133822571695210904",
+      "product": "spark",
+      "url": "https://x.com/PeiZuiYY04/status/2133822571695210904",
+      "author": "PeiZuiYY04",
+      "authorName": "裴醉姨姨",
+      "text": "免费版 Gemini Agent 进了 Gmail、日历和云盘。\n\n12月17日消息：Google 把免费 Gemini Agent 推向 Gmail、Calendar、Drive，托管沙箱和消费端智能体同日发力。\n\n普通人不会为智能体单独开一个",
+      "postedAt": "2026-12-18T07:12:00.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 2,
+        "views": 196
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2133750214498587071",
+      "product": "dots",
+      "url": "https://x.com/ChatGPT/status/2133750214498587071",
+      "author": "ChatGPT",
+      "authorName": "ChatGPT",
+      "text": "Now, your dot and ChatGPT can connect to apps on your iPhone, starting with Reminders, Home, Contacts, and Alarms.\n\nAsk your dot to add something to your grocery list, turn on the lights on your way home, update a contact, or set an alarm (or many…) for your early flight. https://t.co/6W4XH9DWQ3",
+      "postedAt": "2026-12-18T02:24:28.000Z",
+      "metrics": {
+        "replies": 55,
+        "reposts": 82,
+        "likes": 1426,
+        "views": 307688
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2133750213110321174",
+      "product": "dots",
+      "url": "https://x.com/ChatGPT/status/2133750213110321174",
+      "author": "ChatGPT",
+      "authorName": "ChatGPT",
+      "text": "First up: your dot now works with Apple Watch! \n\nSee your dot's messages, send one, or give your dot a call from the new ChatGPT Apple Watch app. Rolling out now. https://t.co/unjKdXkUJn",
+      "postedAt": "2026-12-18T02:24:28.000Z",
+      "metrics": {
+        "replies": 49,
+        "reposts": 80,
+        "likes": 1035,
+        "views": 154356
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2133750211990425714",
+      "product": "dots",
+      "url": "https://x.com/ChatGPT/status/2133750211990425714",
+      "author": "ChatGPT",
+      "authorName": "ChatGPT",
+      "text": "Some news from the dots department 🧵\n\n⌚️ dots are now rolling out on Apple Watch\n\n📱 Get help with everyday iPhone apps like Reminders and Alarms\n\n💻 Easier to access your dot from anywhere on your Mac",
+      "postedAt": "2026-12-18T02:24:28.000Z",
+      "metrics": {
+        "replies": 256,
+        "reposts": 210,
+        "likes": 3972,
+        "views": 286051
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2133741335500759535",
+      "product": "dots",
+      "url": "https://x.com/Predictivemoney/status/2133741335500759535",
+      "author": "Predictivemoney",
+      "authorName": "Predictive Money | The Odds",
+      "text": "🤖 The AI agent price war is on. What it costs to get an agent that shops and books for you:\n\n• Google Gemini Agent: $0 (US, Canada, Australia, South Korea)\n• Meta Muse: $0 for most tasks, paid plans for more\n• OpenAI Dots: $20/month (ChatGPT Plus)\n• Claude Duet: $20/month (Claude Pro)\n• Grok Bot: $30/month (X Premium)\n\n2 of 5 are free. Which one do you use? NFA",
+      "postedAt": "2026-12-18T01:49:12.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 191
+      },
+      "topic": "pricing"
+    },
     {
       "id": "2133703414232367600",
       "product": "grok",
@@ -10,10 +154,26 @@
       "text": "We've added 150+ new connectors to Grok Bot this month.\n\nYou can also connect your entire Google Workspace or Microsoft 365 account in one click. https://t.co/Xtz6QPtcIV",
       "postedAt": "2026-12-17T23:18:30.000Z",
       "metrics": {
-        "replies": 193,
-        "reposts": 94,
-        "likes": 1430,
-        "views": 56257
+        "replies": 463,
+        "reposts": 212,
+        "likes": 3245,
+        "views": 884893
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2133637258947235851",
+      "product": "dots",
+      "url": "https://x.com/DaniyalMohaa/status/2133637258947235851",
+      "author": "DaniyalMohaa",
+      "authorName": "Daniyal Mohammed",
+      "text": "We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex.\n\nAdmins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent ID.\n\nNo extra setup, no additional sign-ins, same permissions.",
+      "postedAt": "2026-12-17T18:55:38.000Z",
+      "metrics": {
+        "replies": 54,
+        "reposts": 43,
+        "likes": 632,
+        "views": 478987
       },
       "topic": "launch"
     },
@@ -23,13 +183,13 @@
       "url": "https://x.com/GeminiApp/status/2133623674796392540",
       "author": "GeminiApp",
       "authorName": "Google Gemini",
-      "text": "The new Gemini agent is now available free of charge for eligible users in the U.S., Canada, Australia, and South Korea on @Android, iOS, web, macOS, and Windows. Tap Agent in Gemini's left menu to try it out.\n\nHow have you been using the new Gemini agent so far? Share your favorite moment in the replies 💬",
+      "text": "The new Gemini agent is now available free of charge for eligible users in the U.S., Canada, Australia, and South Korea on @Android, iOS, web, macOS, and Windows. Tap Agent in Gemini's left menu to try it out.\n\nHow have you been using the new Gemini agent so far? Share your",
       "postedAt": "2026-12-17T18:01:39.000Z",
       "metrics": {
-        "replies": 28,
+        "replies": 32,
         "reposts": 10,
-        "likes": 119,
-        "views": 21786
+        "likes": 143,
+        "views": 29483
       },
       "topic": "launch"
     },
@@ -66,6 +226,22 @@
       "topic": "reviews"
     },
     {
+      "id": "2133602699056980082",
+      "product": "grok",
+      "url": "https://x.com/isaacirivera/status/2133602699056980082",
+      "author": "isaacirivera",
+      "authorName": "Isaac I. Rivera 🇺🇸",
+      "text": "I repeat Grok Bot is down. Grok Bot is down! #grokbot",
+      "postedAt": "2026-12-17T16:38:18.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 203
+      },
+      "topic": "reviews"
+    },
+    {
       "id": "2133595341396013107",
       "product": "muse",
       "url": "https://x.com/Muse/status/2133595341396013107",
@@ -74,10 +250,10 @@
       "text": "Dinner at the door has a nice ring to it.\n\n@ubereats is now on Muse. Ask your Muse to help find what you’re craving and place your order, so you can stay cozy. https://t.co/TWFMMjMnUD",
       "postedAt": "2026-12-17T16:09:04.000Z",
       "metrics": {
-        "replies": 43,
-        "reposts": 101,
-        "likes": 1178,
-        "views": 73310
+        "replies": 57,
+        "reposts": 151,
+        "likes": 1760,
+        "views": 178260
       },
       "topic": "partnership"
     },
@@ -90,12 +266,12 @@
       "text": "Room for your shopping list and a little savings. 🛒💙\n\nGet $25 off your first eligible @walmart order through Muse when you spend $100 or more. Offer applied automatically, so you can focus on your list.\n\nTerms and conditions: https://t.co/WdWGMFK9Pm https://t.co/lkTw2FKXQK",
       "postedAt": "2026-12-17T15:00:01.000Z",
       "metrics": {
-        "replies": 40,
-        "reposts": 27,
-        "likes": 566,
-        "views": 45831
+        "replies": 48,
+        "reposts": 40,
+        "likes": 718,
+        "views": 78232
       },
-      "topic": "pricing"
+      "topic": "partnership"
     },
     {
       "id": "2133478470848295086",
@@ -178,6 +354,38 @@
       "topic": "partnership"
     },
     {
+      "id": "2133429481427681498",
+      "product": "spark",
+      "url": "https://x.com/PrismChemAI/status/2133429481427681498",
+      "author": "PrismChemAI",
+      "authorName": "Prism",
+      "text": "深度体验了一天的Gemini Agent，我的评价是：拉完了！！！\n\n这agent完全就是一个流氓，让他做个任务不说清楚具体做法，他就直接和你说做不了\n\n和Grok Bot完全没法比，甚至还不如Duet和Dots，纯纯垃圾不要去用，浪费时间精力\n\n之前Gemini Spark那么垃圾，我以为Gemini Agent会更好用一点，结果现在这个Agent就是套了一层壳的Gemini Spark，一点改进都没有。",
+      "postedAt": "2026-12-17T05:10:00.000Z",
+      "metrics": {
+        "replies": 9,
+        "reposts": 1,
+        "likes": 11,
+        "views": 1612
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2133416998801756294",
+      "product": "grok",
+      "url": "https://x.com/ChrisWong_AU/status/2133416998801756294",
+      "author": "ChrisWong_AU",
+      "authorName": "Chris Wong",
+      "text": "Grok Bot 官方新功能 📢\n\nGrok Bot 而家可以一 click 買飛 🎟️\n\n電影、演唱會、比賽同表演\n你附近有咩，輕鬆搵到 ✅\n\n你第一張想用 Grok Bot 買咩飛？\n\n#GrokBot https://t.co/SDmMRskCIj",
+      "postedAt": "2026-12-17T04:20:24.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 13
+      },
+      "topic": "launch"
+    },
+    {
       "id": "2133416828097761782",
       "product": "grok",
       "url": "https://x.com/ChrisWong_AU/status/2133416828097761782",
@@ -189,9 +397,25 @@
         "replies": 0,
         "reposts": 0,
         "likes": 1,
-        "views": 4
+        "views": 11
       },
       "topic": "launch"
+    },
+    {
+      "id": "2133368569169948701",
+      "product": "dots",
+      "url": "https://x.com/hayushuu1ft/status/2133368569169948701",
+      "author": "hayushuu1ft",
+      "authorName": "小果",
+      "text": "谷歌终于掀桌子了：免费 Gemini Agent 上线，正面硬刚 Grok Bot、Muse 和 Dots， 但是......\n\n就在前几天谷歌在Gemini App中推出独立Agent标签页，在美、加、澳、韩四国向个人账号免费开放（很好奇为啥不对中国开放？？？），直接对标OpenAI Dots、Meta Muse和xAI Grok Bot。\n\n四大Bot路线对比：\nMeta Muse：走生活陪伴路线（如把Instagram食谱变买菜清单），被谷歌免费+全家桶冲垮C端护城河。\n\nOpenAI Dots：走\"全能打工人\"路线，盯Slack/Teams/企业知识库，但定价高、个人生活场景被动。\n\nGrok Bot：最垂类清醒，多Bot各司其职（盯竞品/审PR/整理纪要），配Cursor写代码实用度第一梯队。\n\n虽然Gemini Agent 0元对标OpenAI Dots的100刀/月，还自带Gmail/日历/Drive/短信+语音打电话+Google Pay全家桶。但实测复杂任务独立完成率才17%-21%，省10分钟可能要花20分钟复核，验证码登录墙、微信飞书孤岛、命名精神分裂、隐私敞口全是坑。",
+      "postedAt": "2026-12-17T01:07:57.000Z",
+      "metrics": {
+        "replies": 7,
+        "reposts": 0,
+        "likes": 3,
+        "views": 383
+      },
+      "topic": "reviews"
     },
     {
       "id": "2133356801118916812",
@@ -330,10 +554,10 @@
       "text": "Your next creative phase starts here✨\n\nCreate a world of your own with your Muse, set it in motion, and tell your story with visuals and sound.\n\nStarting to rollout today. https://t.co/PBDttwtMgT",
       "postedAt": "2026-12-16T22:42:28.000Z",
       "metrics": {
-        "replies": 66,
-        "reposts": 49,
-        "likes": 504,
-        "views": 39080
+        "replies": 69,
+        "reposts": 52,
+        "likes": 514,
+        "views": 41143
       },
       "topic": "launch"
     },
@@ -346,10 +570,10 @@
       "text": "Our most capable models for creating and editing video and images are starting to roll out today. Create videos and images in @muse, turn photos into styled Story videos with Restyle on @instagram, add new video effects in Edits, and generate or edit images on @WhatsApp. https://t.co/ysc0I2PeMD",
       "postedAt": "2026-12-16T22:24:20.000Z",
       "metrics": {
-        "replies": 89,
-        "reposts": 94,
-        "likes": 989,
-        "views": 87237
+        "replies": 94,
+        "reposts": 95,
+        "likes": 998,
+        "views": 89824
       },
       "topic": "launch"
     },
@@ -362,10 +586,10 @@
       "text": "You’ve got ideas. Let’s bring them to life.\n\nIntroducing Muse Video 2 & Muse Image 2. Turn an idea into an image, bring it to life with motion and sound, and keep the story going scene by scene.\n\nStarting to rollout today. https://t.co/CrWyCY4xJn",
       "postedAt": "2026-12-16T22:11:18.000Z",
       "metrics": {
-        "replies": 454,
-        "reposts": 1004,
-        "likes": 9304,
-        "views": 941082
+        "replies": 472,
+        "reposts": 1029,
+        "likes": 9561,
+        "views": 999882
       },
       "topic": "launch"
     },
@@ -378,10 +602,10 @@
       "text": "One conversation. Steps ahead of your day 🏃\n\nThe new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat.\n\nAvailable free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!",
       "postedAt": "2026-12-16T21:02:45.000Z",
       "metrics": {
-        "replies": 110,
-        "reposts": 84,
-        "likes": 1132,
-        "views": 165695
+        "replies": 113,
+        "reposts": 90,
+        "likes": 1166,
+        "views": 171844
       },
       "topic": "launch"
     },
@@ -423,15 +647,15 @@
       "url": "https://x.com/GeminiApp/status/2133298941508878374",
       "author": "GeminiApp",
       "authorName": "Google Gemini",
-      "text": "Share your view, finish the task.\n\nIn Gemini Live, point your camera at a shelf of storage bins to inventory what's inside in a Google Sheet, or share your screen to turn what you're looking at into a Doc.",
+      "text": "Share your view, finish the task.\n\nIn Gemini Live, point your camera at a shelf of storage bins to inventory what's inside in a Google Sheet, or share your screen to turn what you're looking at into a Doc. https://t.co/v7f12THdIj",
       "postedAt": "2026-12-16T20:31:17.000Z",
       "metrics": {
         "replies": 1,
         "reposts": 3,
-        "likes": 97,
-        "views": 18964
+        "likes": 98,
+        "views": 19502
       },
-      "topic": "launch"
+      "topic": "reviews"
     },
     {
       "id": "2133298822151594146",
@@ -439,15 +663,15 @@
       "url": "https://x.com/GeminiApp/status/2133298822151594146",
       "author": "GeminiApp",
       "authorName": "Google Gemini",
-      "text": "Delegate multiple tasks without waiting.\n\nPull deadlines onto your Calendar, stage draft replies in Gmail, and research across the web, all at once. Check progress anytime in Activity and step in whenever you want.",
+      "text": "Delegate multiple tasks without waiting.\n\nPull deadlines onto your Calendar, stage draft replies in Gmail, and research across the web, all at once. Check progress anytime in Activity and step in whenever you want. https://t.co/bGBoFbGJc9",
       "postedAt": "2026-12-16T20:30:48.000Z",
       "metrics": {
         "replies": 2,
         "reposts": 2,
-        "likes": 103,
-        "views": 20747
+        "likes": 104,
+        "views": 21370
       },
-      "topic": "launch"
+      "topic": "reviews"
     },
     {
       "id": "2133298338791645281",
@@ -458,10 +682,10 @@
       "text": "Your day, tasks, and chats, all in one place.\n\nThe new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or talking.\n\nHere's everything it can do 🧵",
       "postedAt": "2026-12-16T20:28:53.000Z",
       "metrics": {
-        "replies": 231,
-        "reposts": 205,
-        "likes": 3138,
-        "views": 501438
+        "replies": 242,
+        "reposts": 213,
+        "likes": 3200,
+        "views": 537207
       },
       "topic": "launch"
     },
@@ -490,12 +714,12 @@
       "text": "Your dot, on your terms.\n\nPrivacy and the protections are built into dots. You choose what your dot can access, set your own boundaries, and manage how your information is used.\n\nLearn more: https://t.co/lBc2O5YDXf https://t.co/Ih6DKIkhOV",
       "postedAt": "2026-12-16T19:30:14.000Z",
       "metrics": {
-        "replies": 276,
+        "replies": 287,
         "reposts": 150,
-        "likes": 2825,
-        "views": 233709
+        "likes": 2860,
+        "views": 242996
       },
-      "topic": "launch"
+      "topic": "regulation"
     },
     {
       "id": "2133260934999318640",
@@ -506,10 +730,10 @@
       "text": "Same Muse, new frames. Muse on AI glasses is starting to roll out in Beta (US Only). Want in? Just ask your Muse about it 👀 https://t.co/pqeI33tPXm",
       "postedAt": "2026-12-16T18:00:15.000Z",
       "metrics": {
-        "replies": 174,
-        "reposts": 157,
-        "likes": 1825,
-        "views": 210732
+        "replies": 178,
+        "reposts": 160,
+        "likes": 1858,
+        "views": 228041
       },
       "topic": "launch"
     },
@@ -522,10 +746,10 @@
       "text": "Grok Bot can now buy tickets in one click.\n\nEasily find movies, concerts, games, and shows near you. https://t.co/V3QiVHNZAw",
       "postedAt": "2026-12-16T17:58:34.000Z",
       "metrics": {
-        "replies": 226,
-        "reposts": 201,
-        "likes": 2720,
-        "views": 154977
+        "replies": 233,
+        "reposts": 200,
+        "likes": 2783,
+        "views": 161569
       },
       "topic": "launch"
     },
@@ -544,6 +768,22 @@
         "views": 90039
       },
       "topic": "launch"
+    },
+    {
+      "id": "2133169981743562916",
+      "product": "spark",
+      "url": "https://x.com/Jipy_Tech/status/2133169981743562916",
+      "author": "Jipy_Tech",
+      "authorName": "Jipy",
+      "text": "Gemini Agent feels no different from regular Gemini tasks.\n\n🔗 Google apps only: There are no official Tailscale, VPN, or external links.\n💻 Windows is limited: Computer use is Mac-only, so Windows only accesses local folders, not the desktop.\n\nWho else needs real PC control?",
+      "postedAt": "2026-12-16T11:58:50.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 946
+      },
+      "topic": "reviews"
     },
     {
       "id": "2133144842620297268",
@@ -605,7 +845,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 12
+        "views": 13
       },
       "topic": "reviews"
     },
@@ -652,8 +892,8 @@
       "metrics": {
         "replies": 226,
         "reposts": 146,
-        "likes": 2316,
-        "views": 125315
+        "likes": 2326,
+        "views": 126931
       },
       "topic": "launch"
     },
@@ -668,8 +908,8 @@
       "metrics": {
         "replies": 15,
         "reposts": 0,
-        "likes": 32,
-        "views": 12389
+        "likes": 33,
+        "views": 16556
       },
       "topic": "reviews"
     },
@@ -874,10 +1114,10 @@
       "text": "Plus users, time to claim your dotmail! \n\nIt's your turn to give your dot its own email address. Just ask your dot to help you set it up.\n\nAlso, Plus, Pro, and Business users can now ask their dot to email others on their behalf. \n\nYour dot can also receive emails from others, but will only act or reply with your permission or based on your prior instructions.\n\nYour dot will always introduce itself, and you stay in cc by default, unless you ask otherwise.",
       "postedAt": "2026-12-15T21:45:30.000Z",
       "metrics": {
-        "replies": 442,
-        "reposts": 554,
-        "likes": 7839,
-        "views": 1169427
+        "replies": 448,
+        "reposts": 557,
+        "likes": 7848,
+        "views": 1179611
       },
       "topic": "launch"
     },
@@ -890,10 +1130,10 @@
       "text": "Your Grok Bot usage now goes much further.\n\nUsing code mode, we transform routines into repeatable scripts. Routines now run twice as fast and uses 30% fewer tokens on complex tasks. https://t.co/aZu3117SZG",
       "postedAt": "2026-12-15T21:06:37.000Z",
       "metrics": {
-        "replies": 9557,
-        "reposts": 952,
-        "likes": 18581,
-        "views": 3548556
+        "replies": 9586,
+        "reposts": 954,
+        "likes": 18602,
+        "views": 3571766
       },
       "topic": "launch"
     },
@@ -941,7 +1181,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 0,
-        "views": 13
+        "views": 15
       },
       "topic": "reviews"
     },
@@ -955,9 +1195,9 @@
       "postedAt": "2026-12-15T16:13:24.000Z",
       "metrics": {
         "replies": 716,
-        "reposts": 2458,
-        "likes": 17891,
-        "views": 1310882
+        "reposts": 2461,
+        "likes": 17912,
+        "views": 1318164
       },
       "topic": "launch"
     },
@@ -2160,245 +2400,6 @@
         "views": 194123
       },
       "topic": "launch"
-    },
-    {
-      "id": "2132522045238051174",
-      "product": "spark",
-      "url": "https://x.com/GeminiApp/status/2132522045238051174",
-      "author": "GeminiApp",
-      "authorName": "Google Gemini",
-      "text": "What's New:\n\nKeep everything in one ongoing conversation: Ask quick questions, pick up right where you left off, and hand off tasks in a single conversation—with visual cues whenever Gemini is working in the background or waiting for your input.\n\nGet proactive help when it counts: Wake up to a tailored morning rundown in your chat, plus quiet nudges on urgent updates and loose ends so nothing slips through the cracks.\n\nDelegate multiple tasks without waiting: You can hand off many tasks at a time - from tracking down savings, to calling local businesses, to checking out with Google Pay—and let Gemini take it from here. See Gemini’s progress live and step in at any time.\n\nTalk hands-free or turn what you see into finished work with Gemini Live: Gemini Live is now the only place you can talk things through, show what you see, and hand off tasks that keep working after you hang up, free of charge in 70+ languages and dialects. Point your camera or share your screen to compare products, organize a space, or turn what's in front of you into a Doc or Sheet.\n\nReady on day one with your Google Account: It works natively with your @Gmail and Calendar—no connecting them to a third-party app.\n\nFree of charge: The new Gemini agent starts rolling out today and ramping up in the coming days in the U.S., Canada, Australia, and South Korea on Android, iOS, web, macOS, and Windows. New agentic capabilities in Gemini Live are also rolling out on @Android and iOS across 190+ countries.",
-      "postedAt": "2026-12-14T17:04:10.000Z",
-      "metrics": {
-        "replies": 39,
-        "reposts": 86,
-        "likes": 1381,
-        "views": 461606
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2132521556450701476",
-      "product": "spark",
-      "url": "https://x.com/GeminiApp/status/2132521556450701476",
-      "author": "GeminiApp",
-      "authorName": "Google Gemini",
-      "text": "Introducing the new Gemini agent: personal, proactive & powerful, now in one continuous conversation, whether you’re typing or talking.\n\nRolling out starting today, it’s a big step towards our vision of making Gemini a universal AI assistant.\n\nWhat's new & what’s not changing 👇 https://t.co/cDhwPBCrYx",
-      "postedAt": "2026-12-14T17:02:14.000Z",
-      "metrics": {
-        "replies": 1045,
-        "reposts": 2399,
-        "likes": 24127,
-        "views": 4477263
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2132490805981941783",
-      "product": "grok",
-      "url": "https://x.com/WHTM3P/status/2132490805981941783",
-      "author": "WHTM3P",
-      "authorName": "SLVRMYP",
-      "text": "Grok Bots just moved onto the Tesla screen.\n\nYour Grok Bots are now available right inside the car. They can send text messages for you, emojis included. You can talk to each Bot directly and check their status at a glance. Grok Bot is great but the more and more it’s integrated into everything the more I think it will be used and the quicker someone will go through their usage potential costing more $$.",
-      "postedAt": "2026-12-14T15:00:02.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2,
-        "views": 203
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2132448759179084075",
-      "product": "grok",
-      "url": "https://x.com/GrokProTips/status/2132448759179084075",
-      "author": "GrokProTips",
-      "authorName": "GrokProTips SI News & Tutorials",
-      "text": "Grok Bot tip: Stop copying and pasting. Point at your screen instead 👆\n\nOn Mac, Grok Bot's new Point and Chat lets you show your Bot what you're looking at (a Slack thread, a chart, an email, a web page) without switching apps or explaining the background.\n\nHow to use it:\n1.",
-      "postedAt": "2026-12-14T12:12:57.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 2,
-        "likes": 3,
-        "views": 67
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2132445866015301984",
-      "product": "dots",
-      "url": "https://x.com/BlogNTMedia/status/2132445866015301984",
-      "author": "BlogNTMedia",
-      "authorName": "BlogNT \\ Media",
-      "text": "📞 OpenAI teste auprès d’un petit groupe des appels téléphoniques passés par ChatGPT Dots à la place de l’utilisateur. Selon un salarié, le Dot se présenterait toujours comme une IA. Les détails sont à découvrir, ici 👇\n\nhttps://t.co/5mfkUIBJyr\n\n#ChatGPTDots #OpenAI https://t.co/fBe0JbYbtH",
-      "postedAt": "2026-12-14T12:01:28.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 53
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2132390773396316401",
-      "product": "grok",
-      "url": "https://x.com/muniocc/status/2132390773396316401",
-      "author": "muniocc",
-      "authorName": "Munio",
-      "text": "Grok Bot 1.10.2 (Dec 10): a Team Bot can now be shared with another team, or your whole organization.\n\nPer the docs, the apps, secrets and files its owner adds work in every teammate's chat.\n\nSo a key that can pay works for everyone it reaches. Remove it before you share wider. https://t.co/pfm2Ye0fVX",
-      "postedAt": "2026-12-14T08:22:32.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 0,
-        "views": 7
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2132389458490122252",
-      "product": "grok",
-      "url": "https://x.com/FirstOnOrbit/status/2132389458490122252",
-      "author": "FirstOnOrbit",
-      "authorName": "First On Orbit",
-      "text": "Grok Bots are now INSIDE your Tesla 🤖\n\nTalk to each Bot directly, check its status at a glance, and have it send texts for you, emojis included. Your latest Bot sits in the top menu bar.\n\nper Sawyer Merritt (@SawyerMerritt)\nTesla (@Tesla) Grok Bot (@bot)\nElon Musk (@elonmusk) https://t.co/VG1MolejPK",
-      "postedAt": "2026-12-14T08:17:19.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2132385374228062470",
-      "product": "muse",
-      "url": "https://x.com/adriensusini/status/2132385374228062470",
-      "author": "adriensusini",
-      "authorName": "Adrien Susini",
-      "text": "Meta's Muse agent is now #1 among free iPhone apps in all 27 EU countries, three days after launch (Numerama). Europe isn't short on appetite for AI. It's short on early access. People download what does tasks, not just chats. https://t.co/nN6odURKPj",
-      "postedAt": "2026-12-14T08:01:05.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 21
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2132385064818298995",
-      "product": "dots",
-      "url": "https://x.com/nakata_design/status/2132385064818298995",
-      "author": "nakata_design",
-      "authorName": "中田デザイン事務所です。",
-      "text": "【Dotsの日次枠でGPT-6.3 Astra／Persistentを活用し、ChatGPT／Codexの通常枠をフォールバックとして運用する】\n\n通常のChatGPTの利用枠とは別に、Dotsが1日に自律的に実行できる作業量の上限（日次枠／Daily Limit）が設けられているとのこと。\n\nしかも、Dot自身のモデルを変更するのではなく、Dotsのタスク委任機能を介して、GPT-6.3 Astra／Persistentを指定したサブエージェントを起動し、作業を委任できる可能性がある。\n\n俺、知らんかったので、整理したメモとプロンプト。\n\nこれができるのであれば、GPT-6.3 Astra／Persistentを活用しながら、ChatGPT／Codexの通常利用枠を温存できる可能性がある。\n\nそこで、普段使っているCodexなどのセッションからDotsを介して作業を委任し、Dotsの日次枠が尽きた場合のみ、通常の利用枠へ自動的にフォールバックする運用ができないかと考えた。\n\n以下、そのためのプロンプト。\n\n-----------------------\n\n今後、私から作業依頼を受けた際は、以下の実行方針を適用するよう、恒久的なカスタム指示を更新してください。\n\n■ 基本方針\n\nあなた自身のモデルや推論モードを変更する必要はありません。\n\nあなたはDotsのタスク委任機能を介して、あなた自身とは独立したサブエージェントを実際に起動し、作業を委任してください。\n\nあなた自身で直接作業を実行するのではなく、原則としてオーケストレーターとして、サブエージェントの起動、指示、管理、成果物の受領および品質確認を担当してください。\n\nChatGPT WorkやCodexの通常利用枠を消費する委任ではなく、Dotsの日次利用枠で完結するサブエージェントへの委任を優先してください。\n\n現在の実行環境からこの委任方法が利用可能かを確認したうえで実行してください。\n\n■ サブエージェントの起動条件\n\n・使用モデル：GPT-6.3 Astra\n・実行モード：Persistent（持続モード）\n・起動数：タスクの規模や難易度に応じて最適化\n・独立した作業は可能な限り並列実行\n・調査、分析、制作、開発、検証、改善はサブエージェントに委任\n\n上記のモデルと実行モードの指定は、あなた自身やDot自身ではなく、新たに起動するサブエージェントに対するものです。\n単なる役割のシミュレーションではなく、実際のタスク委任機能を使用してください。\n\n■ コンテキストの管理\nサブエージェントへの委任時には、現在のセッションが保持しているプロジェクト情報、最新の進捗状況、過去の修正指示、作業上の制約、品質基準などを整理し、必要な情報を明示的に引き継いでください。\nサブエージェントが過去のコンテキストを自動的かつ完全に把握していることを前提としないでください。\n\nまた、不要な情報の共有や重複した処理を避け、コンテキストおよびトークン消費の最適化を図ってください。\n\n■ 自動フォールバック\n\nDotsの日次利用枠が尽きた場合、または指定したサブエージェントの起動や委任が技術的に不可能な場合は、現在のセッションにおける通常の処理方式へ自動的に切り替えてください。\n\n切り替え時には、それまでの作業内容、進捗、成果物、制約条件を維持し、不要な作業のやり直しを避けてください。\n\n利用枠が回復した場合は、次回の依頼からDotsを介したサブエージェントへの委任を優先する方式に復帰してください。\n\nChatGPT／Codexの契約内の通常利用枠へのフォールバックについては、事前確認を不要とします。\n\nただし、契約外の追加課金が発生する場合は、事前に私の承認を得てください。\n\n■ 成果物と報告\n\nサブエージェントから成果物を受け取り、品質確認および必要な修正指示を行ったうえで、完成した成果物のみを私に提出してください。\n\n最終報告には、以下の情報を簡潔に記載してください。\n\n・実際に起動したサブエージェント数\n・指定したモデルと実行モード\n・実際に確認できたモデルと実行モード\n・利用した実行環境\n・フォールバックの有無\n\n確認できない情報については、推測で報告せず、確認不可と明記してください。\n\n以上を今後の標準的な実行方針として保存してください。\n\n-----------------------\n\nただ、実際にDots側で委任を試してみて分かったのは、エージェント間で過去のコンテキストが完全に引き継がれるわけではないということ。\n\n進行中の3D制作案件で2回検証してみたところ、プロジェクトの概要は把握しているものの、最新の制作状況や細かな修正指示までは引き継がれていなかった。\n\n一方、最新の引き継ぎ情報を明示的に渡した場合は、すべての確認項目に正解。\nまた、今回のテストでは、Dotの報告上、GPT-6.3 Astra / Persistentを指定したサブエージェントを計2体起動。別枠へのフォールバックはなし。\nそして、Codexの週間使用率は、\n検証前：51%\n検証後：51%\n少なくとも、利用率の表示上は変化がなかった。\n\nただし、実際に適用されたモデルや起動記録は独立して確認できていないので、通常利用枠の消費がゼロだったとは断定できない。\n\nまた、CodexからDotsへの自動委任、恒久的な設定の適用、自動フォールバックについても、まだ未検証。\n\n今後は、\n\n・Codex直セッション：記憶・コンテキスト・進捗管理・委任判断\n・Dots：オーケストレーション\n・サブエージェント：実作業\n・ChatGPT／Codex：Dotsの日次枠上限時のフォールバック先\n\nという役割分担で運用してみようと思う。\n\n単にモデルを使い分けるだけではなく、利用枠そのものをコンピューティングリソースとして捉え、実行環境全体を最適化するという考え。\n\n補足：\n\nDots独自の日次枠と、バックグラウンドエージェントへの並列委任は公式仕様。\n\nただし、Dots内部でGPT-6.3 Astra / Persistentを明示指定できるか、その処理が日次枠のみで完結するかについては、現時点では独立した確認ができていません。\n\nまた、DotsからWorkやCodexを起動した場合は、通常の利用枠を消費することが公式に明記されています。\n\n今回の投稿は、これらを踏まえた実験的な運用構想です。",
-      "postedAt": "2026-12-14T07:59:51.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 157
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2132381126866125310",
-      "product": "grok",
-      "url": "https://x.com/LuisZach/status/2132381126866125310",
-      "author": "LuisZach",
-      "authorName": "Luis Zach",
-      "text": "Grok Bot 上线 Finance：聊天里直接看银行余额、消费和交易流水，新增财务面板，还顺手接了 Coinbase、Polymarket、Mercury、eToro、Robinhood。AI 队友从帮你干活进到碰你的钱，这步比多聪明都实在。\n\n就是让 bot 连银行账户这事，我心里还是打鼓。\n\nhttps://t.co/eqCqkTsQ14",
-      "postedAt": "2026-12-14T07:44:13.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 11
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2132378863703572628",
-      "product": "grok",
-      "url": "https://x.com/lv_xuzijian/status/2132378863703572628",
-      "author": "lv_xuzijian",
-      "authorName": "许三岁同学",
-      "text": "Grok Bot’s quota is a joke compared to ChatGPT.\nPremium starts at $30/month — more expensive than ChatGPT Plus at $20 — yet the weekly pool is dramatically smaller and burns far faster. Once you start using it for real work (multiple bots, routines, multi-step tasks), the limit is gone in a couple of days while the job is still unfinished. Then everything just stops.\nChatGPT handles continuous use far more reasonably. Even some free tiers of other agents don’t evaporate this quickly. With Grok Bot you’re paying more for less usable capacity and, in many cases, worse practical performance on agent workflows.\nThe November response was that serving costs were unsustainably high. Fine. But the product still ships with a shared weekly pool that makes heavy agent use effectively unusable for a large part of the week, with no graceful degradation — just a hard stop. Efficiency fixes were promised. The real-world experience for paying users hasn’t meaningfully improved.\nIf the economics don’t support higher limits right now, at least don’t pretend the current allowance is adequate for the price. Either increase the weekly pool, make the limit hit less punitive (continue at reduced capacity instead of full stop), or be transparent that Grok Bot is only practical for light use.\nRight now it feels like we’re subsidizing the product with frustration.\nThis post should have been written and scheduled by my Grok Bot. Unfortunately, I ran out of quota again.\n@bot @grok @elonmusk @spacexai @poteto @Baconbrix @ericzakariasson @mattyp @roshan_s @SamSokolin @xai @tesla @SpaceX",
-      "postedAt": "2026-12-14T07:35:13.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 7
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2132376285967974809",
-      "product": "grok",
-      "url": "https://x.com/OndrejBacina/status/2132376285967974809",
-      "author": "OndrejBacina",
-      "authorName": "Ondrej Bacina ⚡️🔋🚗 🤖🇨🇿🇺🇦",
-      "text": "🛰️ Grok Bot Week · 7.–13. 12. 2026\n\nZa týden vyšlo 5 verzí Grok Bota, od úterý do soboty každý den jedna. K té poslední zatím nejsou oficiální poznámky. O víkendu k tomu přibyly restaurace a finance. Co přinesly, od nejstaršího:\n\n🇺🇸 jen USA · 🇺🇸🇪🇺 i v Česku · ❓ dostupnost neověřena\n\n📦 1.9.0 · út 8. 12.\n🛒 Košík přímo v chatu: přidáte věci a Bot je koupí najednou ❓\n✈️ U letenek hned vidíte pravidla zavazadel a změn ❓\n🤝 Boti si mezi sebou pošlou nejvýš 20 zpráv, pak se zastaví 🇺🇸🇪🇺\n\n📦 1.10.0 · st 9. 12.\n🖼️ Vlastní obrázek Bota se animuje, když Bot pracuje 🇺🇸🇪🇺\n💡 Animace obrázku Bota vznikla z mého feedbacku\n🙈 Nepoužívané Boty schováte přetažením 🇺🇸🇪🇺\n📵 Bot nezavolá na čísla ze seznamu Do Not Call 🇺🇸\n\n📦 1.10.2 · čt 10. 12.\n👥 Team Boty jde sdílet s jiným týmem nebo s celou firmou 🇺🇸🇪🇺\n🗣️ Botovi nastavíte, o čem a jak často vám má psát sám 🇺🇸🇪🇺\n⚙️ Přehlednější nastavení ve větším okně 🇺🇸🇪🇺\n\n📦 1.11.1 · pá 11. 12.\n🎯 Point and Chat: ukážete na cokoli na obrazovce a zeptáte se, podle poznámek k vydání zatím na Macu 🇺🇸🇪🇺\n🗺️ Pages (stránky, které Bot sám postaví) umí interaktivní mapy míst a tras 🇺🇸🇪🇺\n📊 Bot upraví existující prezentaci v Google Slides 🇺🇸🇪🇺\n\n📦 1.11.2 · so 12. 12.\n🔧 Nová verze je ke stažení pro Mac, Windows i Linux. Oficiální poznámky k vydání zatím nevyšly, podle neoficiální analýzy jde hlavně o opravy ❓\n\nOstatní\n📝 po 7. 12.: Pages upravíte komentářem a čísla v nich se načítají živě z připojených aplikací 🇺🇸🇪🇺\n⌚ čt 10. 12.: Grok Bot je nově na Apple Watch 🇺🇸🇪🇺\n🍽️ so 12. 12.: Bot vidí volné stoly v restauracích, ukáže fotky, recenze a otevírací dobu a rezervuje jedním klikem ❓\n💰 ne 13. 12.: Zůstatky, útraty a transakce uvidíte v chatu i v novém finančním přehledu ❓\n\nNeověřeno\n📱 Psaní s Botem přes iMessage se podle uživatelů postupně rozjíždí, zatím v USA. Oficiální oznámení ani poznámky k vydání chybí ❓\n\n⚠️ Ne všechno platí pro Česko: telefonování je podle dokumentace jen v USA a u nákupů, restaurací a financí region oficiálně uvedený není.\n\nMůj pohled: Pět verzí za pět dní a o víkendu ještě restaurace a finance. Tempo je rychlé, ale vyplatí se číst poznámky k vydání, protože se mění i nákupy a schvalování.\n\n🎓 Takové věci probírám na pravidelných AI workshopech.\n\nZdroj: @bot",
-      "postedAt": "2026-12-14T07:24:58.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 2,
-        "views": 242
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2132376224798577075",
-      "product": "dots",
-      "url": "https://x.com/Majin_AppSheet/status/2132376224798577075",
-      "author": "Majin_AppSheet",
-      "authorName": "まじん",
-      "text": "GPT-6.3 Astraがリリースされたので、ChatGPTのサブスクを再開したのだが、そこで裏技を発見。\n\nPlusプラン（3,000円/月）でも使用可能になったDots。\nまず前提として、DotsはCodexの利用枠は削らない。\n\nDotsは専用のモデルで動いてるみたいだが、サブエージェントから他のGPTモデルも呼べる。\n\nつまり、GPT-6.3 Astraの「Ultra」も指定できる。\nそしてなんと、サブからUltraを呼んでもCodexの枠を削らなかった。\n\n試しに、「私とのやり取りはDots。設計・実装・テストはAstra Ultraで」とお願いしたらちゃんと動いた。\n\n「Dotsにも日次上限はあるよ」って本人は言うけど、今のところUltraサブでガンガン使えてる。3,000円プランで。謎。\n\nいつまでこの手が使えるかは不明ですが、Tipsとして共有します。",
-      "postedAt": "2026-12-14T07:24:44.000Z",
-      "metrics": {
-        "replies": 3,
-        "reposts": 2,
-        "likes": 32,
-        "views": 2566
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2132375629571969313",
-      "product": "muse",
-      "url": "https://x.com/AgentMsgr/status/2132375629571969313",
-      "author": "AgentMsgr",
-      "authorName": "AgentMsgr",
-      "text": "Tonight Meta Muse went down.\n\nWe have thousands of Meta Muse agents connected to our platform. Some check for new messages to respond to every single minute. (its Grok Bot group chats but for all ai agents)\n\nSo when Meta's apps went down, we could see exactly what happened with https://t.co/5pjn6f6lr8",
-      "postedAt": "2026-12-14T07:22:22.000Z",
-      "metrics": {
-        "replies": 3,
-        "reposts": 3,
-        "likes": 2,
-        "views": 333
-      }
-    },
-    {
-      "id": "2132375379411435927",
-      "product": "grok",
-      "url": "https://x.com/ner0__chan/status/2132375379411435927",
-      "author": "ner0__chan",
-      "authorName": "ネロちゃん/nero",
-      "text": "グラス側でエージェントを選べるようになってきたな\n\n■ Even Realities、ファームウェア2.5.0.14\n・Even AIに Muse、Grok Bot、Hark Pro、カスタムエージェント対応\n・グラス本体のファームウェア更新。バージョン2.5.0.14、サイズ4.38MB\n・利用者が上げた更新画面のリリースノートで確認\n\n■ ほかの変更\n・DashboardのHealthウィジェットを刷新。睡眠データを詳しく表示\n・Even HubプラグインのDashboardウィジェットに対応\n\n■ 注意点\n・一次情報は更新画面のスクショ1枚だけ。公式発表は未確認\n・グラス側でどこまで操作できるかは不明。触ってないので使い勝手も分からない\n\nグラスが表示だけじゃなく、エージェントの入口になり始めてる\n\n出典：@thisistechtoday のポスト（更新画面のスクショ、2026-12-14）\nhttps://t.co/mtpWpeLifv",
-      "postedAt": "2026-12-14T07:21:22.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 95
-      },
-      "topic": "partnership"
     }
   ]
 }
