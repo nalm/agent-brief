@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-17T08:27:07.693Z",
+  "updatedAt": "2026-12-18T00:26:17.555Z",
   "items": [
+    {
+      "id": "2133703414232367600",
+      "product": "grok",
+      "url": "https://x.com/bot/status/2133703414232367600",
+      "author": "bot",
+      "authorName": "Grok Bot",
+      "text": "We've added 150+ new connectors to Grok Bot this month.\n\nYou can also connect your entire Google Workspace or Microsoft 365 account in one click. https://t.co/Xtz6QPtcIV",
+      "postedAt": "2026-12-17T23:18:30.000Z",
+      "metrics": {
+        "replies": 193,
+        "reposts": 94,
+        "likes": 1430,
+        "views": 56257
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2133623674796392540",
+      "product": "spark",
+      "url": "https://x.com/GeminiApp/status/2133623674796392540",
+      "author": "GeminiApp",
+      "authorName": "Google Gemini",
+      "text": "The new Gemini agent is now available free of charge for eligible users in the U.S., Canada, Australia, and South Korea on @Android, iOS, web, macOS, and Windows. Tap Agent in Gemini's left menu to try it out.\n\nHow have you been using the new Gemini agent so far? Share your favorite moment in the replies 💬",
+      "postedAt": "2026-12-17T18:01:39.000Z",
+      "metrics": {
+        "replies": 28,
+        "reposts": 10,
+        "likes": 119,
+        "views": 21786
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2133623536015360270",
+      "product": "spark",
+      "url": "https://x.com/GeminiApp/status/2133623536015360270",
+      "author": "GeminiApp",
+      "authorName": "Google Gemini",
+      "text": "Last-minute hosting save: A table for a holiday party was delayed in the mail, so Gemini flagged it, helped call a local rental shop, and lined up an option for the next day, tablecloth included.\n\nCredits caught before midnight: Gemini found $100 in expiring credits buried in old emails, with just hours left to use them.\n\nBeat-the-clock parent admin: The moment a school posted its January pre-K info night, Gemini sent a heads-up with a 1-tap option to add it to Calendar. A morning check-in also caught a late e-signature request, a missed school form, and an overlapping invite.\n\nConnecting the dots: A reminder about an insurance task came with the exact document needed, pulled straight from @GooglePhotos.\n\nSnap it, file it: One quick photo of a document, and Gemini filed it in the right @GoogleDrive folder. No more digging for where it should go.\n\nTracking down real-time updates: When a carrier's site wouldn't cooperate, Gemini found another way to get the latest delivery status. Another time, it pulled a live train arrival time straight from the rail line's tracker.\n\nTrip-aware ideas: Ahead of a weekend in Scottsdale and Thanksgiving in North Carolina, Gemini pulled up things to do nearby in @GoogleMaps before anyone asked and helped book dinner.\n\nRemembering the little things: With a niece's birthday coming up, Gemini suggested gift ideas early. Days later, it checked back in on a trip that was still being planned.",
+      "postedAt": "2026-12-17T18:01:06.000Z",
+      "metrics": {
+        "replies": 4,
+        "reposts": 8,
+        "likes": 131,
+        "views": 25830
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2133623342573949182",
+      "product": "spark",
+      "url": "https://x.com/GeminiApp/status/2133623342573949182",
+      "author": "GeminiApp",
+      "authorName": "Google Gemini",
+      "text": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped us stay on top of things 👇",
+      "postedAt": "2026-12-17T18:00:20.000Z",
+      "metrics": {
+        "replies": 68,
+        "reposts": 41,
+        "likes": 1332,
+        "views": 102824
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2133595341396013107",
+      "product": "muse",
+      "url": "https://x.com/Muse/status/2133595341396013107",
+      "author": "Muse",
+      "authorName": "Muse",
+      "text": "Dinner at the door has a nice ring to it.\n\n@ubereats is now on Muse. Ask your Muse to help find what you’re craving and place your order, so you can stay cozy. https://t.co/TWFMMjMnUD",
+      "postedAt": "2026-12-17T16:09:04.000Z",
+      "metrics": {
+        "replies": 43,
+        "reposts": 101,
+        "likes": 1178,
+        "views": 73310
+      },
+      "topic": "partnership"
+    },
+    {
+      "id": "2133577965388660996",
+      "product": "muse",
+      "url": "https://x.com/Muse/status/2133577965388660996",
+      "author": "Muse",
+      "authorName": "Muse",
+      "text": "Room for your shopping list and a little savings. 🛒💙\n\nGet $25 off your first eligible @walmart order through Muse when you spend $100 or more. Offer applied automatically, so you can focus on your list.\n\nTerms and conditions: https://t.co/WdWGMFK9Pm https://t.co/lkTw2FKXQK",
+      "postedAt": "2026-12-17T15:00:01.000Z",
+      "metrics": {
+        "replies": 40,
+        "reposts": 27,
+        "likes": 566,
+        "views": 45831
+      },
+      "topic": "pricing"
+    },
     {
       "id": "2133478470848295086",
       "product": "muse",
@@ -234,10 +330,10 @@
       "text": "Your next creative phase starts here✨\n\nCreate a world of your own with your Muse, set it in motion, and tell your story with visuals and sound.\n\nStarting to rollout today. https://t.co/PBDttwtMgT",
       "postedAt": "2026-12-16T22:42:28.000Z",
       "metrics": {
-        "replies": 46,
-        "reposts": 38,
-        "likes": 372,
-        "views": 26281
+        "replies": 66,
+        "reposts": 49,
+        "likes": 504,
+        "views": 39080
       },
       "topic": "launch"
     },
@@ -247,13 +343,13 @@
       "url": "https://x.com/Meta/status/2133327392387268783",
       "author": "Meta",
       "authorName": "Meta",
-      "text": "Our most capable models for creating and editing video and images are starting to roll out today. Create videos and images in @muse, turn photos into styled Story videos with Restyle on @instagram, add new video effects in Edits, and generate or edit images on @WhatsApp.\n\nhttps://t.co/B2w8f7dk5P",
+      "text": "Our most capable models for creating and editing video and images are starting to roll out today. Create videos and images in @muse, turn photos into styled Story videos with Restyle on @instagram, add new video effects in Edits, and generate or edit images on @WhatsApp. https://t.co/ysc0I2PeMD",
       "postedAt": "2026-12-16T22:24:20.000Z",
       "metrics": {
-        "replies": 66,
-        "reposts": 60,
-        "likes": 634,
-        "views": 52918
+        "replies": 89,
+        "reposts": 94,
+        "likes": 989,
+        "views": 87237
       },
       "topic": "launch"
     },
@@ -266,10 +362,10 @@
       "text": "You’ve got ideas. Let’s bring them to life.\n\nIntroducing Muse Video 2 & Muse Image 2. Turn an idea into an image, bring it to life with motion and sound, and keep the story going scene by scene.\n\nStarting to rollout today. https://t.co/CrWyCY4xJn",
       "postedAt": "2026-12-16T22:11:18.000Z",
       "metrics": {
-        "replies": 302,
-        "reposts": 726,
-        "likes": 6307,
-        "views": 505274
+        "replies": 454,
+        "reposts": 1004,
+        "likes": 9304,
+        "views": 941082
       },
       "topic": "launch"
     },
@@ -282,10 +378,10 @@
       "text": "One conversation. Steps ahead of your day 🏃\n\nThe new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat.\n\nAvailable free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!",
       "postedAt": "2026-12-16T21:02:45.000Z",
       "metrics": {
-        "replies": 83,
-        "reposts": 66,
-        "likes": 731,
-        "views": 79705
+        "replies": 110,
+        "reposts": 84,
+        "likes": 1132,
+        "views": 165695
       },
       "topic": "launch"
     },
@@ -298,10 +394,10 @@
       "text": "Free of charge across devices.\n\nThe new Gemini agent is available for eligible users in the U.S., Canada, Australia, and South Korea on @Android, iOS, web, macOS, and Windows. Find it in the \"Agent\" tab in Gemini's left menu.\n\nRead more about how it works: https://t.co/dIVhUEmQwu",
       "postedAt": "2026-12-16T20:32:57.000Z",
       "metrics": {
-        "replies": 7,
+        "replies": 9,
         "reposts": 2,
-        "likes": 91,
-        "views": 21170
+        "likes": 117,
+        "views": 27370
       },
       "topic": "launch"
     },
@@ -327,13 +423,13 @@
       "url": "https://x.com/GeminiApp/status/2133298941508878374",
       "author": "GeminiApp",
       "authorName": "Google Gemini",
-      "text": "Share your view, finish the task.\n\nIn Gemini Live, point your camera at a shelf of storage bins to inventory what's inside in a Google Sheet, or share your screen to turn what you're looking at into a Doc. https://t.co/v7f12THdIj",
+      "text": "Share your view, finish the task.\n\nIn Gemini Live, point your camera at a shelf of storage bins to inventory what's inside in a Google Sheet, or share your screen to turn what you're looking at into a Doc.",
       "postedAt": "2026-12-16T20:31:17.000Z",
       "metrics": {
         "replies": 1,
-        "reposts": 1,
-        "likes": 41,
-        "views": 7590
+        "reposts": 3,
+        "likes": 97,
+        "views": 18964
       },
       "topic": "launch"
     },
@@ -348,8 +444,8 @@
       "metrics": {
         "replies": 2,
         "reposts": 2,
-        "likes": 75,
-        "views": 14705
+        "likes": 103,
+        "views": 20747
       },
       "topic": "launch"
     },
@@ -362,10 +458,10 @@
       "text": "Your day, tasks, and chats, all in one place.\n\nThe new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or talking.\n\nHere's everything it can do 🧵",
       "postedAt": "2026-12-16T20:28:53.000Z",
       "metrics": {
-        "replies": 169,
-        "reposts": 151,
-        "likes": 2334,
-        "views": 265145
+        "replies": 231,
+        "reposts": 205,
+        "likes": 3138,
+        "views": 501438
       },
       "topic": "launch"
     },
@@ -375,13 +471,13 @@
       "url": "https://x.com/Google/status/2133291714932552110",
       "author": "Google",
       "authorName": "Google",
-      "text": "Gemini Live 1 brings warmer, clearer, and steadier voices across 70+ languages, leading alongside Duplex 1 on Hume's Real World VoiceEQ leaderboard for natural-sounding speech.\n\nIt's rolling out today to Gemini Live in the @GeminiApp so you can talk through tasks, show what you see, and hand off work that finishes in the background after your chat ends.",
+      "text": "Gemini Live 1 brings warmer, clearer, and steadier voices across 70+ languages, leading alongside Duplex 1 on Hume's Real World VoiceEQ leaderboard for natural-sounding speech.\n\nIt's rolling out today to Gemini Live in the @GeminiApp so you can talk through tasks, show what you https://t.co/LYRSeUNAj1",
       "postedAt": "2026-12-16T20:02:34.000Z",
       "metrics": {
         "replies": 2,
-        "reposts": 8,
-        "likes": 82,
-        "views": 26652
+        "reposts": 9,
+        "likes": 92,
+        "views": 31950
       },
       "topic": "launch"
     },
@@ -394,12 +490,12 @@
       "text": "Your dot, on your terms.\n\nPrivacy and the protections are built into dots. You choose what your dot can access, set your own boundaries, and manage how your information is used.\n\nLearn more: https://t.co/lBc2O5YDXf https://t.co/Ih6DKIkhOV",
       "postedAt": "2026-12-16T19:30:14.000Z",
       "metrics": {
-        "replies": 216,
-        "reposts": 120,
-        "likes": 2299,
-        "views": 135647
+        "replies": 276,
+        "reposts": 150,
+        "likes": 2825,
+        "views": 233709
       },
-      "topic": "regulation"
+      "topic": "launch"
     },
     {
       "id": "2133260934999318640",
@@ -410,10 +506,10 @@
       "text": "Same Muse, new frames. Muse on AI glasses is starting to roll out in Beta (US Only). Want in? Just ask your Muse about it 👀 https://t.co/pqeI33tPXm",
       "postedAt": "2026-12-16T18:00:15.000Z",
       "metrics": {
-        "replies": 155,
-        "reposts": 141,
-        "likes": 1551,
-        "views": 138717
+        "replies": 174,
+        "reposts": 157,
+        "likes": 1825,
+        "views": 210732
       },
       "topic": "launch"
     },
@@ -426,10 +522,10 @@
       "text": "Grok Bot can now buy tickets in one click.\n\nEasily find movies, concerts, games, and shows near you. https://t.co/V3QiVHNZAw",
       "postedAt": "2026-12-16T17:58:34.000Z",
       "metrics": {
-        "replies": 176,
-        "reposts": 169,
-        "likes": 2383,
-        "views": 127388
+        "replies": 226,
+        "reposts": 201,
+        "likes": 2720,
+        "views": 154977
       },
       "topic": "launch"
     },
@@ -554,10 +650,10 @@
       "text": "chai’ll be there soon, India 🍵 Muse is headed your way!\n\navailable on iOS, coming soon to Android https://t.co/xmNVu6hVuE",
       "postedAt": "2026-12-16T04:48:28.000Z",
       "metrics": {
-        "replies": 217,
-        "reposts": 142,
-        "likes": 2263,
-        "views": 119357
+        "replies": 226,
+        "reposts": 146,
+        "likes": 2316,
+        "views": 125315
       },
       "topic": "launch"
     },
@@ -759,13 +855,13 @@
       "url": "https://x.com/ChatGPT/status/2132955234834272260",
       "author": "ChatGPT",
       "authorName": "ChatGPT",
-      "text": "With its own email, your dot can do things like:\n\n- Email local venues and compare quotes for your team dinner.\n\n- Email your team for project updates and turn the replies into a weekly recap.\n\n- Email each launch partner their quote for approval, track sign-offs, and follow up",
+      "text": "With its own email, your dot can do things like:\n\n- Email local venues and compare quotes for your team dinner.\n\n- Email your team for project updates and turn the replies into a weekly recap.\n\n- Email each launch partner their quote for approval, track sign-offs, and follow up with anyone who hasn't replied by the deadline.",
       "postedAt": "2026-12-15T21:45:31.000Z",
       "metrics": {
-        "replies": 22,
+        "replies": 23,
         "reposts": 14,
-        "likes": 270,
-        "views": 80359
+        "likes": 277,
+        "views": 85999
       },
       "topic": "launch"
     },
@@ -775,13 +871,13 @@
       "url": "https://x.com/ChatGPT/status/2132955232338424057",
       "author": "ChatGPT",
       "authorName": "ChatGPT",
-      "text": "Plus users, time to claim your dotmail! \n\nIt's your turn to give your dot its own email address. Just ask your dot to help you set it up.\n\nAlso, Plus, Pro, and Business users can now ask their dot to email others on their behalf. \n\nYour dot can also receive emails from others, https://t.co/7yr63v4Fo4",
+      "text": "Plus users, time to claim your dotmail! \n\nIt's your turn to give your dot its own email address. Just ask your dot to help you set it up.\n\nAlso, Plus, Pro, and Business users can now ask their dot to email others on their behalf. \n\nYour dot can also receive emails from others, but will only act or reply with your permission or based on your prior instructions.\n\nYour dot will always introduce itself, and you stay in cc by default, unless you ask otherwise.",
       "postedAt": "2026-12-15T21:45:30.000Z",
       "metrics": {
-        "replies": 433,
+        "replies": 442,
         "reposts": 554,
-        "likes": 7769,
-        "views": 1137350
+        "likes": 7839,
+        "views": 1169427
       },
       "topic": "launch"
     },
@@ -794,10 +890,10 @@
       "text": "Your Grok Bot usage now goes much further.\n\nUsing code mode, we transform routines into repeatable scripts. Routines now run twice as fast and uses 30% fewer tokens on complex tasks. https://t.co/aZu3117SZG",
       "postedAt": "2026-12-15T21:06:37.000Z",
       "metrics": {
-        "replies": 9412,
-        "reposts": 942,
-        "likes": 18395,
-        "views": 3432567
+        "replies": 9557,
+        "reposts": 952,
+        "likes": 18581,
+        "views": 3548556
       },
       "topic": "launch"
     },
@@ -810,10 +906,10 @@
       "text": "You’ve heard of Elf on the Shelf, now get ready for… https://t.co/LBjHUgBcha",
       "postedAt": "2026-12-15T18:17:02.000Z",
       "metrics": {
-        "replies": 59,
-        "reposts": 40,
-        "likes": 781,
-        "views": 41955
+        "replies": 69,
+        "reposts": 42,
+        "likes": 943,
+        "views": 57640
       },
       "topic": "launch"
     },
@@ -858,10 +954,10 @@
       "text": "Your desktop’s newest resident. Muse is rolling out on @Windows. https://t.co/Aj2f6XhCTG",
       "postedAt": "2026-12-15T16:13:24.000Z",
       "metrics": {
-        "replies": 715,
-        "reposts": 2439,
-        "likes": 17767,
-        "views": 1280892
+        "replies": 716,
+        "reposts": 2458,
+        "likes": 17891,
+        "views": 1310882
       },
       "topic": "launch"
     },
@@ -2303,100 +2399,6 @@
         "views": 95
       },
       "topic": "partnership"
-    },
-    {
-      "id": "2132369009358082395",
-      "product": "dots",
-      "url": "https://x.com/tarekalaaddin/status/2132369009358082395",
-      "author": "tarekalaaddin",
-      "authorName": "tarekalaaddin",
-      "text": "AI assistants just got their own email addresses and company accounts.\n\nGoogle team minis get a Workspace identity. OpenAI dots get a dotmail inbox. The question isn't what agents can do — it's who they are.\n\nhttps://t.co/EUSGjpMJE3\n\n#AIAgents #GoogleWorkspace #ChatGPT",
-      "postedAt": "2026-12-14T06:56:03.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 20
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2132366194439074264",
-      "product": "dots",
-      "url": "https://x.com/MahamFazal_/status/2132366194439074264",
-      "author": "MahamFazal_",
-      "authorName": "Maham Fazal",
-      "text": "4/5 | OpenAI confirms errors in ChatGPT Work, Dots, Codex Web, Codex API, CLI & VS Code extension. Mitigation applied; recovery monitored. GitHub's webhook disruption was resolved at 2am PKT today. No common cause has been established. #OpenAI #GitHub",
-      "postedAt": "2026-12-14T06:44:52.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 58
-      }
-    },
-    {
-      "id": "2132363474554503514",
-      "product": "muse",
-      "url": "https://x.com/I_N_COG_NITO/status/2132363474554503514",
-      "author": "I_N_COG_NITO",
-      "authorName": "INCOG",
-      "text": "[THREAD 🧵 ⬇️]\n\nBREAKING: Instagram, Facebook, WhatsApp, Messenger & Meta Muse hit by massive global outage 🚨\nThousands of users affected, advertisers also facing disruptions on Ads Manager. Cause still unconfirmed! 🔥",
-      "postedAt": "2026-12-14T06:34:04.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 1,
-        "views": 269
-      }
-    },
-    {
-      "id": "2132363167888027750",
-      "product": "dots",
-      "url": "https://x.com/masamune_sakaki/status/2132363167888027750",
-      "author": "masamune_sakaki",
-      "authorName": "榊正宗🫛ずんだもん＆デルタもん発案者",
-      "text": "ああああーああっ！！！ChatGPTのDots、いつの間にかCodexのローカルプロジェクトに介入できるようになってた！いつの間に！マジで！…いつの間に！\n\nえっ？知ってた？みんな知ってたの？マジでなんで教えてくれんかったの！\n\nえっとね…これ、マジでやばい。散歩しながらDotsと音声通話して、自宅のPCで動いてるCodexの作業状況を確認したり、そのまま音声で指示を出したりできるのよ。\n\nつまり、外をブラブラ歩きながらプログラムの開発が進められる。わざわざPCの前に座る必要すらない。\n\n運動不足を解消しながら仕事まで進むとか、なんじゃこりゃｗ\n\nいやぁ…ついにこの時代が来ちまったよ。\n\nクソやばい！！！",
-      "postedAt": "2026-12-14T06:32:51.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 3,
-        "likes": 12,
-        "views": 3725
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2132340782774575301",
-      "product": "dots",
-      "url": "https://x.com/Thirugj3/status/2132340782774575301",
-      "author": "Thirugj3",
-      "authorName": "Thirumalaivasan G.J",
-      "text": "OpenAI is testing outbound phone calls for ChatGPT Dots. A Dot would call someone for you, and an OpenAI team member says it always tells the person it's an AI. It's a small test only. No launch date, price or region has been announced.\n\nhttps://t.co/za09pXYOmr",
-      "postedAt": "2026-12-14T05:03:54.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 1
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2132252848456880371",
-      "product": "muse",
-      "url": "https://x.com/wowbrey/status/2132252848456880371",
-      "author": "wowbrey",
-      "authorName": "Brey",
-      "text": "Using Meta Muse just got my Meta Instagram accounts disabled.. what kind of sense does this make?? \n\n@Meta @Muse @instagram",
-      "postedAt": "2026-12-13T23:14:29.000Z",
-      "metrics": {
-        "replies": 22,
-        "reposts": 0,
-        "likes": 7,
-        "views": 456
-      },
-      "topic": "reviews"
     }
   ]
 }
