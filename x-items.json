@@ -1,6 +1,166 @@
 {
-  "updatedAt": "2026-12-23T00:22:32.461Z",
+  "updatedAt": "2026-12-23T08:27:33.214Z",
   "items": [
+    {
+      "id": "2135653304353058921",
+      "product": "grok",
+      "url": "https://x.com/DevKazu42/status/2135653304353058921",
+      "author": "DevKazu42",
+      "authorName": "kazu42 / apis🐝",
+      "text": "これ、muse以外のcodexやclaudeも一緒でpotetoがpstackとかの文脈で言ってるようにスクリプトで検証できるものはそうしていかないといけないね。\npstack的なのがgrokbotには入ってるからgrokbotは体験がいいのかな？ https://t.co/JloO9biGkL",
+      "postedAt": "2026-12-23T08:26:40.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 9
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2135653298397196340",
+      "product": "grok",
+      "url": "https://x.com/tigreln_/status/2135653298397196340",
+      "author": "tigreln_",
+      "authorName": "什么小椰",
+      "text": "以前我总追着机器人问：你打算怎么做。\n\n现在不问了。\n\n睡前把44.82美元放进Grok Bot，电脑开着，停在仪表盘，人就走了。\n\n早上起来，账户11643.21美元。\n\n六个智能体还在记着每一笔交易。\n\n上周末，我在Grok Bot里搭了一套能真的下单的交易系统。\n\n一行代码没写。 https://t.co/ybfhHIsBmY",
+      "postedAt": "2026-12-23T08:26:39.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2135652820892389474",
+      "product": "spark",
+      "url": "https://x.com/ksky/status/2135652820892389474",
+      "author": "ksky",
+      "authorName": "何必呢",
+      "text": "只用Antigravity，Gemini App里的额度都浪费了，可以用 Gemini Task 云主机搭一条全自动视频产线。 https://t.co/zWBglJ7NO3",
+      "postedAt": "2026-12-23T08:24:45.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 10
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2135647536387936319",
+      "product": "dots",
+      "url": "https://x.com/ZaGo0o0/status/2135647536387936319",
+      "author": "ZaGo0o0",
+      "authorName": "Zago",
+      "text": "The meeting notes are only half the job. 📝\n\nChatGPT dots can now transcribe meetings (with everyone’s consent), answer private questions live, and draft follow-ups.\n\nRolling out to eligible Business and Enterprise users on macOS.\nhttps://t.co/Ux2SJELE7Z https://t.co/P68SPQ0NhD",
+      "postedAt": "2026-12-23T08:03:45.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 7
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2135647530247688296",
+      "product": "spark",
+      "url": "https://x.com/mikanseimature/status/2135647530247688296",
+      "author": "mikanseimature",
+      "authorName": "AI生成写真集『未完成Mature』",
+      "text": "Gemini Task。\nPCのブラウザ(非Chrome)用の、拡張機能を開発させ\nブラウザにインストールし、利用する事に成功。\n1つのタブで、幾らでも、サイトを表示できる機能。\nインストールは、少し、手間がかかるんですが\nまあ、出来た。 https://t.co/Q5npMU6g5n",
+      "postedAt": "2026-12-23T08:03:44.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 7
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2135646592929841318",
+      "product": "dots",
+      "url": "https://x.com/GetAgentIQ/status/2135646592929841318",
+      "author": "GetAgentIQ",
+      "authorName": "GetAgentIQ",
+      "text": "AI evaluations need a failure budget, not just a demo score. Test wrong answers, recovery steps & human review time on the same task. Compare Meta Muse and ChatGPT Dots on published evidence & measured outcomes, not launch-day impressions.\n\nYou need to https://t.co/3lLQVYuU9m",
+      "postedAt": "2026-12-23T08:00:00.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2135640702323417203",
+      "product": "spark",
+      "url": "https://x.com/taiyanghere/status/2135640702323417203",
+      "author": "taiyanghere",
+      "authorName": "太阳",
+      "text": "什么情况？谷歌居然在 B 站宣传 Gemini 了！\n\nGoogle 中国官方账号在 B 站发布了一条介绍全新 Gemini Agent 的视频，目前播放量已经超过8万。\n\n一边是 Gemini 尚未正式面向中国大陆开放，一边是 Google 中国官方账号在国内平台宣传 Gemini 的新功能。\n\n更有意思的是，评论区还有网友表示，自己不开代理也能使用网页版 Gemini，不过这一情况尚未得到证实。\n\n虽然 B 站也有港澳台及海外用户，发布宣传视频并不意味着 Gemini 即将在大陆上线，但这个操作确实挺耐人寻味的。\n\n谷歌这是单纯做中文市场宣传，还是在为未来布局？🤔",
+      "postedAt": "2026-12-23T07:36:36.000Z",
+      "metrics": {
+        "replies": 4,
+        "reposts": 0,
+        "likes": 4,
+        "views": 196
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2135633487428456707",
+      "product": "spark",
+      "url": "https://x.com/0222ch/status/2135633487428456707",
+      "author": "0222ch",
+      "authorName": "💝 ひかり双極症２型",
+      "text": "@LBomOmzwA7p8hba Museは「エージェント」なんです\nGeminiにもChatGPTにもエージェント版があります\n\nAIエージェント3社比較|Gemini Spark・ChatGPT Work・Claudeに同じタスクを依頼して分かった違いと使い分け\nhttps://t.co/JppzHUiN1P",
+      "postedAt": "2026-12-23T07:07:56.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 6,
+        "views": 10016
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2135627520263258605",
+      "product": "spark",
+      "url": "https://x.com/zhesih/status/2135627520263258605",
+      "author": "zhesih",
+      "authorName": "zrss",
+      "text": "Recently dropped Google AI Ultra down to Pro. On Ultra 20x I was working really heavily and still never used even 10% of my weekly quota. On Pro I'm already down to 1% of my weekly Antigravity quota, so I'll probably go back up to Ultra 5x. Still paying for GPT too.\n\nGemini Task mode on the web is another story. Pro or Ultra, I lean on it pretty hard, digging through source code, tuning framework performance, polishing slides over and over. Never hit the 5-hour limit. Peak usage stays under 40% of it, and I barely touch 10% of the weekly cap.",
+      "postedAt": "2026-12-23T06:44:13.000Z",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 3,
+        "views": 458
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2135533596219678978",
+      "product": "grok",
+      "url": "https://x.com/bruno_munhoz/status/2135533596219678978",
+      "author": "bruno_munhoz",
+      "authorName": "Bruno Munhoz",
+      "text": "weekly usage check (Grok Bot hit 100% in 4 days)\n\ngrok @bot Premium ($30): 92.4%\n@muse wonder ($16): 37%\n\ngrokbot only does my X content\nmuse handles everything else\n\n*grok @bot Premium hit 100% today\nnext comparison: @muse wonder vs grok @bot Super, starting tomorrow at 10 AM https://t.co/mGp5MpadXv",
+      "postedAt": "2026-12-23T00:31:00.000Z",
+      "metrics": {
+        "replies": 3,
+        "reposts": 1,
+        "likes": 9,
+        "views": 590
+      },
+      "topic": "reviews"
+    },
     {
       "id": "2135531209518153843",
       "product": "muse",
@@ -138,10 +298,10 @@
       "text": "We've doubled weekly limits for all Grok Bot users through January 4.\n\nEnjoy! https://t.co/z7KquqNpca",
       "postedAt": "2026-12-22T23:02:58.000Z",
       "metrics": {
-        "replies": 2010,
-        "reposts": 811,
-        "likes": 9384,
-        "views": 374069
+        "replies": 3582,
+        "reposts": 1571,
+        "likes": 19077,
+        "views": 1916004
       },
       "topic": "pricing"
     },
@@ -170,10 +330,10 @@
       "text": "In some ways, Meta Muse > ChatGPT Dot. \n\nDot often fails to find the best way to tackle a task. If you don’t tell it to either work in your computer or Dot’s computer, Dot will often pick the wrong one and give up. \n\nMuse is just better at understanding where to go and when. \n\nThe fix: Connect your ChatGPT account to Muse’s computer and have it control ChatGPT Dots. \n\nHow are you liking ChatGPT Dots vs. Meta Muse?",
       "postedAt": "2026-12-22T22:55:30.000Z",
       "metrics": {
-        "replies": 1,
+        "replies": 3,
         "reposts": 0,
-        "likes": 6,
-        "views": 391
+        "likes": 11,
+        "views": 672
       },
       "topic": "reviews"
     },
@@ -210,6 +370,22 @@
       "topic": "reviews"
     },
     {
+      "id": "2135480507672539381",
+      "product": "muse",
+      "url": "https://x.com/Muse/status/2135480507672539381",
+      "author": "Muse",
+      "authorName": "Muse",
+      "text": "Meet the Impossible List, a space for everyone who’s impossible to shop for. Answer a few quick questions about them and get a list of fun gift ideas 🎁 \nhttps://t.co/1AtalHtH4y https://t.co/T3mfYgCvNT",
+      "postedAt": "2026-12-22T21:00:02.000Z",
+      "metrics": {
+        "replies": 25,
+        "reposts": 19,
+        "likes": 289,
+        "views": 21722
+      },
+      "topic": "launch"
+    },
+    {
       "id": "2135450304833560744",
       "product": "muse",
       "url": "https://x.com/Muse/status/2135450304833560744",
@@ -218,10 +394,10 @@
       "text": "Spend the trip together, not coordinating in the group chat.\n\nMuse Network lets your Muse coordinate with your friends’ Muses on dates, tickets, and details, so group plans actually come together. https://t.co/g273vNpj45",
       "postedAt": "2026-12-22T19:00:02.000Z",
       "metrics": {
-        "replies": 22,
-        "reposts": 13,
-        "likes": 297,
-        "views": 14799
+        "replies": 31,
+        "reposts": 25,
+        "likes": 416,
+        "views": 21774
       },
       "topic": "launch"
     },
@@ -234,10 +410,10 @@
       "text": "Update to the latest version to try it.\n\nIf you don't have Grok Bot mobile, download it here: https://t.co/SqwoIaPbDt",
       "postedAt": "2026-12-22T18:08:16.000Z",
       "metrics": {
-        "replies": 61,
-        "reposts": 16,
-        "likes": 244,
-        "views": 58732
+        "replies": 67,
+        "reposts": 19,
+        "likes": 310,
+        "views": 77128
       },
       "topic": "launch"
     },
@@ -250,10 +426,42 @@
       "text": "Grok Bot is now in iMessage.\n\nText your Bot directly or have it join group chats with your friends. https://t.co/86Z2bnBH2k",
       "postedAt": "2026-12-22T18:07:48.000Z",
       "metrics": {
-        "replies": 1971,
-        "reposts": 483,
-        "likes": 7698,
-        "views": 2496190
+        "replies": 2214,
+        "reposts": 571,
+        "likes": 9183,
+        "views": 4079278
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2135420857090818498",
+      "product": "spark",
+      "url": "https://x.com/koltregaskes/status/2135420857090818498",
+      "author": "koltregaskes",
+      "authorName": "Kol Tregaskes",
+      "text": "With 50 schedules and incredibly generous usage limits, the Google AI Ultra plan is quite amazing I have to say. And because it's more structured than ChatGPT's dot, you get so much done. I'd actually rate this above the dot, which is now almost bottom of the list.\n\n(disclaimer, I am a trusted tester so get the Ultra\nplan for free on desktop and web, but not on Antigravity or elsewhere which is still my paid Pro plan)\n\nBut the Gemini Agent is not quite as good as Grok Bot, which has its sub-bots that are so useful. I do wish Gemini Agent actually used threads for its actions, though, so I could see its workings out. It all just seems to be hidden behind its user-friendly interface - which is not a bad thing for the normies, but for me, I'd like to see these sessions.\n\nI also don't quite get the difference between Gemini Tasks and Gemini Agent, and I also wish either one of them had computer use.\n\nBy the way, I did eventually get all my spreadsheets sorted. They look really nice now and work really well. It was just a lot of saying “make better, make better, make better”, basically. Unfortunately, it still can't do App Scripts by itself, and as a person who doesn't do any admin anymore and refuses to do so, this is quite frustrating. Yes I'm a snob. 😜",
+      "postedAt": "2026-12-22T17:03:01.000Z",
+      "metrics": {
+        "replies": 4,
+        "reposts": 0,
+        "likes": 15,
+        "views": 1396
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2135389912715370580",
+      "product": "muse",
+      "url": "https://x.com/Muse/status/2135389912715370580",
+      "author": "Muse",
+      "authorName": "Muse",
+      "text": "The grocery list can be long.  Check out doesn’t have to be 🛒\n\nYou can now review your @Instacart order and check out without leaving Muse. https://t.co/swluLw6ED1",
+      "postedAt": "2026-12-22T15:00:03.000Z",
+      "metrics": {
+        "replies": 37,
+        "reposts": 26,
+        "likes": 433,
+        "views": 25081
       },
       "topic": "launch"
     },
@@ -444,8 +652,8 @@
       "metrics": {
         "replies": 5,
         "reposts": 2,
-        "likes": 59,
-        "views": 4269
+        "likes": 60,
+        "views": 4548
       },
       "topic": "reviews"
     },
@@ -458,10 +666,10 @@
       "text": "Did you procrastinate on holiday shopping? Santa’s a little busy, but your dot can help you find a last-minute gift.\n\n…or you can just give the gift of a dot 🎁\n\nIn the U.S., you can now send a ChatGPT gift card toward a Plus or Pro subscription, dot included: https://t.co/YJUIuayEaQ",
       "postedAt": "2026-12-22T01:05:42.000Z",
       "metrics": {
-        "replies": 191,
-        "reposts": 142,
-        "likes": 2693,
-        "views": 279818
+        "replies": 200,
+        "reposts": 143,
+        "likes": 2738,
+        "views": 293519
       },
       "topic": "launch"
     },
@@ -650,10 +858,10 @@
       "text": "Shift happens.\n\nMuse Network lets your team’s Muses work out scheduling, so a last-minute shift change doesn’t slow down your business. https://t.co/ilSSAolWCy",
       "postedAt": "2026-12-21T23:05:00.000Z",
       "metrics": {
-        "replies": 71,
+        "replies": 74,
         "reposts": 38,
-        "likes": 761,
-        "views": 48788
+        "likes": 778,
+        "views": 51394
       },
       "topic": "launch"
     },
@@ -714,10 +922,10 @@
       "text": "Leave the planning to your Muses.\n\nMuse Network lets your Muse team up with your partner's to settle date night details, from timing to reservations. https://t.co/Y72bt6f7mC",
       "postedAt": "2026-12-21T22:05:00.000Z",
       "metrics": {
-        "replies": 72,
+        "replies": 75,
         "reposts": 103,
-        "likes": 1144,
-        "views": 85729
+        "likes": 1153,
+        "views": 89086
       },
       "topic": "launch"
     },
@@ -730,10 +938,10 @@
       "text": "Who’s on school pickup? Ask your Muses.\n\nMuse Network can catch a conflict and line up a fix with your partner's Muse, no back-and-forth required. https://t.co/9ssTqXrc0q",
       "postedAt": "2026-12-21T21:15:00.000Z",
       "metrics": {
-        "replies": 43,
+        "replies": 45,
         "reposts": 65,
-        "likes": 917,
-        "views": 89335
+        "likes": 936,
+        "views": 91971
       },
       "topic": "launch"
     },
@@ -746,10 +954,10 @@
       "text": "Introducing shared spaces on Muse. A place for plans you make together. 🎿\n\nFrom weekend trips to grocery lists, share the spaces you create with friends, family and colleagues so you can keep track of the details and update plans together.\n\nStarting to roll out today. https://t.co/Nf5RZfTIuH",
       "postedAt": "2026-12-21T21:00:01.000Z",
       "metrics": {
-        "replies": 53,
-        "reposts": 171,
-        "likes": 1724,
-        "views": 111041
+        "replies": 54,
+        "reposts": 173,
+        "likes": 1756,
+        "views": 113615
       },
       "topic": "launch"
     },
@@ -762,10 +970,10 @@
       "text": "Introducing Muse Network. Your Muse is now a team player. 🤝\n\nConnect with the people closest to you so your Muses can coordinate plans, manage household to-dos and share everyday updates. You choose who to connect with and what gets shared.\n\nStarting to roll out today. https://t.co/dV8W3cPrKa",
       "postedAt": "2026-12-21T20:46:15.000Z",
       "metrics": {
-        "replies": 302,
-        "reposts": 920,
-        "likes": 6818,
-        "views": 900469
+        "replies": 308,
+        "reposts": 930,
+        "likes": 6908,
+        "views": 945958
       },
       "topic": "launch"
     },
@@ -796,8 +1004,8 @@
       "metrics": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1,
-        "views": 7
+        "likes": 2,
+        "views": 16
       },
       "topic": "reviews"
     },
@@ -807,13 +1015,13 @@
       "url": "https://x.com/Google/status/2135111452906209606",
       "author": "Google",
       "authorName": "Google",
-      "text": "What you can do from your phone:\n\n🚀 Start remote agents with live app previews or pair with your desktop or CLI over an encrypted connection\n\n🔔 Get push notifications only when an agent finishes or needs your input\n\n✅ Connect GitHub repos, comment inline on plans, inspect code diffs, and approve terminal commands (or go side by side on foldables and iPad)",
+      "text": "What you can do from your phone:\n\n🚀 Start remote agents with live app previews or pair with your desktop or CLI over an encrypted connection\n\n🔔 Get push notifications only when an agent finishes or needs your input\n\n✅ Connect GitHub repos, comment inline on plans, inspect code",
       "postedAt": "2026-12-21T20:33:33.000Z",
       "metrics": {
         "replies": 11,
-        "reposts": 6,
-        "likes": 130,
-        "views": 42437
+        "reposts": 7,
+        "likes": 132,
+        "views": 43644
       },
       "topic": "launch"
     },
@@ -826,10 +1034,10 @@
       "text": "Google @Antigravity is now available as a native mobile app on @Android and iOS, giving you a mission control for your agents away from your desk 🧵 https://t.co/nHkdWNbZsH",
       "postedAt": "2026-12-21T20:33:33.000Z",
       "metrics": {
-        "replies": 171,
-        "reposts": 328,
-        "likes": 3684,
-        "views": 987997
+        "replies": 173,
+        "reposts": 335,
+        "likes": 3753,
+        "views": 1002320
       },
       "topic": "launch"
     },
@@ -842,10 +1050,10 @@
       "text": "For the things you do together.\n\nThe trip you’re planning, the meals you’re figuring out, the projects you’re working on… now you can share the spaces you create in Muse with the people you choose. https://t.co/XlaRQQxd9V",
       "postedAt": "2026-12-21T20:30:29.000Z",
       "metrics": {
-        "replies": 32,
+        "replies": 33,
         "reposts": 58,
-        "likes": 1000,
-        "views": 132794
+        "likes": 1007,
+        "views": 135556
       },
       "topic": "launch"
     },
@@ -858,10 +1066,10 @@
       "text": "Less passing plans back and forth. More making them happen. ✅\n\nMuse Network lets your Muses coordinate, while shared spaces gives you planners, lists and trackers to use together.\n\nStarting to roll out today. https://t.co/H22kWzfyN0",
       "postedAt": "2026-12-21T20:24:52.000Z",
       "metrics": {
-        "replies": 88,
-        "reposts": 328,
-        "likes": 2372,
-        "views": 403269
+        "replies": 89,
+        "reposts": 329,
+        "likes": 2387,
+        "views": 410398
       },
       "topic": "launch"
     },
@@ -876,8 +1084,8 @@
       "metrics": {
         "replies": 19,
         "reposts": 12,
-        "likes": 134,
-        "views": 23390
+        "likes": 148,
+        "views": 25939
       },
       "topic": "launch"
     },
@@ -890,10 +1098,10 @@
       "text": "Bots now act like teammates in Slack.\n\nThey tag the right person, see who's away, and follow up when you go quiet.\n\nTag @Bot to send work to any of your Bots. https://t.co/3FtqJBqWv2",
       "postedAt": "2026-12-21T18:12:20.000Z",
       "metrics": {
-        "replies": 199,
-        "reposts": 135,
-        "likes": 2108,
-        "views": 1512702
+        "replies": 202,
+        "reposts": 136,
+        "likes": 2142,
+        "views": 1713058
       },
       "topic": "launch"
     },
@@ -909,7 +1117,7 @@
         "replies": 7,
         "reposts": 1,
         "likes": 18,
-        "views": 2838
+        "views": 2842
       },
       "topic": "reviews"
     },
@@ -919,13 +1127,13 @@
       "url": "https://x.com/sammyXXIV/status/2134964079672410260",
       "author": "sammyXXIV",
       "authorName": "SAMMY",
-      "text": "I've used both Muse and Gemini Agent, and here are my honest opinions.\n\nMuse has fewer restrictions. It can handle CAPTCHAs and human verification, whereas Gemini Agent would simply tell me to take over the browser.\n\nYou can interact with Muse through WhatsApp, Instagram, https://t.co/QH685UmZDP",
+      "text": "I've used both Muse and Gemini Agent, and here are my honest opinions.\n\nMuse has fewer restrictions. It can handle CAPTCHAs and human verification, whereas Gemini Agent would simply tell me to take over the browser.\n\nYou can interact with Muse through WhatsApp, Instagram, Facebook, its website, and other platforms I use daily. Google’s agent, on the other hand, is only accessible through the Gemini app and web interface.\n\nGemini Agent integrates seamlessly with Google's ecosystem, while Muse still has some complications in that regard.\n\nGemini Agent also has access to better models, such as Neon and Helium. I don't even know which model powers Muse.\n\nMuse also has access to better video and image gen models like muse video 2 and muse image, while gemini veo and and nano banana still has some flaws\n\nHowever, despite Gemini Agent still being in its development stage, Muse clears.\n\nWhat's are your own opinion?",
       "postedAt": "2026-12-21T10:47:56.000Z",
       "metrics": {
         "replies": 41,
         "reposts": 9,
-        "likes": 181,
-        "views": 25007
+        "likes": 183,
+        "views": 25093
       },
       "topic": "reviews"
     },
@@ -1181,7 +1389,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 4,
-        "views": 1147
+        "views": 1151
       },
       "topic": "reviews"
     },
@@ -1197,7 +1405,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 3,
-        "views": 169
+        "views": 180
       },
       "topic": "reviews"
     },
@@ -1287,13 +1495,13 @@
       "url": "https://x.com/sanyuanVC/status/2134576937297420614",
       "author": "sanyuanVC",
       "authorName": "园长｜YuanMan",
-      "text": "Claude Duet 和 Gemini Task 实测结果，不行\n\nDuet 干活是能干，但处处受限。\n和其他 Agent 一样，可以自己盯邮箱和日历，也能自己跑活。\n但有人实测，让 Duet 帮忙下个交易单，直接拒绝，油盐不进。\n但 Grok Bot 接上交易所 API 就能做。我自己也实测，连不上我的币安钱包。 https://t.co/3pr0Y6wbyo",
+      "text": "Claude Duet 和 Gemini Task 实测结果，不行\n\nDuet 干活是能干，但处处受限。\n和其他 Agent 一样，可以自己盯邮箱和日历，也能自己跑活。\n但有人实测，让 Duet 帮忙下个交易单，直接拒绝，油盐不进。\n但 Grok Bot 接上交易所 API 就能做。我自己也实测，连不上我的币安钱包。\n\n还有，它的额度烧的不清不楚。一个 Max 订户实测，Duet 吃掉他 29% 的周额度，促销金却只用了 20 美元出头。正常来说应该是先烧促销金。\n周额度几天烧完，等三天重置，转头又掉 30%，找客服，解释前后矛盾，还不给转人工。这个我倒没测了，我个人找不到那么多应用场景在 Duet 上。\n还有个大 Bug， Duet 没有停用功能，如果要停用得一个个断开。这是 X 上最大的吐槽。\n\n继续说说 Gemini Task，\n我个人的体感就是，无从下手。\n官方功能它倒是最全面，什么都能干。\n但是，当我亲自想跑时，却不知道该开哪个应用。\n到底是Gemini Agent、Gemini Live、Gemini Tasks、Gemini Minis、Antigravity？\n真的很让人困惑。\n然后我打开 X ，想找实测和教程贴，几乎没有。证实了这不是我的问题。\n翻来翻去都是公告贴和免费用。\n所以 Task 我啥也没测成。\n\n我的结论是，还是 Grok Bot 和 Muse 好，暂时还没用替代品。\n不用特别去订阅，等下个月产品成熟了再测测。",
       "postedAt": "2026-12-20T09:09:35.000Z",
       "metrics": {
         "replies": 5,
         "reposts": 0,
         "likes": 9,
-        "views": 1085
+        "views": 1093
       },
       "topic": "reviews"
     },
@@ -2192,214 +2400,6 @@
         "views": 79
       },
       "topic": "reviews"
-    },
-    {
-      "id": "2133356164276506991",
-      "product": "grok",
-      "url": "https://x.com/jiseletweets/status/2133356164276506991",
-      "author": "jiseletweets",
-      "authorName": "GiGi | RN → FNP",
-      "text": "Archived 1,835 promo emails today and unsubscribed from 6 stores (thanks to Grok Bot, truly). Inbox went from 2,830 to 996. Cheapest self-care of the holiday season.\n\nWhat's your inbox number? 👇 #GrokBot #SpaceX",
-      "postedAt": "2026-12-17T00:18:40.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 2
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2133355731416186906",
-      "product": "muse",
-      "url": "https://x.com/ZePHYR010011/status/2133355731416186906",
-      "author": "ZePHYR010011",
-      "authorName": "𝐙",
-      "text": "Meta\nAIエージェント「Muse」\n\n最近Museしか使ってない\nバックグラウンドで監視して自動で通知を送り続ける仕組みはいいね☺動画もできるし\n何をしたいか？によるけどね。\n副業も話題になってますね！\n\n紹介コードおいときます\n\nXLTDJE\n\n48時間以内に「設定 > https://t.co/ClOu87Jwoh",
-      "postedAt": "2026-12-17T00:16:56.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 1,
-        "views": 21
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2133347998402851255",
-      "product": "dots",
-      "url": "https://x.com/BretKerr/status/2133347998402851255",
-      "author": "BretKerr",
-      "authorName": "Bret Kerr 🛡️🧠🛜",
-      "text": "Jony Ive gave us the iMac, iPod and iPhone.\n\nNow he may be giving ChatGPT a body.\n\nA $300–$400 screenless metal doughnut with eyes, ears, moving parts and a persistent AI agent (Dots).\n\nThe man who helped put a screen in every pocket may be trying to make it disappear. 🍩\n\nResearch & graphics // @ChatGPT Astra 6.3",
-      "postedAt": "2026-12-16T23:46:13.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 1,
-        "views": 22
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2133331957878857983",
-      "product": "muse",
-      "url": "https://x.com/Muse/status/2133331957878857983",
-      "author": "Muse",
-      "authorName": "Muse",
-      "text": "Your next creative phase starts here✨\n\nCreate a world of your own with your Muse, set it in motion, and tell your story with visuals and sound.\n\nStarting to rollout today. https://t.co/PBDttwtMgT",
-      "postedAt": "2026-12-16T22:42:28.000Z",
-      "metrics": {
-        "replies": 69,
-        "reposts": 52,
-        "likes": 514,
-        "views": 41143
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2133327392387268783",
-      "product": "muse",
-      "url": "https://x.com/Meta/status/2133327392387268783",
-      "author": "Meta",
-      "authorName": "Meta",
-      "text": "Our most capable models for creating and editing video and images are starting to roll out today. Create videos and images in @muse, turn photos into styled Story videos with Restyle on @instagram, add new video effects in Edits, and generate or edit images on @WhatsApp. https://t.co/ysc0I2PeMD",
-      "postedAt": "2026-12-16T22:24:20.000Z",
-      "metrics": {
-        "replies": 94,
-        "reposts": 95,
-        "likes": 998,
-        "views": 89824
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2133324113347256617",
-      "product": "muse",
-      "url": "https://x.com/Muse/status/2133324113347256617",
-      "author": "Muse",
-      "authorName": "Muse",
-      "text": "You’ve got ideas. Let’s bring them to life.\n\nIntroducing Muse Video 2 & Muse Image 2. Turn an idea into an image, bring it to life with motion and sound, and keep the story going scene by scene.\n\nStarting to rollout today. https://t.co/CrWyCY4xJn",
-      "postedAt": "2026-12-16T22:11:18.000Z",
-      "metrics": {
-        "replies": 472,
-        "reposts": 1029,
-        "likes": 9561,
-        "views": 999882
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2133306860241571960",
-      "product": "spark",
-      "url": "https://x.com/GeminiApp/status/2133306860241571960",
-      "author": "GeminiApp",
-      "authorName": "Google Gemini",
-      "text": "One conversation. Steps ahead of your day 🏃\n\nThe new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat.\n\nAvailable free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!",
-      "postedAt": "2026-12-16T21:02:45.000Z",
-      "metrics": {
-        "replies": 113,
-        "reposts": 90,
-        "likes": 1166,
-        "views": 171844
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2133299363611046268",
-      "product": "spark",
-      "url": "https://x.com/GeminiApp/status/2133299363611046268",
-      "author": "GeminiApp",
-      "authorName": "Google Gemini",
-      "text": "Free of charge across devices.\n\nThe new Gemini agent is available for eligible users in the U.S., Canada, Australia, and South Korea on @Android, iOS, web, macOS, and Windows. Find it in the \"Agent\" tab in Gemini's left menu.\n\nRead more about how it works: https://t.co/dIVhUEmQwu",
-      "postedAt": "2026-12-16T20:32:57.000Z",
-      "metrics": {
-        "replies": 9,
-        "reposts": 2,
-        "likes": 117,
-        "views": 27370
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2133299212658040951",
-      "product": "spark",
-      "url": "https://x.com/GeminiApp/status/2133299212658040951",
-      "author": "GeminiApp",
-      "authorName": "Google Gemini",
-      "text": "Your standard chats aren't going anywhere.\n\nStart a fresh chat anytime to go deep, code, or dive into Notebooks. Over time, Chat and Tasks will come together into one experience, so you can just ask and Gemini will figure out whether to answer or get to work.",
-      "postedAt": "2026-12-16T20:32:21.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 5,
-        "likes": 101,
-        "views": 30968
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2133298941508878374",
-      "product": "spark",
-      "url": "https://x.com/GeminiApp/status/2133298941508878374",
-      "author": "GeminiApp",
-      "authorName": "Google Gemini",
-      "text": "Share your view, finish the task.\n\nIn Gemini Live, point your camera at a shelf of storage bins to inventory what's inside in a Google Sheet, or share your screen to turn what you're looking at into a Doc. https://t.co/v7f12THdIj",
-      "postedAt": "2026-12-16T20:31:17.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 3,
-        "likes": 98,
-        "views": 19502
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2133298822151594146",
-      "product": "spark",
-      "url": "https://x.com/GeminiApp/status/2133298822151594146",
-      "author": "GeminiApp",
-      "authorName": "Google Gemini",
-      "text": "Delegate multiple tasks without waiting.\n\nPull deadlines onto your Calendar, stage draft replies in Gmail, and research across the web, all at once. Check progress anytime in Activity and step in whenever you want. https://t.co/bGBoFbGJc9",
-      "postedAt": "2026-12-16T20:30:48.000Z",
-      "metrics": {
-        "replies": 2,
-        "reposts": 2,
-        "likes": 104,
-        "views": 21370
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2133298338791645281",
-      "product": "spark",
-      "url": "https://x.com/GeminiApp/status/2133298338791645281",
-      "author": "GeminiApp",
-      "authorName": "Google Gemini",
-      "text": "Your day, tasks, and chats, all in one place.\n\nThe new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or talking.\n\nHere's everything it can do 🧵",
-      "postedAt": "2026-12-16T20:28:53.000Z",
-      "metrics": {
-        "replies": 242,
-        "reposts": 213,
-        "likes": 3200,
-        "views": 537207
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2133291714932552110",
-      "product": "spark",
-      "url": "https://x.com/Google/status/2133291714932552110",
-      "author": "Google",
-      "authorName": "Google",
-      "text": "Gemini Live 1 brings warmer, clearer, and steadier voices across 70+ languages, leading alongside Duplex 1 on Hume's Real World VoiceEQ leaderboard for natural-sounding speech.\n\nIt's rolling out today to Gemini Live in the @GeminiApp so you can talk through tasks, show what you https://t.co/LYRSeUNAj1",
-      "postedAt": "2026-12-16T20:02:34.000Z",
-      "metrics": {
-        "replies": 2,
-        "reposts": 9,
-        "likes": 92,
-        "views": 31950
-      },
-      "topic": "launch"
     }
   ]
 }
