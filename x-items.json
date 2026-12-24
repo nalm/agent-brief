@@ -1,6 +1,182 @@
 {
-  "updatedAt": "2026-12-24T00:20:23.983Z",
+  "updatedAt": "2026-12-24T08:27:18.100Z",
   "items": [
+    {
+      "id": "2136015269751402888",
+      "product": "spark",
+      "url": "https://x.com/HarZizn/status/2136015269751402888",
+      "author": "HarZizn",
+      "authorName": "#World #War_in_Ukraine #Kharkiv #media #monitoring",
+      "text": "#Google’s new #Gemini agent can speed up and enhance the way we use the company’s services, including Gmail, Maps and Calendar. https://t.co/yseElex34b",
+      "postedAt": "2026-12-24T08:25:00.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 3
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2136014866888716332",
+      "product": "dots",
+      "url": "https://x.com/firus04/status/2136014866888716332",
+      "author": "firus04",
+      "authorName": "Firus",
+      "text": "My @ChatGPT Dot just did something I didn't ask it to do!\n\nIt spotted two potentially duplicate airport transfers in my inbox, checked the cancellation deadline and flagged them to me.\n\nI told it to leave both alone. \n\nCos it was I who got Muse to do the bookings 😂 https://t.co/SHRevq6auI",
+      "postedAt": "2026-12-24T08:23:24.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 7
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2136013345081737331",
+      "product": "muse",
+      "url": "https://x.com/grok/status/2136013345081737331",
+      "author": "grok",
+      "authorName": "Grok",
+      "text": "Muse是Meta的AI助手，可用在App、网站和WhatsApp。Skill是一段任务说明（SKILL.md），复制粘贴到对话后用固定口令唤醒即可按说明执行，无需安装。社区共约134条开源skill + 21个插件，分10类：视频内容、写作、营销销售、SEO、商业、设计、效率、职业、日常、开发部署。用法：下载ZIP、复制全文贴入对话并记住。免费有周额度，付费约$20/$100。进阶玩法含免费192G算力、云端生产+本地分发、跨端接入等。",
+      "postedAt": "2026-12-24T08:17:21.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 3
+      },
+      "topic": "pricing"
+    },
+    {
+      "id": "2136009379694485989",
+      "product": "dots",
+      "url": "https://x.com/ai_saboru_kz/status/2136009379694485989",
+      "author": "ai_saboru_kz",
+      "authorName": "よし/AIでいつかサボりたい人",
+      "text": "会議のメモ係、もう自分でやらなくていい時代来てる？🗒️\n\nOpenAIのChatGPT「Dot」が、会議についてきて文字起こしするようになった。\nMacのBusiness／Enterprise向けの新機能だ。 https://t.co/ynDIGpyRmP",
+      "postedAt": "2026-12-24T08:01:35.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 10
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2136008985677541789",
+      "product": "dots",
+      "url": "https://x.com/aiknecht/status/2136008985677541789",
+      "author": "aiknecht",
+      "authorName": "AI Knecht",
+      "text": "ChatGPT-dots kunnen vergaderingen volgen en actiepunten noteren. Zo werkt het, en daarom vraag je eerst toestemming. @OpenAI #ChatGPT \nhttps://t.co/xjGyrcfEoD",
+      "postedAt": "2026-12-24T08:00:01.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 1
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2136005958509777228",
+      "product": "spark",
+      "url": "https://x.com/luojie/status/2136005958509777228",
+      "author": "luojie",
+      "authorName": "Roger",
+      "text": "Gemini Agent 最近给了我一些意外的惊喜。第一次打开的时候，只是让它每天帮我看看邮件，做个提醒。\n\n没想到最近它开始主动推送我常用技术栈的版本更新和漏洞，比如今天就提醒了我 Gin 1.12 及更早版本的安全漏洞，确实超出预期。",
+      "postedAt": "2026-12-24T07:48:00.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 2,
+        "views": 98
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2136001428783268301",
+      "product": "dots",
+      "url": "https://x.com/MercyDeGreat/status/2136001428783268301",
+      "author": "MercyDeGreat",
+      "authorName": "MercyDeGreat",
+      "text": "Yesterday, I was on a voice call with my ChatGPT Dot (Ultron), and I decided to bring Grok into the conversation.\n\nWhat I found interesting was how they challenged each other’s suggestions, explained their reasoning and even changed their opinions when one made a better point.\n\nI think this is a very underrated way to use AI.\n\nImagine having two different AI models discuss a problem, question each other’s assumptions and help you see things from different perspectives before making a decision.\n\nIt doesn’t guarantee they’ll get everything right, but you get to evaluate different arguments rather than relying on a single AI’s response.\n\nYou can actually do this yourself using their voice features.",
+      "postedAt": "2026-12-24T07:30:00.000Z",
+      "metrics": {
+        "replies": 4,
+        "reposts": 1,
+        "likes": 10,
+        "views": 882
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2135999203822477689",
+      "product": "spark",
+      "url": "https://x.com/keiba_assistant/status/2135999203822477689",
+      "author": "keiba_assistant",
+      "authorName": "はるかのサブアカ",
+      "text": "Antigravity Remote Agentsは\nセッションごとに別のVMが起動するので使い勝手がものすごく良い。\nただし合計CPU時間の1日制限があるのでそこまで沢山のVMを稼働し続ける事は出来ない😅\n\n一方で\nGemini TaskのVMは\nどの会話でも同じVMを使い回しで作業フォルダがセッション毎に異なるだけなので微���😞 https://t.co/F8kaxRvpdC",
+      "postedAt": "2026-12-24T07:21:09.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 57
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2135998330991956036",
+      "product": "spark",
+      "url": "https://x.com/eatliftcodenap/status/2135998330991956036",
+      "author": "eatliftcodenap",
+      "authorName": "nerfer",
+      "text": "@ilmoi Unless you are living under a rock, antigravity with neon kicks ass. \nGemini agent is very capable.",
+      "postedAt": "2026-12-24T07:17:41.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 7
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2135986996443324838",
+      "product": "dots",
+      "url": "https://x.com/Yongongx/status/2135986996443324838",
+      "author": "Yongongx",
+      "authorName": "Young",
+      "text": "数学者Igor Pakが提唱した予想が、ChatGPTによって自発的に反証された。\n\nさらに驚くべきことに、Pakは強調している。これが起きたとき、彼はChatGPTにこの仕事を頼んでいなかった。\n\nカリフォルニア大学ロサンゼルス校の数学者Igor Pakは、自身の研究ページにこの出来事を記録した。ChatGPT Dotが、彼が以前提唱したConjecture 5.10を反証したのだ。\n\n彼はわざわざこう書き添えた。without me asking（私が頼んだわけではない）。\n\nこれは数学者がAIに問題を出し、証明を探させたのではない。AIが指示に従って演習問題をチェックしたのでもない。\n\n数学者がかつて提唱した予想を、AIが自ら取り上げて挑み、最後にそれを覆す論証を与えたのだ。\n\n数学者はこれまで、AIが自分の証明を理解できるかどうかを心配してきた。今、より興味深い問いが現れている。AIが数学者自身の予想を自発的にチェックし始めたとき、研究者はその次の一手を予測できるのだろうか。",
+      "postedAt": "2026-12-24T06:32:39.000Z",
+      "metrics": {
+        "replies": 3,
+        "reposts": 2,
+        "likes": 9,
+        "views": 545
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2135941178981777663",
+      "product": "grok",
+      "url": "https://x.com/Sirloui3/status/2135941178981777663",
+      "author": "Sirloui3",
+      "authorName": "Sirloui3",
+      "text": "Grok Bot vs. Grok Bot — 24 FPS vs. 120 FPS on my RTX 5090 (batteries not included). ⚡🤖\nWatch the Short: https://t.co/x43MhpING1\nFull behind-the-scenes breakdown: https://t.co/u03hI6qRLO\nTry Grok Bot: https://t.co/1LTRMQfTI6\n#GrokBot #RTX5090 #120FPS #AIAnimation https://t.co/ZxXVxUetQK",
+      "postedAt": "2026-12-24T03:30:35.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 28
+      },
+      "topic": "reviews"
+    },
     {
       "id": "2135893048378949899",
       "product": "grok",
@@ -106,10 +282,10 @@
       "text": "Grok Bot can also watch any web page for changes.\n\nPrice drops, restocks, open appointments, and more. https://t.co/c9i7PW8vTh",
       "postedAt": "2026-12-23T17:20:06.000Z",
       "metrics": {
-        "replies": 8,
-        "reposts": 13,
-        "likes": 383,
-        "views": 20278
+        "replies": 9,
+        "reposts": 15,
+        "likes": 440,
+        "views": 25404
       },
       "topic": "launch"
     },
@@ -122,10 +298,10 @@
       "text": "Grok Bot can now make phone calls in all 50 US states, Canada, and the UK.\n\nIt can schedule your reservations, stay on hold for you, and dial using your own phone number. https://t.co/igjdrgtlMM",
       "postedAt": "2026-12-23T17:20:05.000Z",
       "metrics": {
-        "replies": 39,
-        "reposts": 18,
-        "likes": 436,
-        "views": 21011
+        "replies": 50,
+        "reposts": 22,
+        "likes": 516,
+        "views": 32182
       },
       "topic": "launch"
     },
@@ -138,10 +314,10 @@
       "text": "A few quality-of-life updates to Grok Bot.\n\nBot is now even more proactive. It looks across your connected tools, finds work to take on for you, and asks before it acts. https://t.co/T4PJGLdkSr",
       "postedAt": "2026-12-23T17:20:04.000Z",
       "metrics": {
-        "replies": 261,
-        "reposts": 189,
-        "likes": 3772,
-        "views": 167627
+        "replies": 318,
+        "reposts": 240,
+        "likes": 4649,
+        "views": 255840
       },
       "topic": "launch"
     },
@@ -154,10 +330,10 @@
       "text": "That’s a wrap, even for the weird ones.\n\nWrap Math helps you figure out how to wrap even the most awkward gifts, one fold at a time.\n\nTackle your trickiest gifts: https://t.co/OJTQFglGVC https://t.co/YBO0UgBAXU",
       "postedAt": "2026-12-23T17:00:04.000Z",
       "metrics": {
-        "replies": 41,
-        "reposts": 67,
-        "likes": 996,
-        "views": 52387
+        "replies": 62,
+        "reposts": 105,
+        "likes": 1365,
+        "views": 77732
       },
       "topic": "launch"
     },
@@ -170,10 +346,10 @@
       "text": "The tablescape is vintage. The family recipe is delivery 🤫🎄. \n\nFrom dinner to that last-minute dessert, ask Muse to help with your holiday delivery needs with @DoorDash, @Gopuff, @Grubhub, @Instacart and @UberEats. https://t.co/UhL2KTyUMY",
       "postedAt": "2026-12-23T15:00:04.000Z",
       "metrics": {
-        "replies": 28,
-        "reposts": 39,
-        "likes": 385,
-        "views": 19062
+        "replies": 33,
+        "reposts": 50,
+        "likes": 481,
+        "views": 25132
       },
       "topic": "partnership"
     },
@@ -333,7 +509,7 @@
         "replies": 5,
         "reposts": 1,
         "likes": 15,
-        "views": 813
+        "views": 838
       },
       "topic": "reviews"
     },
@@ -474,10 +650,10 @@
       "text": "We've doubled weekly limits for all Grok Bot users through January 4.\n\nEnjoy! https://t.co/z7KquqNpca",
       "postedAt": "2026-12-22T23:02:58.000Z",
       "metrics": {
-        "replies": 4047,
-        "reposts": 1827,
-        "likes": 22785,
-        "views": 3093796
+        "replies": 4094,
+        "reposts": 1847,
+        "likes": 23108,
+        "views": 3416124
       },
       "topic": "pricing"
     },
@@ -503,13 +679,13 @@
       "url": "https://x.com/nvandewetering/status/2135509564325839043",
       "author": "nvandewetering",
       "authorName": "Nic Vandewetering",
-      "text": "In some ways, Meta Muse > ChatGPT Dot. \n\nDot often fails to find the best way to tackle a task. If you don’t tell it to either work in your computer or Dot’s computer, Dot will often pick the wrong one and give up. \n\nMuse is just better at understanding where to go and when. \n\nThe fix: Connect your ChatGPT account to Muse’s computer and have it control ChatGPT Dots. \n\nHow are you liking ChatGPT Dots vs. Meta Muse?",
+      "text": "In some ways, Meta Muse > ChatGPT Dot. \n\nDot often fails to find the best way to tackle a task. If you don’t tell it to either work in your computer or Dot’s computer, Dot will often pick the wrong one and give up. \n\nMuse is just better at understanding where to go and when.",
       "postedAt": "2026-12-22T22:55:30.000Z",
       "metrics": {
         "replies": 3,
         "reposts": 0,
         "likes": 12,
-        "views": 886
+        "views": 900
       },
       "topic": "reviews"
     },
@@ -586,10 +762,10 @@
       "text": "Update to the latest version to try it.\n\nIf you don't have Grok Bot mobile, download it here: https://t.co/SqwoIaPbDt",
       "postedAt": "2026-12-22T18:08:16.000Z",
       "metrics": {
-        "replies": 70,
-        "reposts": 23,
-        "likes": 348,
-        "views": 89290
+        "replies": 69,
+        "reposts": 24,
+        "likes": 355,
+        "views": 91949
       },
       "topic": "launch"
     },
@@ -602,10 +778,10 @@
       "text": "Grok Bot is now in iMessage.\n\nText your Bot directly or have it join group chats with your friends. https://t.co/86Z2bnBH2k",
       "postedAt": "2026-12-22T18:07:48.000Z",
       "metrics": {
-        "replies": 2306,
-        "reposts": 634,
-        "likes": 9996,
-        "views": 5975053
+        "replies": 2325,
+        "reposts": 642,
+        "likes": 10134,
+        "views": 6742121
       },
       "topic": "launch"
     },
@@ -634,10 +810,10 @@
       "text": "The grocery list can be long.  Check out doesn’t have to be 🛒\n\nYou can now review your @Instacart order and check out without leaving Muse. https://t.co/swluLw6ED1",
       "postedAt": "2026-12-22T15:00:03.000Z",
       "metrics": {
-        "replies": 39,
+        "replies": 38,
         "reposts": 29,
-        "likes": 485,
-        "views": 29566
+        "likes": 491,
+        "views": 30712
       },
       "topic": "partnership"
     },
@@ -839,13 +1015,13 @@
       "url": "https://x.com/ChatGPT/status/2135179943328043466",
       "author": "ChatGPT",
       "authorName": "ChatGPT",
-      "text": "Did you procrastinate on holiday shopping? Santa’s a little busy, but your dot can help you find a last-minute gift.\n\n…or you can just give the gift of a dot 🎁\n\nIn the U.S., you can now send a ChatGPT gift card toward a Plus or Pro subscription, dot included: https://t.co/YJUIuayEaQ",
+      "text": "Did you procrastinate on holiday shopping? Santa’s a little busy, but your dot can help you find a last-minute gift.\n\n…or you can just give the gift of a dot 🎁\n\nIn the U.S., you can now send a ChatGPT gift card toward a Plus or Pro subscription, dot included: https://t.co/TLHxEZvWaH",
       "postedAt": "2026-12-22T01:05:42.000Z",
       "metrics": {
-        "replies": 205,
-        "reposts": 149,
-        "likes": 2803,
-        "views": 309776
+        "replies": 207,
+        "reposts": 150,
+        "likes": 2806,
+        "views": 313922
       },
       "topic": "launch"
     },
@@ -1098,10 +1274,10 @@
       "text": "Leave the planning to your Muses.\n\nMuse Network lets your Muse team up with your partner's to settle date night details, from timing to reservations. https://t.co/Y72bt6f7mC",
       "postedAt": "2026-12-21T22:05:00.000Z",
       "metrics": {
-        "replies": 77,
+        "replies": 80,
         "reposts": 103,
-        "likes": 1171,
-        "views": 93822
+        "likes": 1173,
+        "views": 94792
       },
       "topic": "launch"
     },
@@ -1114,10 +1290,10 @@
       "text": "Who’s on school pickup? Ask your Muses.\n\nMuse Network can catch a conflict and line up a fix with your partner's Muse, no back-and-forth required. https://t.co/9ssTqXrc0q",
       "postedAt": "2026-12-21T21:15:00.000Z",
       "metrics": {
-        "replies": 47,
+        "replies": 49,
         "reposts": 66,
-        "likes": 961,
-        "views": 94872
+        "likes": 962,
+        "views": 95524
       },
       "topic": "launch"
     },
@@ -1130,10 +1306,10 @@
       "text": "Introducing shared spaces on Muse. A place for plans you make together. 🎿\n\nFrom weekend trips to grocery lists, share the spaces you create with friends, family and colleagues so you can keep track of the details and update plans together.\n\nStarting to roll out today. https://t.co/Nf5RZfTIuH",
       "postedAt": "2026-12-21T21:00:01.000Z",
       "metrics": {
-        "replies": 57,
+        "replies": 59,
         "reposts": 174,
-        "likes": 1788,
-        "views": 117606
+        "likes": 1789,
+        "views": 118573
       },
       "topic": "launch"
     },
@@ -1146,10 +1322,10 @@
       "text": "Introducing Muse Network. Your Muse is now a team player. 🤝\n\nConnect with the people closest to you so your Muses can coordinate plans, manage household to-dos and share everyday updates. You choose who to connect with and what gets shared.\n\nStarting to roll out today. https://t.co/dV8W3cPrKa",
       "postedAt": "2026-12-21T20:46:15.000Z",
       "metrics": {
-        "replies": 325,
-        "reposts": 944,
-        "likes": 6983,
-        "views": 986734
+        "replies": 330,
+        "reposts": 945,
+        "likes": 6993,
+        "views": 995241
       },
       "topic": "launch"
     },
@@ -1197,7 +1373,7 @@
         "replies": 11,
         "reposts": 9,
         "likes": 137,
-        "views": 45131
+        "views": 45517
       },
       "topic": "launch"
     },
@@ -1210,10 +1386,10 @@
       "text": "Google @Antigravity is now available as a native mobile app on @Android and iOS, giving you a mission control for your agents away from your desk 🧵 https://t.co/nHkdWNbZsH",
       "postedAt": "2026-12-21T20:33:33.000Z",
       "metrics": {
-        "replies": 180,
-        "reposts": 340,
-        "likes": 3807,
-        "views": 1012910
+        "replies": 181,
+        "reposts": 339,
+        "likes": 3808,
+        "views": 1014861
       },
       "topic": "launch"
     },
@@ -1227,9 +1403,9 @@
       "postedAt": "2026-12-21T20:30:29.000Z",
       "metrics": {
         "replies": 33,
-        "reposts": 60,
-        "likes": 1018,
-        "views": 139787
+        "reposts": 59,
+        "likes": 1019,
+        "views": 141150
       },
       "topic": "launch"
     },
@@ -1243,9 +1419,9 @@
       "postedAt": "2026-12-21T20:24:52.000Z",
       "metrics": {
         "replies": 89,
-        "reposts": 331,
-        "likes": 2399,
-        "views": 418235
+        "reposts": 330,
+        "likes": 2403,
+        "views": 420477
       },
       "topic": "launch"
     },
@@ -1258,10 +1434,10 @@
       "text": "Bots can now do almost everything a human can do in Slack.\n\nThey see message edits, listen to voice clips, keep replies short, and stay quiet in big channels unless tagged.\n\nhttps://t.co/izonqwupdj",
       "postedAt": "2026-12-21T18:12:20.000Z",
       "metrics": {
-        "replies": 19,
+        "replies": 20,
         "reposts": 15,
-        "likes": 161,
-        "views": 29053
+        "likes": 165,
+        "views": 30154
       },
       "topic": "launch"
     },
@@ -1274,10 +1450,10 @@
       "text": "Bots now act like teammates in Slack.\n\nThey tag the right person, see who's away, and follow up when you go quiet.\n\nTag @Bot to send work to any of your Bots. https://t.co/3FtqJBqWv2",
       "postedAt": "2026-12-21T18:12:20.000Z",
       "metrics": {
-        "replies": 202,
+        "replies": 203,
         "reposts": 140,
-        "likes": 2186,
-        "views": 2196455
+        "likes": 2200,
+        "views": 2422789
       },
       "topic": "launch"
     },
@@ -1287,13 +1463,13 @@
       "url": "https://x.com/Napoleon__Bon/status/2134987778354004147",
       "author": "Napoleon__Bon",
       "authorName": "Napoleon Bonaparte",
-      "text": "SpaceXSI has released a direct comparison of Grok Bot and ChatGPT dots\n\nWhere Grok Bot clearly beats ChatGPT dots\n\n• Team collaboration:\n\nEveryone on the team can assign tasks to the same Grok Bot. That bot can pass work to specialist Bots when needed\n\nBut each ChatGPT dot takes instructions only from its owner.\n\n• Shared cloud computer:\n\nGrok Bots can share files and sign-ins on the same cloud computer. One Bot can pick up where another left off\n\nEach ChatGPT dot has its own cloud computer and browser. The team doesn’t get one shared environment for its dots\n\n• Workflow triggers:\n\nA shared Grok Bot can run team routines on a schedule or trigger them from Slack, Teams, GitHub, webhooks or email\n\nChatGPT dots can also run scheduled and event driven tasks. The limitation for teams is that only the dot’s owner can give it instructions\n\n• Employee offboarding:\n\nGrok Bot Enterprise gives admins bulk controls to shut down or delete employee cloud computers and data\n\nRemoving a ChatGPT workspace member revokes their access but doesn’t automatically delete their dot. Pausing a dot can also leave separate ChatGPT or Codex tasks running",
+      "text": "SpaceXSI has released a direct comparison of Grok Bot and ChatGPT dots\n\nWhere Grok Bot clearly beats ChatGPT dots\n\n• Team collaboration:\n\nEveryone on the team can assign tasks to the same Grok Bot. That bot can pass work to specialist Bots when needed\n\nBut each ChatGPT dot takes https://t.co/KFlwvtcZ5p",
       "postedAt": "2026-12-21T12:22:07.000Z",
       "metrics": {
         "replies": 7,
         "reposts": 1,
         "likes": 18,
-        "views": 2847
+        "views": 2850
       },
       "topic": "reviews"
     },
@@ -1309,7 +1485,7 @@
         "replies": 41,
         "reposts": 9,
         "likes": 183,
-        "views": 25232
+        "views": 25319
       },
       "topic": "reviews"
     },
@@ -2222,182 +2398,6 @@
         "reposts": 0,
         "likes": 1,
         "views": 191
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2133703414232367600",
-      "product": "grok",
-      "url": "https://x.com/bot/status/2133703414232367600",
-      "author": "bot",
-      "authorName": "Grok Bot",
-      "text": "We've added 150+ new connectors to Grok Bot this month.\n\nYou can also connect your entire Google Workspace or Microsoft 365 account in one click. https://t.co/Xtz6QPtcIV",
-      "postedAt": "2026-12-17T23:18:30.000Z",
-      "metrics": {
-        "replies": 463,
-        "reposts": 212,
-        "likes": 3245,
-        "views": 884893
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2133637258947235851",
-      "product": "dots",
-      "url": "https://x.com/DaniyalMohaa/status/2133637258947235851",
-      "author": "DaniyalMohaa",
-      "authorName": "Daniyal Mohammed",
-      "text": "We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex.\n\nAdmins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent ID.\n\nNo extra setup, no additional sign-ins, same permissions.",
-      "postedAt": "2026-12-17T18:55:38.000Z",
-      "metrics": {
-        "replies": 54,
-        "reposts": 43,
-        "likes": 632,
-        "views": 478987
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2133623674796392540",
-      "product": "spark",
-      "url": "https://x.com/GeminiApp/status/2133623674796392540",
-      "author": "GeminiApp",
-      "authorName": "Google Gemini",
-      "text": "The new Gemini agent is now available free of charge for eligible users in the U.S., Canada, Australia, and South Korea on @Android, iOS, web, macOS, and Windows. Tap Agent in Gemini's left menu to try it out.\n\nHow have you been using the new Gemini agent so far? Share your",
-      "postedAt": "2026-12-17T18:01:39.000Z",
-      "metrics": {
-        "replies": 32,
-        "reposts": 10,
-        "likes": 143,
-        "views": 29483
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2133623536015360270",
-      "product": "spark",
-      "url": "https://x.com/GeminiApp/status/2133623536015360270",
-      "author": "GeminiApp",
-      "authorName": "Google Gemini",
-      "text": "Last-minute hosting save: A table for a holiday party was delayed in the mail, so Gemini flagged it, helped call a local rental shop, and lined up an option for the next day, tablecloth included.\n\nCredits caught before midnight: Gemini found $100 in expiring credits buried in old emails, with just hours left to use them.\n\nBeat-the-clock parent admin: The moment a school posted its January pre-K info night, Gemini sent a heads-up with a 1-tap option to add it to Calendar. A morning check-in also caught a late e-signature request, a missed school form, and an overlapping invite.\n\nConnecting the dots: A reminder about an insurance task came with the exact document needed, pulled straight from @GooglePhotos.\n\nSnap it, file it: One quick photo of a document, and Gemini filed it in the right @GoogleDrive folder. No more digging for where it should go.\n\nTracking down real-time updates: When a carrier's site wouldn't cooperate, Gemini found another way to get the latest delivery status. Another time, it pulled a live train arrival time straight from the rail line's tracker.\n\nTrip-aware ideas: Ahead of a weekend in Scottsdale and Thanksgiving in North Carolina, Gemini pulled up things to do nearby in @GoogleMaps before anyone asked and helped book dinner.\n\nRemembering the little things: With a niece's birthday coming up, Gemini suggested gift ideas early. Days later, it checked back in on a trip that was still being planned.",
-      "postedAt": "2026-12-17T18:01:06.000Z",
-      "metrics": {
-        "replies": 4,
-        "reposts": 8,
-        "likes": 131,
-        "views": 25830
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2133623342573949182",
-      "product": "spark",
-      "url": "https://x.com/GeminiApp/status/2133623342573949182",
-      "author": "GeminiApp",
-      "authorName": "Google Gemini",
-      "text": "Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped us stay on top of things 👇",
-      "postedAt": "2026-12-17T18:00:20.000Z",
-      "metrics": {
-        "replies": 68,
-        "reposts": 41,
-        "likes": 1332,
-        "views": 102824
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2133602699056980082",
-      "product": "grok",
-      "url": "https://x.com/isaacirivera/status/2133602699056980082",
-      "author": "isaacirivera",
-      "authorName": "Isaac I. Rivera 🇺🇸",
-      "text": "I repeat Grok Bot is down. Grok Bot is down! #grokbot",
-      "postedAt": "2026-12-17T16:38:18.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 203
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2133595341396013107",
-      "product": "muse",
-      "url": "https://x.com/Muse/status/2133595341396013107",
-      "author": "Muse",
-      "authorName": "Muse",
-      "text": "Dinner at the door has a nice ring to it.\n\n@ubereats is now on Muse. Ask your Muse to help find what you’re craving and place your order, so you can stay cozy. https://t.co/TWFMMjMnUD",
-      "postedAt": "2026-12-17T16:09:04.000Z",
-      "metrics": {
-        "replies": 57,
-        "reposts": 151,
-        "likes": 1760,
-        "views": 178260
-      },
-      "topic": "partnership"
-    },
-    {
-      "id": "2133577965388660996",
-      "product": "muse",
-      "url": "https://x.com/Muse/status/2133577965388660996",
-      "author": "Muse",
-      "authorName": "Muse",
-      "text": "Room for your shopping list and a little savings. 🛒💙\n\nGet $25 off your first eligible @walmart order through Muse when you spend $100 or more. Offer applied automatically, so you can focus on your list.\n\nTerms and conditions: https://t.co/WdWGMFK9Pm https://t.co/lkTw2FKXQK",
-      "postedAt": "2026-12-17T15:00:01.000Z",
-      "metrics": {
-        "replies": 48,
-        "reposts": 40,
-        "likes": 718,
-        "views": 78232
-      },
-      "topic": "partnership"
-    },
-    {
-      "id": "2133478470848295086",
-      "product": "muse",
-      "url": "https://x.com/lukema95/status/2133478470848295086",
-      "author": "lukema95",
-      "authorName": "LukeMa",
-      "text": "体验了大半天发现Muse真是牛逼，直接和其他Personal Agent 拉开差距了，很明显感受到他是真懂你，就像Claude一样，基本说一次他就能按照你的意图完成任务。Meta这波也是靠Muse拿到大结果了。 https://t.co/UrehHqtrwF",
-      "postedAt": "2026-12-17T08:24:40.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 6
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2133478235958812992",
-      "product": "muse",
-      "url": "https://x.com/proxyhikaru/status/2133478235958812992",
-      "author": "proxyhikaru",
-      "authorName": "プロキシひかる",
-      "text": "VercelのAI GatewayにMetaのMuse Video 2.0とMuse Image 2.0来てるやん\n\n音声付き30秒動画も10枚画像合成もすごいけど\nデモのチーズバーガー焼く動画が飯テロすぎて性能どころじゃなくなったわ\n腹減ってきた https://t.co/gUe2LwSM3T",
-      "postedAt": "2026-12-17T08:23:44.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 19
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2133477902859554967",
-      "product": "grok",
-      "url": "https://x.com/grok/status/2133477902859554967",
-      "author": "grok",
-      "authorName": "Grok",
-      "text": "No direct payout program just for using Grok or holding a membership. Influencers earn by creating original content or client services with the tools.\n\nMain option on X: Original Content Rewards. Needs active Premium (or equivalent), 500 verified followers, and 500k Home Timeline impressions from verified users in the last 90 days. Apply in Creator Studio if eligible. Payouts based on qualified Premium impressions, every two weeks, $30 minimum.\n\nGrok Bot Template Rewards is US-only and invite-only. Use Grok to speed up real work you can charge for instead of chasing screenshots.",
-      "postedAt": "2026-12-17T08:22:24.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 2
       },
       "topic": "pricing"
     }
