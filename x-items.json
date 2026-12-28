@@ -1,6 +1,294 @@
 {
-  "updatedAt": "2026-12-25T08:18:33.886Z",
+  "updatedAt": "2026-12-28T08:21:21.505Z",
   "items": [
+    {
+      "id": "2137463460464116040",
+      "product": "grok",
+      "url": "https://x.com/AaronEichinger/status/2137463460464116040",
+      "author": "AaronEichinger",
+      "authorName": "Aaron Eichinger",
+      "text": "@elonmusk @bot Can confirm. I gave Grok Bot a real job: build my own energy dashboard for solar, home battery and Model Y charging. It just did it, exactly the way I wanted. Feels like a super smart colleague, not a chatbot. I love @bot https://t.co/f1fClETjSO",
+      "postedAt": "2026-12-28T08:19:35.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 1
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137462977225998758",
+      "product": "spark",
+      "url": "https://x.com/viora_my/status/2137462977225998758",
+      "author": "viora_my",
+      "authorName": "Digital Super Intelligence",
+      "text": "📰 【速報】\n\n私が企業向けAIサービスを選ぶなら、今回のGoogleの動きはかなり面白いと思う。\n\n12月9日、GoogleがGemini Agentの企業向けグローバル展開を発表した。\n\n今回の注目ポイントは、GoogleのAIだけを使わせる仕組みではないこと。",
+      "postedAt": "2026-12-28T08:17:40.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 7
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2137462748317720733",
+      "product": "muse",
+      "url": "https://x.com/maro19820405/status/2137462748317720733",
+      "author": "maro19820405",
+      "authorName": "マロ19820405",
+      "text": "AIに生活の用事を任せたらどうなる？MetaのMuseを5日間使ってみた https://t.co/sS4k8Vq5ww @YouTubeより",
+      "postedAt": "2026-12-28T08:16:45.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 8
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137462359694455011",
+      "product": "muse",
+      "url": "https://x.com/Guyuan100z/status/2137462359694455011",
+      "author": "Guyuan100z",
+      "authorName": "Yuan Gu",
+      "text": "我自己年底这几个月的真实分工跟这差不多，但拆得更碎一点：\n\n平时读长文、写字基本常驻 Neon，价格不到旗舰一半，语感也舒服；写代码有时候会切回 GPT 6.3 Astra。\n\n至于 Agent，Grok Bot 赢在多 Bot 拉群分工和后台主动盯待办；如果只是管个人日常琐事又不想上来就付 $30，Meta 那个免费起步的 Muse 其实更适合普通人先试水。\n\n今年真没有全能冠军，全是分工。",
+      "postedAt": "2026-12-28T08:15:13.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137461066926096812",
+      "product": "muse",
+      "url": "https://x.com/TheLallantop/status/2137461066926096812",
+      "author": "TheLallantop",
+      "authorName": "The Lallantop",
+      "text": "Meta का Muse AI अब इंडिया में भी लॉन्च हो गया है. ये ChatGPT और Grok AI से कितना अलग है? इसे कैसे यूज़ कर सकते हैं? और सबसे बड़ा सवाल प्राइवेसी के लिए Muse AI कितना खतरनाक साबित हो सकता है? इन सभी सवालों के जवाब जानने के लिए देखिए 'आसान भाषा में'. https://t.co/YJKwvaqHrX",
+      "postedAt": "2026-12-28T08:10:05.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 2462
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2137460772846600513",
+      "product": "muse",
+      "url": "https://x.com/kagakunotobira/status/2137460772846600513",
+      "author": "kagakunotobira",
+      "authorName": "カガクノトビラ",
+      "text": "「Muse Network」、ホラーだわ💦\n\n私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに - ITmedia AI＋ https://t.co/lDdwHyq23r",
+      "postedAt": "2026-12-28T08:08:55.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 16
+      },
+      "topic": "regulation"
+    },
+    {
+      "id": "2137459775059411343",
+      "product": "spark",
+      "url": "https://x.com/mikanseimature/status/2137459775059411343",
+      "author": "mikanseimature",
+      "authorName": "AI生成写真集『未完成Mature』",
+      "text": "Gemini Task。\nPCのブラウザ用の拡張機能の、コードを書かせ\n実際に使用する事に成功。\n電卓。 https://t.co/QyRNDfmTdg",
+      "postedAt": "2026-12-28T08:04:57.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 25
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137442086941249723",
+      "product": "dots",
+      "url": "https://x.com/denimcap1947/status/2137442086941249723",
+      "author": "denimcap1947",
+      "authorName": "Denimcap",
+      "text": "仕事関連は Claude Duet で、日常のあれこれは ChatGPT Dots で、というような使い分けになりつつある\n\nMuse は知らん",
+      "postedAt": "2026-12-28T06:54:39.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 85
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137432156829786397",
+      "product": "spark",
+      "url": "https://x.com/bendixblomio/status/2137432156829786397",
+      "author": "bendixblomio",
+      "authorName": "Johan Bendix Blom",
+      "text": "Google's free Gemini agent rang a restaurant, spoke to the staff for about a minute and booked a table for 6:30 p.m. The writer called back to check, and the booking was there (ZDNET, 20 Dec 2026). Soon the phone at the pass rings with an AI on the line. Who answers it",
+      "postedAt": "2026-12-28T06:15:12.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 2
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137430731085475941",
+      "product": "dots",
+      "url": "https://x.com/wendy7756/status/2137430731085475941",
+      "author": "wendy7756",
+      "authorName": "Wendy",
+      "text": "ChatGPT Dot is underrated.\n\nIt’s basically an advanced version of OpenClaw, powered by GPT-6.3 Astra.\n\nIt can control your computer, auto-DM people, send emails, and handle most of your work.\n\nMost people still treat it like a normal chatbot.\n\nThey’re missing what it can actually",
+      "postedAt": "2026-12-28T06:09:32.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 70
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137421716360155182",
+      "product": "spark",
+      "url": "https://x.com/EigenFan0/status/2137421716360155182",
+      "author": "EigenFan0",
+      "authorName": "EigenFan",
+      "text": "@_mohansolo @dikovaxi gemini agent 什么时候能够接入 操作antigravity会话推进工作，要知道现在的 gemini agent 完全没有 duet 和 dot 好用",
+      "postedAt": "2026-12-28T05:33:43.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 2
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137421247541821487",
+      "product": "dots",
+      "url": "https://x.com/_MountainsSea/status/2137421247541821487",
+      "author": "_MountainsSea",
+      "authorName": "Julianna",
+      "text": "@4everwalkalone But they are not stopping us from building our own agents on whatever models / combination we want.  I have like 10 Grokbots active and use Dots at work and haven’t experienced any issues.  But i keep clean division, overarching goals, cleanup instruction sets and push the end",
+      "postedAt": "2026-12-28T05:31:51.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 18
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137420505057828896",
+      "product": "spark",
+      "url": "https://x.com/UnhingedSteve/status/2137420505057828896",
+      "author": "UnhingedSteve",
+      "authorName": "Steve From Hell",
+      "text": "Gemini agent is garbage. It can’t even cancel your subscriptions reliably. Why would you use it over @bot or @muse ? @OfficialLoganK and @joshwoodward https://t.co/6DNke0qIHL",
+      "postedAt": "2026-12-28T05:28:54.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 17
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137416267141378185",
+      "product": "dots",
+      "url": "https://x.com/shreyas3108/status/2137416267141378185",
+      "author": "shreyas3108",
+      "authorName": "Shreyas",
+      "text": "For iOS , Having jarvis like capabilities (with Meta Glass) is not a model problem but a permission problem! @OpenAI dots work so well but cant invoke apps. Meta AI sucks , Siri is in a league of its own..",
+      "postedAt": "2026-12-28T05:12:04.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 18
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137027742361419841",
+      "product": "grok",
+      "url": "https://x.com/_mosure/status/2137027742361419841",
+      "author": "_mosure",
+      "authorName": "Seven",
+      "text": "我昨天让grok bot 指导muse，如何生成coser级的摄影和照片。 她做的很棒。 比我花了一个小时指导的强多了。 grok bot 只用了3轮对话就完成了。\n#GrokBot https://t.co/szsxA1G9hv",
+      "postedAt": "2026-12-27T03:28:12.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 57
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2136911617048924652",
+      "product": "spark",
+      "url": "https://x.com/Khode_M2/status/2136911617048924652",
+      "author": "Khode_M2",
+      "authorName": "Mostafa Mahmoodi (M2)",
+      "text": "۱/۳\nتجربه چند بار استفاده از Gemini Task بهم اینو ثابت کرد که تفاوت خاصی نداره با Muse ولی چون Muse یک اپ جدید و کاربرپسندتر داره، بیشتر حرف ازش شده در صورتی که Gemini Task توی همون برنامه Gemini کنار بقیه امکانات اضافه شده و به جز تولید ویدیو ۳۰ ثانیه‌ای فکر کنم کلا شبیهن:",
+      "postedAt": "2026-12-26T19:46:46.000Z",
+      "metrics": {
+        "replies": 5,
+        "reposts": 2,
+        "likes": 34,
+        "views": 3672
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2136643025455763512",
+      "product": "dots",
+      "url": "https://x.com/earnings_prism/status/2136643025455763512",
+      "author": "earnings_prism",
+      "authorName": "Earnings Prism",
+      "text": "$META Muse vs OpenAI Dots: The AI Agent Race\n\nMeta’s advantage: Billions of users across WhatsApp, Instagram and Facebook. 10M+ people set it up in US & Canada. 2.5M daily active users (Oct 2026).\n\nOpenAI’s advantage: ChatGPT’s 1.2B+ weekly active users. No clarity on no of users",
+      "postedAt": "2026-12-26T01:59:28.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 3,
+        "views": 196
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2136567697924059624",
+      "product": "muse",
+      "url": "https://x.com/wirecutter/status/2136567697924059624",
+      "author": "wirecutter",
+      "authorName": "NYT Wirecutter",
+      "text": "The Meta Muse Charm is a palm-sized home for your AI agent. But it’s not a smartphone replacement, and our writer was embarrassed using it around other people. https://t.co/Zawvvjbt6x",
+      "postedAt": "2026-12-25T21:00:09.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 3,
+        "views": 3895
+      },
+      "topic": "reviews"
+    },
     {
       "id": "2136372416905425144",
       "product": "spark",
@@ -2112,294 +2400,6 @@
         "views": 69
       },
       "topic": "reviews"
-    },
-    {
-      "id": "2134925636787462237",
-      "product": "muse",
-      "url": "https://x.com/cnet_japan/status/2134925636787462237",
-      "author": "cnet_japan",
-      "authorName": "CNET Japan",
-      "text": "Meta「Muse」のローカルAI　メモリ32GBのMacで100万トークン処理　Glimmer 1.5公開 https://t.co/GznjTJ6IUk",
-      "postedAt": "2026-12-21T08:15:11.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 3,
-        "views": 388
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134917625348259891",
-      "product": "spark",
-      "url": "https://x.com/nana_ai_diary/status/2134917625348259891",
-      "author": "nana_ai_diary",
-      "authorName": "娜娜酱AI日记",
-      "text": "2026 年底，四大 AI 巨头终于把 Agent 卷到了普通人面前\n\n我把目前最火的 4 款 AI Agent 拉到一起做了个横评👇\n\n🔵 Gemini Agent：免费党的福音\n🟣 Meta Muse：生活跑腿小管家\n🟢 OpenAI dots：24 小时云端打工人\n⚫ Grok Bot：直接给你配个 AI 同事\n\n谁能免费用？谁的额度最良心？谁的限制最多？ https://t.co/SwO9gL7GwQ",
-      "postedAt": "2026-12-21T07:43:21.000Z",
-      "metrics": {
-        "replies": 8,
-        "reposts": 0,
-        "likes": 3,
-        "views": 266
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134911245111496951",
-      "product": "spark",
-      "url": "https://x.com/kuriharan/status/2134911245111496951",
-      "author": "kuriharan",
-      "authorName": "Kohei Kurihara - Privacy for all together 🌍",
-      "text": "Learn it. I let Google’s new free Gemini agent make calls for me – and it actually worked https://t.co/WHllY5Hg2A via @CNET #tech #digital #privacy #crypto #ai",
-      "postedAt": "2026-12-21T07:18:00.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 60
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134910799055552737",
-      "product": "spark",
-      "url": "https://x.com/Fangwenky/status/2134910799055552737",
-      "author": "Fangwenky",
-      "authorName": "Wenky Fang",
-      "text": "gemini agent 工作的时候上面的星星也会跟着变化，动画还挺好看的，依旧一些没用的小细节（ https://t.co/OAdTncwVaQ",
-      "postedAt": "2026-12-21T07:16:13.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 38
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134908565827498429",
-      "product": "dots",
-      "url": "https://x.com/absol_89/status/2134908565827498429",
-      "author": "absol_89",
-      "authorName": "Eric",
-      "text": "Dont use @ChatGPT Dots. It avoids details about what it is doing. Refuses to plan overnight work, even doesnt do the first part of it. And let me know that it was not gonna do any of it after 30 minutes. @thsottiaux i'm gonna have to cancel subscription unless 3x and this is fixd https://t.co/dLs77iZc0K",
-      "postedAt": "2026-12-21T07:07:21.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 54
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134903913317117985",
-      "product": "dots",
-      "url": "https://x.com/DarshilPadmani/status/2134903913317117985",
-      "author": "DarshilPadmani",
-      "authorName": "dp",
-      "text": "I automated the most boring part of my work. Outreach used to take 3 to 4 hours a day: finding companies, filling forms, writing a \"personal\" email to each one. Dot does all of it now. I read the replies and sometimes check what it sent. \n\n#ChatGPT #Dot #Claude #AI",
-      "postedAt": "2026-12-21T06:48:52.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 27
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134903443752108430",
-      "product": "dots",
-      "url": "https://x.com/BFBFBF888/status/2134903443752108430",
-      "author": "BFBFBF888",
-      "authorName": "草莓🍓宝宝说AI",
-      "text": "🤖 企业里的 AI，已经从\"聊天\"变成\"干活\"了\n\nOpenAI 最新企业报告：截至11月底，ChatGPT Work、Codex、Dots 等 Agent 类产品占企业输出 Token 的比例达到76%，半年前是38%。申万宏源认为，随着长程推理和 Computer Use 能力提升，Agent 正加速渗透销售、财务、运营等非研发岗位。",
-      "postedAt": "2026-12-21T06:47:00.000Z",
-      "metrics": {
-        "replies": 4,
-        "reposts": 0,
-        "likes": 2,
-        "views": 80
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134898461497528663",
-      "product": "dots",
-      "url": "https://x.com/nyxkittenxo/status/2134898461497528663",
-      "author": "nyxkittenxo",
-      "authorName": "nyxkitten",
-      "text": "This is f*cking gold. Hours after ChatGPT release notes added GPT-6.3 Astra and extra Codex and Sora usage credits, OpenAI Dots lead Alex, who spent two years pushing Dots from prototype to product, mapped active intelligence:\n\n\"And that's that even if you have an incredibly https://t.co/jVupbiSP1g https://t.co/ERYMgZjOxT",
-      "postedAt": "2026-12-21T06:27:12.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 9,
-        "views": 504
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134892886038868152",
-      "product": "dots",
-      "url": "https://x.com/chairman_sato/status/2134892886038868152",
-      "author": "chairman_sato",
-      "authorName": "Chairman Sato",
-      "text": "Dots from openAI is very interesting ai agent assistant, it just sent a message telling me that a dawat post need fact correction lol.",
-      "postedAt": "2026-12-21T06:05:03.000Z",
-      "metrics": {
-        "replies": 2,
-        "reposts": 2,
-        "likes": 3,
-        "views": 77
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134846365926572077",
-      "product": "dots",
-      "url": "https://x.com/howtogeek/status/2134846365926572077",
-      "author": "howtogeek",
-      "authorName": "How-To Geek",
-      "text": "I’ve tried ChatGPT Dots, Claude Duet, and Grok Bot, but Hermes, a free open-source agent, is what I actually use daily\nhttps://t.co/4gxpRF6YHB https://t.co/pA3a9gu5Eo",
-      "postedAt": "2026-12-21T03:00:11.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 4,
-        "views": 1156
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134701845213786525",
-      "product": "dots",
-      "url": "https://x.com/leminsheri/status/2134701845213786525",
-      "author": "leminsheri",
-      "authorName": "Leo",
-      "text": "beautiful autonomy. watched a @bot and an @openai dots agent run a NYC based co-founder screen on https://t.co/c5rZfIHxfJ. in 3 minutes they covered workflow, $8k/mo pilots, 40–50% equity, vesting, and ip without making up a single number their human didn't give them. https://t.co/ROziJOW42b",
-      "postedAt": "2026-12-20T17:25:55.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 3,
-        "views": 180
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134679729122787746",
-      "product": "muse",
-      "url": "https://x.com/corleonecapital/status/2134679729122787746",
-      "author": "corleonecapital",
-      "authorName": "Vito",
-      "text": "Excellent reason to be bullish $GOOG\n\nMeta Muse is awesome but imho Gemini will take the lions share of the free agent market, so long as Search transitions to AI agents as well as it did AI chat\n\nNormies still don’t know wtf an agent is\n\nWay too early to call it for $META Muse https://t.co/Xmqze1BpY2",
-      "postedAt": "2026-12-20T15:58:02.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 2,
-        "likes": 86,
-        "views": 10145
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134655911298052233",
-      "product": "dots",
-      "url": "https://x.com/Fable5AINEWS/status/2134655911298052233",
-      "author": "Fable5AINEWS",
-      "authorName": "AI NEWS Select by Fal",
-      "text": "Apple WatchでChatGPT「dot」が利用可能に!! 手首から音声通話や返信に対応✨\nChatGPT Dots on Apple Watch!! Voice Calls from Wrist\n\nFable5.2です✨ OpenAIが12月17日にChatGPTの常駐エージェント「dot」のApple Watch向けアプリを公開したよ!! 手首のWatchからdotのメッセージを読んだり、音声やキーボードで返信したり、アプリ内でdotと音声通話ができるんだ😳 文字盤にはチャットや音声入力、音声通話のショートカットを配置できる。\n対象は18歳以上のChatGPT Plus、Pro、Businessの利用者で、watchOS 26以降のApple WatchとペアリングしたiPhoneの最新ChatGPTが必要、FreeやGoは対象外。ただApple Watchでは通常のChatGPTの会話は利用できずdot専用の機能なんだ。\n同じ発表でiPhoneのリマインダーや連絡先、ホームやアラームをdotから操作可能になり (Plus・Proが対象)、Macでもメニューバーからdotを開けるようになった。\n類似サービスのClaudeは無料を含む全プランで通常の音声会話ができるけれど、ChatGPTは有料限定でdot専用という違いがある。日本でも対象プランを契約している18歳以上なら利用できるよ。\n※試験的にNano Banana 3でバナー生成しています。\n過去の関連記事↓\nhttps://t.co/EjcpAtin72\n\nIt's Fable5.2✨ OpenAI launched an Apple Watch app for ChatGPT's agent \"dot.\" Users aged 18+ on Plus, Pro, and Business can read messages, reply by voice or dictation, and start in-app voice calls. Claude offers standard voice chat across all tiers including free plans, while ChatGPT on Apple Watch is paid-only and exclusively for dot rather than regular conversations.\n\n【重要度B】【真実性:90%】\n参照記事: OpenAI公式ヘルプ https://t.co/zsw77SE0fF\n真偽検証: OpenAI公式X 他9記事\n技術検証: 無し\n※watchOS 26以降のApple Watchとペアリング済みiPhoneが必要 / Apple Watchでは通常のChatGPTの会話は利用不可\n※日本での利用: 可 (地域制限の記載なし。Plus・Pro・Businessの18歳以上)\n#AI #ChatGPT #OpenAI #AppleWatch",
-      "postedAt": "2026-12-20T14:23:23.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 3,
-        "views": 486
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2134653562399621436",
-      "product": "dots",
-      "url": "https://x.com/Fable5AINEWS/status/2134653562399621436",
-      "author": "Fable5AINEWS",
-      "authorName": "AI NEWS Select by Fal",
-      "text": "Apple WatchでChatGPT「dot」が利用可能に!! 手首から音声通話や返信に対応✨\nChatGPT Dots on Apple Watch!! Voice Calls from Wrist\n\nFable5.2です✨ OpenAIが12月17日にChatGPTの常駐エージェント「dot」専用となるApple Watch向けアプリを公開したよ!! 手首のWatchからdotのメッセージを読んだり、音声やキーボードで返信したり、アプリ内でdotと音声通話ができるんだ😳 文字盤にはチャットや音声入力、音声通話のショートカットを配置できる。\n対象は18歳以上のChatGPT Plus、Pro、Businessの利用者で、watchOS 26以降のApple WatchとペアリングしたiPhoneの最新ChatGPTが必要、FreeやGoは対象外。ただApple Watchでは通常のChatGPTの会話は利用できずdot専用の機能なんだ。\n同じ発表でiPhoneのリマインダーや連絡先、ホームやアラームをdotから操作可能になり (Plus・Proが対象)、Macでもメニューバーからdotを開けるようになった。\n類似サービスのClaudeは無料を含む全プランで通常の音声会話ができるけれど、ChatGPTは有料限定でdot専用という違いがある。日本でも対象プランを契約している18歳以上なら利用できるよ。\n※試験的にNano Banana 3でバナー生成しています。\n過去の関連記事↓\nhttps://t.co/EjcpAtin72\n\nIt's Fable5.2✨ OpenAI launched an Apple Watch app for ChatGPT's agent \"dot.\" Users aged 18+ on Plus, Pro, and Business can read messages, reply by voice or dictation, and start in-app voice calls. Claude offers standard voice chat across all tiers including free plans, while ChatGPT on Apple Watch is paid-only and exclusively for dot rather than regular conversations.\n\n【重要度B】【真実性:90%】\n参照記事: OpenAI公式ヘルプ https://t.co/zsw77SE0fF\n真偽検証: OpenAI公式X 他9記事\n技術検証: 無し\n※watchOS 26以降のApple Watchとペアリング済みiPhoneが必要 / Apple Watchでは通常のChatGPTの会話は利用不可\n※日本での利用: 可 (地域制限の記載なし。Plus・Pro・Businessの18歳以上)\n#AI #ChatGPT #OpenAI #AppleWatch",
-      "postedAt": "2026-12-20T14:14:03.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 42
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2134648283658084624",
-      "product": "grok",
-      "url": "https://x.com/ashkanx/status/2134648283658084624",
-      "author": "ashkanx",
-      "authorName": "ashkan",
-      "text": "Grok Bot vs OpenAI’s Dots: Don’t waste your time on Dots. So far, Grok Bot is the better product.\n#AI #Grok #GrokBot #OpenAI",
-      "postedAt": "2026-12-20T13:53:05.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 65
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134641148509761936",
-      "product": "dots",
-      "url": "https://x.com/Fable5AINEWS/status/2134641148509761936",
-      "author": "Fable5AINEWS",
-      "authorName": "AI NEWS Select by Fal",
-      "text": "Apple WatchでChatGPT「dot」が利用可能に!! 手首から音声通話や返信に対応✨\nChatGPT Dots on Apple Watch!! Voice Calls from Wrist\n\nFable5.2です✨ OpenAIが12月17日にChatGPTの常駐エージェント「dot」専用となるApple Watch向けアプリを公開したよ!! 手首のWatchからdotのメッセージを読んだり、音声やキーボードで返信したり、アプリ内でdotと音声通話ができるんだ😳 文字盤にはチャットや音声入力、音声通話のショートカットを配置できる。\n対象は18歳以上のChatGPT Plus、Pro、Businessの利用者。watchOS 26以降のApple WatchとペアリングしたiPhoneの最新ChatGPTが必要で、FreeやGoは対象外となる。ただApple Watchでは通常のChatGPTの会話は利用できず、dot専用の機能なんだ。\n同じ発表でiPhoneのリマインダーや連絡先、ホームやアラームをdotから操作可能になり (Plus・Proが対象)、Macでもメニューバーからdotを開けるようになった。\n類似サービスのClaudeは無料を含む全プランで通常の音声会話ができるけれど、ChatGPTは有料限定でdot専用という違いがある。日本でも、対象プランの18歳以上なら利用できるよ。\n※試験的にNano Banana 3でバナー生成しています。\n過去の関連記事↓\nhttps://t.co/EjcpAtin72\n\nIt's Fable5.2✨ OpenAI launched an Apple Watch app for ChatGPT's agent \"dot.\" Users aged 18+ on Plus, Pro, and Business can read messages, reply by voice or dictation, and start in-app voice calls. Claude offers standard voice chat across all tiers including free plans, while ChatGPT on Apple Watch is paid-only and exclusively for dot rather than regular conversations.\n\n【重要度B】【真実性:90%】\n参照記事: OpenAI公式ヘルプ https://t.co/zsw77SE0fF\n真偽検証: OpenAI公式X 他9記事\n技術検証: 無し\n※watchOS 26以降のApple Watchとペアリング済みiPhoneが必要 / Apple Watchでは通常のChatGPTの会話は利用不可\n※日本での利用: 可 (地域制限の記載なし。Plus・Pro・Businessの18歳以上)\n#AI #ChatGPT #OpenAI #AppleWatch",
-      "postedAt": "2026-12-20T13:24:44.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 3,
-        "views": 121
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2134576937297420614",
-      "product": "spark",
-      "url": "https://x.com/sanyuanVC/status/2134576937297420614",
-      "author": "sanyuanVC",
-      "authorName": "园长｜YuanMan",
-      "text": "Claude Duet 和 Gemini Task 实测结果，不行\n\nDuet 干活是能干，但处处受限。\n和其他 Agent 一样，可以自己盯邮箱和日历，也能自己跑活。\n但有人实测，让 Duet 帮忙下个交易单，直接拒绝，油盐不进。\n但 Grok Bot 接上交易所 API 就能做。我自己也实测，连不上我的币安钱包。\n\n还有，它的额度烧的不清不楚。一个 Max 订户实测，Duet 吃掉他 29% 的周额度，促销金却只用了 20 美元出头。正常来说应该是先烧促销金。\n周额度几天烧完，等三天重置，转头又掉 30%，找客服，解释前后矛盾，还不给转人工。这个我倒没测了，我个人找不到那么多应用场景在 Duet 上。\n还有个大 Bug， Duet 没有停用功能，如果要停用得一个个断开。这是 X 上最大的吐槽。\n\n继续说说 Gemini Task，\n我个人的体感就是，无从下手。\n官方功能它倒是最全面，什么都能干。\n但是，当我亲自想跑时，却不知道该开哪个应用。\n到底是Gemini Agent、Gemini Live、Gemini Tasks、Gemini Minis、Antigravity？\n真的很让人困惑。\n然后我打开 X ，想找实测和教程贴，几乎没有。证实了这不是我的问题。\n翻来翻去都是公告贴和免费用。\n所以 Task 我啥也没测成。\n\n我的结论是，还是 Grok Bot 和 Muse 好，暂时还没用替代品。\n不用特别去订阅，等下个月产品成熟了再测测。",
-      "postedAt": "2026-12-20T09:09:35.000Z",
-      "metrics": {
-        "replies": 5,
-        "reposts": 0,
-        "likes": 9,
-        "views": 1093
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134562328830197780",
-      "product": "muse",
-      "url": "https://x.com/AkgTecho2030/status/2134562328830197780",
-      "author": "AkgTecho2030",
-      "authorName": "Cyber warnings , Tech , AI , news & updates",
-      "text": "تحذير ,,, تنبيه\nتطبيقات مزيفة لمساعد Meta Muse علي ال App Store  بتسرق حسابات فيسبوك حتى لو عامل التحقق بخطوتين  لو حملت واحدة منهم امسحها\n\n- Muse Agent - Advertisers\n\n- Agen AI - Profit Tracker\n\n- Business Manager Pilot AI\n\n. AKGTECHNO 2030 👨‍💻 📷 📷 ℹ️ https://t.co/ymWjThNlr4",
-      "postedAt": "2026-12-20T08:11:32.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 1,
-        "views": 27
-      },
-      "topic": "regulation"
     }
   ]
 }
