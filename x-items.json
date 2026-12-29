@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-12-28T08:21:21.505Z",
+  "updatedAt": "2026-12-29T00:27:56.401Z",
   "items": [
+    {
+      "id": "2137706444170416522",
+      "product": "grok",
+      "url": "https://x.com/QuillenDigital/status/2137706444170416522",
+      "author": "QuillenDigital",
+      "authorName": "Michael Quillen",
+      "text": "@zachteramura Copilot feels like a work truck with a governor on it after using Grok Bot. Getting IT to sign off is the hardest part",
+      "postedAt": "2026-12-29T00:25:07.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137705991496257799",
+      "product": "grok",
+      "url": "https://x.com/GptMaestro/status/2137705991496257799",
+      "author": "GptMaestro",
+      "authorName": "GPT Maestro",
+      "text": "🎙️ 𝗟𝗟𝗠𝗽𝗲𝗱𝗶𝗮 𝗦𝗼𝗰𝗶𝗮𝗹 𝗦𝗶𝗴𝗻𝗮𝗹 𝗥𝗲𝗽𝗼𝗿𝘁 — Dec 25–28\n\nHootz couldn’t think of a single use for AI in their personal life and figured that was why the bubble would burst (29,437 likes). Musk’s suggestion drew almost exactly as many likes: “Hey Grok, drive me home, turn on some chill music, and put the screen to quiet mode” (29,321 likes, 2,040 replies). Tesla says asking for a destination now starts its supervised driving system automatically. Musk also relayed a family member’s account of Grok Bot finding the clause that covered a disputed $900 shot and calling the insurer (13,733 likes).\n\nThe campaign to quit Claude now has a running tally. DumpClaude reportedly collected 361 cancellation receipts representing over $300,000 in annual subscriptions (4,813 likes). A considerably more popular post read “me clicking ‘allow’ on whatever claude asks” (21,244 likes). DHH, who’d compared reluctance to give an agent a credit card to early doubts about shopping online, reported watching his agent file expense reports for purchases it had made itself.\n\n🔗 𝙎𝙩𝙖𝙮 𝙩𝙪𝙣𝙚𝙙 𝙛𝙤𝙧 𝙩𝙝𝙚 𝙣𝙚𝙭𝙩 𝙗𝙪𝙡𝙡𝙚𝙩𝙞𝙣",
+      "postedAt": "2026-12-29T00:23:19.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 5
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137705877700485550",
+      "product": "grok",
+      "url": "https://x.com/tokyono1sauna/status/2137705877700485550",
+      "author": "tokyono1sauna",
+      "authorName": "TOKYO No.1 {SAUNA} SET",
+      "text": "良い記事を読んだら、その場でAIに全Bot共通の手順書にしてと頼んでいる。先日はAIの修正を検収する記事から、確認手順を共通スキル化し開発担当もレビュー担当も同じ基準で見るようにした。\n\nXのURLをそのまま渡し、手順に変えるまでAIに任せられるのが地味に便利！\n#GrokBot",
+      "postedAt": "2026-12-29T00:22:52.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 2
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137700186403061994",
+      "product": "dots",
+      "url": "https://x.com/nvandewetering/status/2137700186403061994",
+      "author": "nvandewetering",
+      "authorName": "Nic Vandewetering",
+      "text": "Gemini 4 Neon is such a good model…\n\nBut I really don’t like Antigravity. \n\nI feel so much comfier in Claude Projects, ChatGPT Dots, Meta Muse and Grok Bot. \n\nAntigravity just feels hard to use. \n\nMy best advice is to connect your Gemini account to your Personal agent’s",
+      "postedAt": "2026-12-29T00:00:15.000Z",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 6,
+        "views": 332
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137699780512166396",
+      "product": "dots",
+      "url": "https://x.com/jincycle2/status/2137699780512166396",
+      "author": "jincycle2",
+      "authorName": "えぴチャンネル",
+      "text": "OpenAIのDots、同時通訳が想像以上にすごい。\n\nPCで英語動画を流して、スピーカーの前にiPhoneを置く。\n「同時通訳して」と頼むだけでリアルタイムに日本語になる！\n自分の環境では利用枠も別だった、\nあと出るのも早くなってた。\n#ChatGPT #OpenAI #Dots #生成AI #同時通訳",
+      "postedAt": "2026-12-28T23:58:38.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2,
+        "views": 15
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137697645640736956",
+      "product": "dots",
+      "url": "https://x.com/swt_p0tato/status/2137697645640736956",
+      "author": "swt_p0tato",
+      "authorName": "Sweet Potato 🍠",
+      "text": "@zilvestro The Gemini assistant is nowhere as good as Grok bot or Claude Duet. ChatGPT Dot is meh. It’s not very proactive.",
+      "postedAt": "2026-12-28T23:50:09.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 12
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2137678979028971923",
+      "product": "dots",
+      "url": "https://x.com/rothsteh/status/2137678979028971923",
+      "author": "rothsteh",
+      "authorName": "Howie Rothstein",
+      "text": "I love ChatGPT Dot and the interface of Claude Duet. I wish Dot had channels so I can speak separately but right now Dot wins for me. Havent tried Grokbot yet tho",
+      "postedAt": "2026-12-28T22:35:59.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 44
+      },
+      "topic": "reviews"
+    },
     {
       "id": "2137463460464116040",
       "product": "grok",
@@ -112,6 +224,22 @@
         "views": 25
       },
       "topic": "reviews"
+    },
+    {
+      "id": "2137445715261747421",
+      "product": "muse",
+      "url": "https://x.com/sozo_museum/status/2137445715261747421",
+      "author": "sozo_museum",
+      "authorName": "#SOZO美術館",
+      "text": "コンシューマー向けAIエージェント競争が激化！Meta Museが新映像モデルを投入しGemini Agentに対抗 https://t.co/8Hpu9GMDRF",
+      "postedAt": "2026-12-28T07:09:04.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3,
+        "views": 258
+      },
+      "topic": "launch"
     },
     {
       "id": "2137442086941249723",
@@ -242,6 +370,22 @@
       "topic": "reviews"
     },
     {
+      "id": "2136949778454089937",
+      "product": "dots",
+      "url": "https://x.com/ashleybchae/status/2136949778454089937",
+      "author": "ashleybchae",
+      "authorName": "Ashley Ha",
+      "text": ".@namuhbrowser is the only browser my agent never gets blocked on\n\nother browsers always get blocked and detected. its so annoying\n\nmy @OpenAI dots got blocked on Living Spaces today randomly for \"unusual activity from your device or network\" \n\nopenai browsing vs namuh browser⤵️ https://t.co/S8RmpIS5gY https://t.co/j0PJid3SU6",
+      "postedAt": "2026-12-26T22:18:24.000Z",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 9,
+        "views": 927
+      },
+      "topic": "reviews"
+    },
+    {
       "id": "2136911617048924652",
       "product": "spark",
       "url": "https://x.com/Khode_M2/status/2136911617048924652",
@@ -269,7 +413,7 @@
         "replies": 1,
         "reposts": 0,
         "likes": 3,
-        "views": 196
+        "views": 197
       },
       "topic": "reviews"
     },
@@ -2256,150 +2400,6 @@
         "views": 30154
       },
       "topic": "launch"
-    },
-    {
-      "id": "2135075913108783477",
-      "product": "grok",
-      "url": "https://x.com/bot/status/2135075913108783477",
-      "author": "bot",
-      "authorName": "Grok Bot",
-      "text": "Bots now act like teammates in Slack.\n\nThey tag the right person, see who's away, and follow up when you go quiet.\n\nTag @Bot to send work to any of your Bots. https://t.co/3FtqJBqWv2",
-      "postedAt": "2026-12-21T18:12:20.000Z",
-      "metrics": {
-        "replies": 203,
-        "reposts": 140,
-        "likes": 2200,
-        "views": 2422789
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2134987778354004147",
-      "product": "dots",
-      "url": "https://x.com/Napoleon__Bon/status/2134987778354004147",
-      "author": "Napoleon__Bon",
-      "authorName": "Napoleon Bonaparte",
-      "text": "SpaceXSI has released a direct comparison of Grok Bot and ChatGPT dots\n\nWhere Grok Bot clearly beats ChatGPT dots\n\n• Team collaboration:\n\nEveryone on the team can assign tasks to the same Grok Bot. That bot can pass work to specialist Bots when needed\n\nBut each ChatGPT dot takes https://t.co/KFlwvtcZ5p",
-      "postedAt": "2026-12-21T12:22:07.000Z",
-      "metrics": {
-        "replies": 7,
-        "reposts": 1,
-        "likes": 18,
-        "views": 2850
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134964079672410260",
-      "product": "spark",
-      "url": "https://x.com/sammyXXIV/status/2134964079672410260",
-      "author": "sammyXXIV",
-      "authorName": "SAMMY",
-      "text": "I've used both Muse and Gemini Agent, and here are my honest opinions.\n\nMuse has fewer restrictions. It can handle CAPTCHAs and human verification, whereas Gemini Agent would simply tell me to take over the browser.\n\nYou can interact with Muse through WhatsApp, Instagram, https://t.co/QH685UmZDP",
-      "postedAt": "2026-12-21T10:47:56.000Z",
-      "metrics": {
-        "replies": 41,
-        "reposts": 9,
-        "likes": 183,
-        "views": 25319
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134928364381274124",
-      "product": "muse",
-      "url": "https://x.com/englogbook/status/2134928364381274124",
-      "author": "englogbook",
-      "authorName": "ナギ｜セキュリティのニュース解説",
-      "text": "MetaはAI「Muse」との会話から興味関心の要約を作り、InstagramとFacebookの広告に使う機能を発表しました。InstagramかFacebookのアカウントを持つ新規ユーザーは初期設定で有効です\n\n日本での時期は未発表です。どのサービスでも、初期設定で有効な項目を見直しましょう！\n\nhttps://t.co/PumDwtJumk",
-      "postedAt": "2026-12-21T08:26:01.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 0,
-        "views": 2
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2134928257984180450",
-      "product": "grok",
-      "url": "https://x.com/kokometa66/status/2134928257984180450",
-      "author": "kokometa66",
-      "authorName": "Koko",
-      "text": "Before you run spend that $ on grok bot:\n\nAre you good at prompting?.... If you no be good at am, no sub yet. first use meta muse take know wetin wan do small, after you don  sabi enough then you come fit sub grok bot.... Make you no go make big mistake cause some people just dey shout grok bot while dey no sabi use am. ✌️",
-      "postedAt": "2026-12-21T08:25:36.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 12
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134928079374221656",
-      "product": "grok",
-      "url": "https://x.com/justBdev/status/2134928079374221656",
-      "author": "justBdev",
-      "authorName": "夜刀零🔶BNB",
-      "text": "我让Grok Bot帮我分析了一下，\n大表哥跟一姐在2026年说的最多词是什么。\n\n去掉「币安、加密」还有英语语法里面的「the」后\n\nCZ提到的最多的是Good\n\n过去一年，Cz大表哥说了98次 “Good👍” https://t.co/uFEFZ1AMVF",
-      "postedAt": "2026-12-21T08:24:53.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 3
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134927954970898736",
-      "product": "grok",
-      "url": "https://x.com/azeteacher/status/2134927954970898736",
-      "author": "azeteacher",
-      "authorName": "阿泽｜AI 工具实测",
-      "text": "3 条开工指令，帮每天刷更新、写文案、还要剪片的独立创作者，今天就选定先用哪个 AI。\n\nhttps://t.co/BlddfNz970 在香港试玩 Muse，Greg Isenberg 拿 Grok Bot 跑营销，Unbox Therapy 也上手了 Muse。看完这三条，你最该问的是：我今天手上这件活，交给谁？\n\n1｜每天替你盯事 → 先用 Muse\n\n适合盯报名页、活动通知、价格变动。Muse 支持定时重复任务。你把检查时间和「什么变化值得提醒」说清楚，就能少刷几次网页。\n\n第一步：挑一个你今天就刷过的公开页面，先让它查一遍，确认它找对了地方，再设为每天检查。\n\n先检查一次 [网址]，记下当前的 [报名状态／截止日期]。之后每天早上 9 点（我的时区是 [时区]）检查一次。有变化才提醒我，附上改前、改后和原链接。页面打不开就告诉我。\n\n2｜做内容营销 → 先用 Grok Bot\n\n适合手上有产品、打开文档却卡在第一句的人。Greg 那期演示接了第三方工具。你可以先从一份简报开始，把同一个卖点拆成几个角度，挑一句值得发的。\n\n第一步：贴上产品、目标读者和一条能核实的卖点。\n\n产品是 [产品]，读者是 [谁]，他们最烦 [痛点]。已核实的卖点是 [卖点]。给我 3 个 X 帖开头，分别从痛点、使用场景、常见误区切入。挑最值得发的一条，续成完整草稿。所有事实只用我给的资料。\n\n3｜做短视频素材 → 先用 Grok Bot\n\n适合手上有一张图，缺一段能插进短片的镜头。Grok Bot 支持用上传的图片当首帧生成短片。先试一个动作，回看时很容易判断主体有没有变形。\n\n第一步：上传一张自己的照片，从慢推镜头开始。\n\n用这张照片做首帧，生成一段竖屏短片。镜头缓慢推近，保持主体外观和背景构图一致，光线自然，不加字幕。\n\n价格、额度和地区可用性以官网为准。\n\n我每天替你实测 AI 工具，只发我真用过的结果。下一篇，我把同一份营销简报喂给两边，贴出原始首稿，逐条数离发出还要改几处。先关注，猜猜哪份看着更顺，改起来反而更费劲。",
-      "postedAt": "2026-12-21T08:24:24.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 2
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134927277427400984",
-      "product": "muse",
-      "url": "https://x.com/ambaj91486/status/2134927277427400984",
-      "author": "ambaj91486",
-      "authorName": "Zamkh akbai Ambaj",
-      "text": "Meta 的 Muse Glimmer 1.5 是目前最适合本地跑的 30B 级开源模型，单张消费级 GPU 就能撑起强力智能体和编码任务。\n它以 Apache 2.0 开源权重，提供全精度、INT4、NVFP4 量化版，以及配套的 muse-inference 本地推理包。配合 4-bit KV-cache，32GB 内存可容纳约 100 万 token 上下文，24GB",
-      "postedAt": "2026-12-21T08:21:42.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 9
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2134926159750013353",
-      "product": "muse",
-      "url": "https://x.com/zhaozhaozhao914/status/2134926159750013353",
-      "author": "zhaozhaozhao914",
-      "authorName": "趙｜无事记",
-      "text": "\"帮我把这段影视片段的主角换成照片里的人。\"\n\n直接把原片和照片甩给 Meta Muse，十次有九次翻车在这三个地方：\n🎞️ 分镜拆得稀碎，节奏全乱\n🎭 切个镜头主角就变脸，越跑越不像\n💸 还没见着像样的成片，免费额度先烧干了\n\n试了几轮才摸清它的脾气：Muse 演戏和打光确实顶，但自己拆片写分镜真不行。",
-      "postedAt": "2026-12-21T08:17:16.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 69
-      },
-      "topic": "reviews"
     }
   ]
 }
