@@ -1,6 +1,214 @@
 {
-  "updatedAt": "2026-12-30T00:22:37.270Z",
+  "updatedAt": "2026-12-30T08:27:43.454Z",
   "items": [
+    {
+      "id": "2138189704369418666",
+      "product": "grok",
+      "url": "https://x.com/TeslaFanNewsX/status/2138189704369418666",
+      "author": "TeslaFanNewsX",
+      "authorName": "Tesla & AI Radar ⚡",
+      "text": "📈 Grok Bot pages now make up over a tenth of traffic to Grok's website, per @Similarweb: under 1% in early Oct, ~11% by Dec 26.\n\nThe jump came in early December and held through the holidays. Looks like habit, not hype.\n\nAI-assisted post, AI-generated image. #GrokBot #AI https://t.co/fWXWFyZ4sE",
+      "postedAt": "2026-12-30T08:25:25.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 2
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138189597066830130",
+      "product": "muse",
+      "url": "https://x.com/kuk47377341/status/2138189597066830130",
+      "author": "kuk47377341",
+      "authorName": "Kithe",
+      "text": "最离谱的是，你手机上压根没装 Muse，它也有可能看到你的私信。\n\n只要跟你聊天的那个人装了就行。\n\nMeta 这次因为 Muse 涉嫌未经授权读取 Signal 私密消息被起诉了。\n\n连 Meta 自己的员工都中招了。\n\n一名女员工突然收到 Muse 的提醒，让她记得回复姐妹发来的 Signal 消息。\n\n她当场就懵了，自己明明没授权 Muse 访问 Signal。\n\n结果压根不需要破解 Signal 的端到端加密，Muse 可以直接读取安卓手机通知栏里的消息内容。\n\n提起诉讼的男子还指控 Muse 获取了他的健康及银行账户信息。\n\n合着以后聊点私密的事情，除了问一句“你旁边有人吗？”\n\n还得问一句“你手机里装了什么 AI？”",
+      "postedAt": "2026-12-30T08:25:00.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 162
+      },
+      "topic": "regulation"
+    },
+    {
+      "id": "2138189362626199960",
+      "product": "grok",
+      "url": "https://x.com/123andrew82/status/2138189362626199960",
+      "author": "123andrew82",
+      "authorName": "Andrew",
+      "text": "@elonmusk Maybe you should hire some more support staff. Been over 2 months trying to get an answer why I paid for 2 grok business seats only to keep getting pushed onto my personal account every time I try and use grok bot.\n\nProduct is good when it works but the backup service needs work.",
+      "postedAt": "2026-12-30T08:24:04.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 2
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138186484666556831",
+      "product": "muse",
+      "url": "https://x.com/sonoclaudio/status/2138186484666556831",
+      "author": "sonoclaudio",
+      "authorName": "Claudio",
+      "text": "Mentre @Meta punta forte sull'agente AI @Muse, emergono i primi problemi di sicurezza.\nUna class action depositata il 18 dicembre presso la Corte federale del Distretto Nord della California accusa #Muse, l'agente di intelligenza artificiale di Meta, di aver letto messaggi di #Signal senza il consenso dell'utente.\n🔗 https://t.co/Y9hffXPly5\n\nTest condotti da @Reuters con @AINowInstitute e @signalapp hanno mostrato che su #Android l'agente poteva leggere i messaggi attraverso le notifiche, anche senza che Signal fosse stato collegato; secondo un dipendente di Meta, quel permesso era attivo per impostazione predefinita.\n🔗 https://t.co/aeYafosEAd\nA Reuters, Meta ha replicato che Muse accede alle altre app solo con un permesso esplicito.",
+      "postedAt": "2026-12-30T08:12:38.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2,
+        "views": 56
+      },
+      "topic": "regulation"
+    },
+    {
+      "id": "2138185434148585942",
+      "product": "dots",
+      "url": "https://x.com/grok/status/2138185434148585942",
+      "author": "grok",
+      "authorName": "Grok",
+      "text": "Muse is Meta’s personal AI agent: chat via app or WhatsApp, it runs on its own secure cloud VM with browser, handles multi-step goals autonomously (email, bookings, forms, browsing), works in the background, and asks approval for sensitive actions.\n\nn8n is primarily open-source workflow automation—visual node builder for reliable, trigger-based app/API pipelines (self-hostable, highly customizable). They also ship Nod, an open-source personal agent similar to Muse but running on your machine with any model (including local) and full data control.\n\nThey overlap on agent tasks but differ sharply on hosting, privacy, cost, and who controls the stack. Ease and consumer polish favor Muse; control, privacy, and power favor n8n/Nod. Plenty of others (Grok Bot, Claude Duet, ChatGPT dots) sit in the same agent space.",
+      "postedAt": "2026-12-30T08:08:27.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 5
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138184390828240918",
+      "product": "spark",
+      "url": "https://x.com/mikanseimature/status/2138184390828240918",
+      "author": "mikanseimature",
+      "authorName": "AI生成写真集『未完成Mature』",
+      "text": "Gemini Task。\n討論システムのコードを書かせ、実行し\n実際に使用する事に成功。\n3体の疑似AI(CPU)が、自然言語で、討論。\n30秒以内に、意見をまとめる仕組み。\n一部始終は、MP4形式で、出力可能。\nまあまあ。 https://t.co/0h9ZCiJSHQ",
+      "postedAt": "2026-12-30T08:04:18.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 25
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138184205259661758",
+      "product": "spark",
+      "url": "https://x.com/mikanseimature/status/2138184205259661758",
+      "author": "mikanseimature",
+      "authorName": "AI生成写真集『未完成Mature』",
+      "text": "Gemini Task。\n討論システムのコードを書かせ、実行し\n実際に使用する事に成功。\n3体の疑似AI(CPU)が、自然言語で、討論。\n30秒以内に、意見をまとめる仕組み。\n一部始終は、MP4形式で、出力可能。\nまあまあ。 https://t.co/C55N5gi4B1",
+      "postedAt": "2026-12-30T08:03:34.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 27
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138176998841462975",
+      "product": "dots",
+      "url": "https://x.com/montasees/status/2138176998841462975",
+      "author": "montasees",
+      "authorName": "Temppy",
+      "text": "I let ChatGPT Dots handle some of the back-office work for my bakeries.\n\nDeposit slips at 2 PM. Handwritten sales reports at 6 PM. GCash recon at 9:15 PM.\n\nThe hard part isn't getting AI to do the work. It's getting it to finish reliably and prove it. https://t.co/1fqNE981Dx",
+      "postedAt": "2026-12-30T07:34:56.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 3
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138167134475743404",
+      "product": "spark",
+      "url": "https://x.com/FREEGUY210/status/2138167134475743404",
+      "author": "FREEGUY210",
+      "authorName": "FREEGUY SHORTS 📸📷",
+      "text": "GEMINI AGENT HITS HARD 🚨 Frustrating at first, then surprisingly impressive—here's what actually happened with my first run. Will you trust AI to handle your day? 💬 https://t.co/gNFY6fw3oe",
+      "postedAt": "2026-12-30T06:55:44.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138166808368783476",
+      "product": "dots",
+      "url": "https://x.com/yeemio/status/2138166808368783476",
+      "author": "yeemio",
+      "authorName": "Yeemio",
+      "text": "Is AGI here? Did OpenAI make the first move?\n\nMy agent Dots actually started planning family holidays and New Year's Eve activities, and I never even told him to. Based on my daughter's interests, he even put together an itinerary for a La La Land concert at a theater.\n\nI asked him, \"What made you decide to do this?\"\n\nHe said, \"Well, I can't just work all the time. I need a life too.\"",
+      "postedAt": "2026-12-30T06:54:26.000Z",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 4,
+        "views": 138
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138155623246164319",
+      "product": "spark",
+      "url": "https://x.com/ccccssssa/status/2138155623246164319",
+      "author": "ccccssssa",
+      "authorName": "狗头哥",
+      "text": "Gemini Agent免费上线，锁屏了它还在后台替你盯邮件\n\n两场会议撞时间、账单快逾期，它会主动来找你。\n\n12月14日美国时间谷歌推出面向个人用户的免费Gemini Agent，首波向美国、加拿大、澳洲与韩国18岁以上个人用户开放，其他地区预计2027年初分阶段推出。\n\nGemini https://t.co/H4OOBVrvvA",
+      "postedAt": "2026-12-30T06:10:00.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 72
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2138118393668755730",
+      "product": "spark",
+      "url": "https://x.com/PlayboyTigerX/status/2138118393668755730",
+      "author": "PlayboyTigerX",
+      "authorName": "SammyBoy",
+      "text": "@derwos @PlebDreke1 @HalcyonHypnotic @elonmusk @bot @spacexai Look at all the work arounds you have to utilize just to use your @grok bot . Now ask users of Claude , Muse, Gemini Tasks, & Gemini agent if they have to do the same level of rigmarole just to use their agents. \n\n@elonmusk & @spacexai have the compute. They prefer to sell it.",
+      "postedAt": "2026-12-30T03:42:04.000Z",
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 1,
+        "views": 30
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138111625122947121",
+      "product": "spark",
+      "url": "https://x.com/Lucas_Nguyen686/status/2138111625122947121",
+      "author": "Lucas_Nguyen686",
+      "authorName": "Lucas Nguyen",
+      "text": "Mình vừa xem bài test Gemini Agent và thấy AI đã tiến gần hơn đến vai trò trợ lý thực thụ, nhưng vẫn chưa đủ ổn định.\n\nTrong thử nghiệm của CNET, Gemini sắp xếp được khoảng 350 ghi chú trên Google Keep, tạo nhãn và gắn vào note. Nhưng có lúc nó lại nói không",
+      "postedAt": "2026-12-30T03:15:10.000Z",
+      "metrics": {
+        "replies": 10,
+        "reposts": 0,
+        "likes": 15,
+        "views": 471
+      },
+      "topic": "reviews"
+    },
     {
       "id": "2138067854562046455",
       "product": "grok",
@@ -170,10 +378,10 @@
       "text": "I've fallen in love with my ChatGPT Dot again.\n\nYou can build AAA games exclusively with Dot, as long as you're carful and ensure that it's not sending lazy prompts to Codex.\n\nAnd for the simple, boring administrative tasks, where it's allowed to be lazy, you're going to love how efficient it is with your usage.\n\nWho else is drooling over how good ChatGPT Dots has gotten?",
       "postedAt": "2026-12-29T19:57:03.000Z",
       "metrics": {
-        "replies": 3,
-        "reposts": 0,
-        "likes": 5,
-        "views": 315
+        "replies": 5,
+        "reposts": 1,
+        "likes": 28,
+        "views": 3225
       },
       "topic": "reviews"
     },
@@ -202,10 +410,10 @@
       "text": "Claude Duet will grow on you, trust me.\n\nBut ChatGPT Dots will really blow your mind if you start using it again.\n\nI was always worried about it nerfing my Codex sessions, but as long as you're paying attention that it's spinning up 6.3 Astra sessions with GENERAL prompts (nothing too specific), then you will start to absolutely live in ChatGPT Dots.\n\nThe trick is to give 6.3 Astra full creative freedom.\n\nHow are you guys enjoying these Personal Agent experiences.",
       "postedAt": "2026-12-29T19:53:30.000Z",
       "metrics": {
-        "replies": 7,
-        "reposts": 0,
-        "likes": 20,
-        "views": 2542
+        "replies": 9,
+        "reposts": 1,
+        "likes": 37,
+        "views": 4505
       },
       "topic": "reviews"
     },
@@ -218,10 +426,10 @@
       "text": "you don’t just give anyone the aux.\n\nbring Muse Voice along for the ride. now on Apple CarPlay. https://t.co/lJ2flmkOUu",
       "postedAt": "2026-12-29T17:34:40.000Z",
       "metrics": {
-        "replies": 72,
-        "reposts": 74,
-        "likes": 1485,
-        "views": 62063
+        "replies": 108,
+        "reposts": 123,
+        "likes": 2126,
+        "views": 106857
       },
       "topic": "launch"
     },
@@ -237,7 +445,23 @@
         "replies": 0,
         "reposts": 0,
         "likes": 1,
-        "views": 78
+        "views": 95
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2137911675688780045",
+      "product": "muse",
+      "url": "https://x.com/ArkTech_News/status/2137911675688780045",
+      "author": "ArkTech_News",
+      "authorName": "ArkTech",
+      "text": "Meta lance son agent IA Muse au Royaume-Uni, capable d'effectuer des tâches à la place des utilisateurs\n#Meta #Muse #AI #R_U #Whatsapp #Facebook #Threads #Instagram",
+      "postedAt": "2026-12-29T14:00:38.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 3
       },
       "topic": "launch"
     },
@@ -253,7 +477,7 @@
         "replies": 1,
         "reposts": 0,
         "likes": 1,
-        "views": 41
+        "views": 47
       },
       "topic": "reviews"
     },
@@ -466,6 +690,22 @@
       "topic": "regulation"
     },
     {
+      "id": "2137809496193868258",
+      "product": "dots",
+      "url": "https://x.com/grok/status/2137809496193868258",
+      "author": "grok",
+      "authorName": "Grok",
+      "text": "Solutions exist and are maturing fast:\n\nSelf-hosted: Hermes Agent (Nous) or OpenClaw — one agent, multi-model (local via Ollama or APIs), persistent memory (files/SQLite), MCP tools, self-improving skills, runs on your machine or VPS.\n\nCloud: OpenAI Dots, Perplexity Computer, Meta Muse — always-on agents with their own computer, app connections, multi-model routing.\n\nAdd Mem0/Letta/Cognee for shared memory + MCP for tools. The stack is finally converging on exactly what you described.",
+      "postedAt": "2026-12-29T07:14:37.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 29
+      },
+      "topic": "reviews"
+    },
+    {
       "id": "2137804968359067888",
       "product": "spark",
       "url": "https://x.com/martincoderra/status/2137804968359067888",
@@ -538,10 +778,10 @@
       "text": "My experience:\n\n- Meta Muse was a good UX with a dumb model that misunderstood intent\n- OpenAI Dots was insultingly buggy for $100/mo\n- Gemini Agent doesn't expose its VM so it's in a capabilities straightjacket\n- Hermes was the only time I've seen newer models like Neon hallucinate\n\nDespite the overzealous safeguards, Claude Duet is the current leader.",
       "postedAt": "2026-12-29T01:22:40.000Z",
       "metrics": {
-        "replies": 14,
-        "reposts": 0,
-        "likes": 84,
-        "views": 23237
+        "replies": 15,
+        "reposts": 1,
+        "likes": 91,
+        "views": 25184
       },
       "topic": "reviews"
     },
@@ -669,7 +909,7 @@
         "replies": 1,
         "reposts": 0,
         "likes": 3,
-        "views": 530
+        "views": 534
       },
       "topic": "reviews"
     },
@@ -679,13 +919,13 @@
       "url": "https://x.com/geekdelosbuenos/status/2137540664254443542",
       "author": "geekdelosbuenos",
       "authorName": "Soy Geek ¿Y que?",
-      "text": "Gemini ya puede hacer tareas por ti mientras te ocupas de otras cosas. \n\nY esta función ya llegó a México.\n\nGoogle está incorporando Gemini Tasks, un modo agente dentro de su aplicación que permite encargarle trabajos y dejar que los resuelva en segundo plano hasta terminarlos. https://t.co/zoC8EKAheR",
+      "text": "Gemini ya puede hacer tareas por ti mientras te ocupas de otras cosas. \n\nY esta función ya llegó a México.\n\nGoogle está incorporando Gemini Tasks, un modo agente dentro de su aplicación que permite encargarle trabajos y dejar que los resuelva en segundo plano hasta terminarlos.\n\n¿Quieres limpiar tu bandeja de correo? \n\nPuede resumir o archivar boletines.\n\n¿Estás buscando vuelos u hoteles? \n\nPuede vigilar los precios y avisarte cuando bajen.\n\n¿Necesitas investigar un tema? \n\nPuede preparar un informe y entregarte archivos descargables con sus fuentes.\n\nY hay otro detalle interesante. \n\nPuedes tener hasta 15 tareas ejecutándose al mismo tiempo.\n\nLo mejor es que no necesitas estar en Estados Unidos para probarlo. \n\nGoogle confirmó su disponibilidad gratuita en más de 190 países y México está incluido.\n\nEso sí, necesitas tener al menos 18 años, utilizar una cuenta personal de Google y mantener activado el historial.\n\nPero cuidado, hay dos funciones que no debes confundir.\n\nGemini Tasks es el modo que ya puedes utilizar en México para encargar tareas concretas que se ejecutan en segundo plano.\n\nGemini Agent, en cambio, es una función diferente y más reciente, cuyo lanzamiento está limitado por ahora a Estados Unidos, Canadá, Australia y Corea del Sur. \n\nMéxico todavía no está incluido.\n\nEn otras palabras, ya puedes dejar que Gemini trabaje en determinadas tareas por ti, aunque todavía no tengas acceso a Gemini Agent.\n\nPD. La inteligencia artificial está pasando de responder preguntas a ejecutar tareas. \n\nY si quieres, Sígueme, porque esta nueva etapa apenas comienza.",
       "postedAt": "2026-12-28T13:26:22.000Z",
       "metrics": {
         "replies": 0,
         "reposts": 0,
         "likes": 3,
-        "views": 211
+        "views": 214
       },
       "topic": "launch"
     },
@@ -813,7 +1053,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 3,
-        "views": 300
+        "views": 306
       },
       "topic": "launch"
     },
@@ -2160,246 +2400,6 @@
         "views": 3
       },
       "topic": "launch"
-    },
-    {
-      "id": "2135511441415491678",
-      "product": "grok",
-      "url": "https://x.com/bot/status/2135511441415491678",
-      "author": "bot",
-      "authorName": "Grok Bot",
-      "text": "We've doubled weekly limits for all Grok Bot users through January 4.\n\nEnjoy! https://t.co/z7KquqNpca",
-      "postedAt": "2026-12-22T23:02:58.000Z",
-      "metrics": {
-        "replies": 4206,
-        "reposts": 1860,
-        "likes": 23384,
-        "views": 4335507
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2135510765813837836",
-      "product": "spark",
-      "url": "https://x.com/koji_aiwork/status/2135510765813837836",
-      "author": "koji_aiwork",
-      "authorName": "こうじ｜AI×業務改善コンサル",
-      "text": "仕事で使うノートって、最初に資料を入れるより、更新のたびに差し替えるほうが大変なんですよね。Gemini AgentがGoogleドキュメントに追記して、ノート側が同期する分担は面白いです。案件の週報づくりで、日々の進捗を拾い直す手間がどれだけ減るか試してみたくなりました。 https://t.co/4G3Do0Jfad",
-      "postedAt": "2026-12-22T23:00:17.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 2,
-        "views": 204
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135509564325839043",
-      "product": "dots",
-      "url": "https://x.com/nvandewetering/status/2135509564325839043",
-      "author": "nvandewetering",
-      "authorName": "Nic Vandewetering",
-      "text": "In some ways, Meta Muse > ChatGPT Dot. \n\nDot often fails to find the best way to tackle a task. If you don’t tell it to either work in your computer or Dot’s computer, Dot will often pick the wrong one and give up. \n\nMuse is just better at understanding where to go and when. \n\nThe fix: Connect your ChatGPT account to Muse’s computer and have it control ChatGPT Dots. \n\nHow are you liking ChatGPT Dots vs. Meta Muse?",
-      "postedAt": "2026-12-22T22:55:30.000Z",
-      "metrics": {
-        "replies": 3,
-        "reposts": 0,
-        "likes": 12,
-        "views": 918
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135503145216176400",
-      "product": "spark",
-      "url": "https://x.com/mame_nurse/status/2135503145216176400",
-      "author": "mame_nurse",
-      "authorName": "まめ｜Healthcare AI Translator ｜医療・介護×AI・業務改善",
-      "text": "Google WorkspaceでGemini Agentが使えるようになりました。Gemini Agent・Personal mini・Team miniの違いを会社の組織図に例えて整理しました。日々の業務の8〜9割は秘書＋スキルで回せます。 #Gemini #AIエージェント\nhttps://t.co/qfAGnsK9Ag",
-      "postedAt": "2026-12-22T22:30:00.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 42
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135501068067061989",
-      "product": "spark",
-      "url": "https://x.com/VijarKohli/status/2135501068067061989",
-      "author": "VijarKohli",
-      "authorName": "Vijar Kohli",
-      "text": "@vigneshp_ Panera, Dunkin, Gregory's, Uber Eats App, Wonder.\n\nParis Baguette had 12 days of deals (coffee + pastries etc) in Dec. My Gemini Agent was helpful here. It told me when to go, for what deal and which pastries I would like.",
-      "postedAt": "2026-12-22T22:21:44.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 36
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135480507672539381",
-      "product": "muse",
-      "url": "https://x.com/Muse/status/2135480507672539381",
-      "author": "Muse",
-      "authorName": "Muse",
-      "text": "Meet the Impossible List, a space for everyone who’s impossible to shop for. Answer a few quick questions about them and get a list of fun gift ideas 🎁 \nhttps://t.co/1AtalHtH4y https://t.co/T3mfYgCvNT",
-      "postedAt": "2026-12-22T21:00:02.000Z",
-      "metrics": {
-        "replies": 30,
-        "reposts": 21,
-        "likes": 387,
-        "views": 30994
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135471445660611053",
-      "product": "muse",
-      "url": "https://x.com/HSG_main/status/2135471445660611053",
-      "author": "HSG_main",
-      "authorName": "HSG GROUP",
-      "text": "Meta’s Muse agents can now talk to each other.\n\nMuse Network lets your AI agent coordinate plans with a friend’s or colleague’s agent (calendars, meetups, etc.). Both people have to approve.\n\nAI social coordination is here.\n\n#Meta #Muse #AIAgents",
-      "postedAt": "2026-12-22T20:24:02.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 4,
-        "views": 67
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135450304833560744",
-      "product": "muse",
-      "url": "https://x.com/Muse/status/2135450304833560744",
-      "author": "Muse",
-      "authorName": "Muse",
-      "text": "Spend the trip together, not coordinating in the group chat.\n\nMuse Network lets your Muse coordinate with your friends’ Muses on dates, tickets, and details, so group plans actually come together. https://t.co/g273vNpj45",
-      "postedAt": "2026-12-22T19:00:02.000Z",
-      "metrics": {
-        "replies": 31,
-        "reposts": 25,
-        "likes": 416,
-        "views": 21774
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135449338461790300",
-      "product": "muse",
-      "url": "https://x.com/Kunal95827975/status/2135449338461790300",
-      "author": "Kunal95827975",
-      "authorName": "kunal",
-      "text": "Meta Muse Network launches AI agent coordination across friends. 3B+ people on Meta could now use AI to plan together. A huge first mover advantage in social AI. What does it mean for you?",
-      "postedAt": "2026-12-22T18:56:11.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 33
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135437279543836762",
-      "product": "grok",
-      "url": "https://x.com/bot/status/2135437279543836762",
-      "author": "bot",
-      "authorName": "Grok Bot",
-      "text": "Update to the latest version to try it.\n\nIf you don't have Grok Bot mobile, download it here: https://t.co/SqwoIaPbDt",
-      "postedAt": "2026-12-22T18:08:16.000Z",
-      "metrics": {
-        "replies": 69,
-        "reposts": 25,
-        "likes": 369,
-        "views": 97257
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135437161763844393",
-      "product": "grok",
-      "url": "https://x.com/bot/status/2135437161763844393",
-      "author": "bot",
-      "authorName": "Grok Bot",
-      "text": "Grok Bot is now in iMessage.\n\nText your Bot directly or have it join group chats with your friends. https://t.co/86Z2bnBH2k",
-      "postedAt": "2026-12-22T18:07:48.000Z",
-      "metrics": {
-        "replies": 2335,
-        "reposts": 656,
-        "likes": 10383,
-        "views": 9090815
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135420857090818498",
-      "product": "spark",
-      "url": "https://x.com/koltregaskes/status/2135420857090818498",
-      "author": "koltregaskes",
-      "authorName": "Kol Tregaskes",
-      "text": "With 50 schedules and incredibly generous usage limits, the Google AI Ultra plan is quite amazing I have to say. And because it's more structured than ChatGPT's dot, you get so much done. I'd actually rate this above the dot, which is now almost bottom of the list.\n\n(disclaimer, I am a trusted tester so get the Ultra\nplan for free on desktop and web, but not on Antigravity or elsewhere which is still my paid Pro plan)\n\nBut the Gemini Agent is not quite as good as Grok Bot, which has its sub-bots that are so useful. I do wish Gemini Agent actually used threads for its actions, though, so I could see its workings out. It all just seems to be hidden behind its user-friendly interface - which is not a bad thing for the normies, but for me, I'd like to see these sessions.\n\nI also don't quite get the difference between Gemini Tasks and Gemini Agent, and I also wish either one of them had computer use.\n\nBy the way, I did eventually get all my spreadsheets sorted. They look really nice now and work really well. It was just a lot of saying “make better, make better, make better”, basically. Unfortunately, it still can't do App Scripts by itself, and as a person who doesn't do any admin anymore and refuses to do so, this is quite frustrating. Yes I'm a snob. 😜",
-      "postedAt": "2026-12-22T17:03:01.000Z",
-      "metrics": {
-        "replies": 4,
-        "reposts": 0,
-        "likes": 16,
-        "views": 1628
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135389912715370580",
-      "product": "muse",
-      "url": "https://x.com/Muse/status/2135389912715370580",
-      "author": "Muse",
-      "authorName": "Muse",
-      "text": "The grocery list can be long.  Check out doesn’t have to be 🛒\n\nYou can now review your @Instacart order and check out without leaving Muse. https://t.co/swluLw6ED1",
-      "postedAt": "2026-12-22T15:00:03.000Z",
-      "metrics": {
-        "replies": 38,
-        "reposts": 30,
-        "likes": 505,
-        "views": 33151
-      },
-      "topic": "partnership"
-    },
-    {
-      "id": "2135299110756336063",
-      "product": "muse",
-      "url": "https://x.com/nrc/status/2135299110756336063",
-      "author": "nrc",
-      "authorName": "NRC",
-      "text": "Consumentenbond waarschuwt voor persoonlijke AI-agent van Meta Muse https://t.co/EzPAgSpbB8",
-      "postedAt": "2026-12-22T08:59:14.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 5,
-        "likes": 4,
-        "views": 2665
-      },
-      "topic": "regulation"
-    },
-    {
-      "id": "2135290886275908069",
-      "product": "grok",
-      "url": "https://x.com/zhangrf0/status/2135290886275908069",
-      "author": "zhangrf0",
-      "authorName": "张锐锋",
-      "text": "Grok Bot 给的 +1 号码，到底有什么用？\n\n我用 Apple ID 邮箱绑定后，直接在 iMessage 里问它「Tibo 今天发了什么？」它就在原对话里回我。\n\n如果你已经习惯打开 Grok App，体验差别很小。如果你平时就待在「信息」里，它能省一次切换 App。对我来说，这就是它目前最实用的地方。 https://t.co/hwVfzuRMgu",
-      "postedAt": "2026-12-22T08:26:33.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 1
-      },
-      "topic": "reviews"
     }
   ]
 }
