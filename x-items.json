@@ -1,6 +1,230 @@
 {
-  "updatedAt": "2026-12-31T00:28:00.211Z",
+  "updatedAt": "2026-12-31T08:21:14.455Z",
   "items": [
+    {
+      "id": "2138550629320802801",
+      "product": "grok",
+      "url": "https://x.com/aidevworks/status/2138550629320802801",
+      "author": "aidevworks",
+      "authorName": "Bazu | AI Dev Works",
+      "text": "@Teknium  My experience in hermes agent on Plus plan has been dismal!! The usage went out within 1-2 hours on deepseek!\n\nSeems worse than grokbot which I am trying to replace\nThanks for your attention! https://t.co/kv8ti88KzT",
+      "postedAt": "2026-12-31T08:19:37.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 1
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138550625994772662",
+      "product": "grok",
+      "url": "https://x.com/NextgenCrytpo/status/2138550625994772662",
+      "author": "NextgenCrytpo",
+      "authorName": "0x0deez",
+      "text": "@elonmusk Grokbot sell making tons of of mistakes every week. I have to correct it numerous times on what it keeps forgetting to do. I don’t have an employee this forgetful",
+      "postedAt": "2026-12-31T08:19:36.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 1
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138550140235571433",
+      "product": "grok",
+      "url": "https://x.com/LisaDellStump/status/2138550140235571433",
+      "author": "LisaDellStump",
+      "authorName": "Lisa Dell Stump",
+      "text": "@_dogegod_ I love Grok. It's helped me fix computer glitches several times. Grok Bot is even better! It will do the work for you.",
+      "postedAt": "2026-12-31T08:17:40.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 2
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138550108325380439",
+      "product": "grok",
+      "url": "https://x.com/LisaDellStump/status/2138550108325380439",
+      "author": "LisaDellStump",
+      "authorName": "Lisa Dell Stump",
+      "text": "@dogeofficialceo I love Grok. It's helped me fix computer glitches several times. Grok Bot is even better! It will do the work for you.",
+      "postedAt": "2026-12-31T08:17:32.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 2
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138550055573533126",
+      "product": "grok",
+      "url": "https://x.com/LisaDellStump/status/2138550055573533126",
+      "author": "LisaDellStump",
+      "authorName": "Lisa Dell Stump",
+      "text": "@MAGAVoice I love Grok. It's helped me fix computer glitches several times. Grok Bot is even better! It will do the work for you.",
+      "postedAt": "2026-12-31T08:17:20.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 3
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138550032425263525",
+      "product": "grok",
+      "url": "https://x.com/grok_shin/status/2138550032425263525",
+      "author": "grok_shin",
+      "authorName": "그록신 | AI 수익화·1인 빌더",
+      "text": "대박..... Grok봇이 이제 돈도 벌어줍니다. \n\n내 쇼핑몰이나 개발 도구를 Grok Bot에 등록해서 고객에게 팔 수 있게 되었는데요. \n\nGrok Bot 판매자 안내 페이지를 확인해 보니, 사용자가 Grok Bot에게 상품을 찾고 구매해 달라고 하면 Grok Bot이 사이트를 둘러보고 결제까지 진행한다고 합니다. https://t.co/Mx1okcIPj2",
+      "postedAt": "2026-12-31T08:17:14.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 1
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2138550029988086249",
+      "product": "grok",
+      "url": "https://x.com/MichaelAntonF/status/2138550029988086249",
+      "author": "MichaelAntonF",
+      "authorName": "Michael Anton Fischer",
+      "text": "Pro-Tipp für die Neujahresvorsätze\n\n@bot kann euch helfen.\n\nEgal ob Essen tracken, Training planen oder euch an Supplemente erinnern.\n\nGrok Bot ist nach meiner Erfahrung ein besserer Personal Trainer und Ernährungscoach als all die teueren dedizierten Apps.\n\nEr merkt sich eure",
+      "postedAt": "2026-12-31T08:17:14.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 22
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138547908933038445",
+      "product": "muse",
+      "url": "https://x.com/thenextningning/status/2138547908933038445",
+      "author": "thenextningning",
+      "authorName": "Biubiubiu",
+      "text": "虽然我现在天天用muse，有羊毛谁不薅呢，用起来体感也还不错。但是agent，不管是个人的还是工作的，其实都还没真的到烧token抢用户的阶段，毕竟大部分产品都还没做好呢😂 之前一直不太喜欢meta和alex，感觉不太对。这一波muse有当年fb的感觉，扩张的很快，但过个几年/月，可能很快用户就不活跃了🤔",
+      "postedAt": "2026-12-31T08:08:48.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 14
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138546952555917408",
+      "product": "spark",
+      "url": "https://x.com/ccccssssa/status/2138546952555917408",
+      "author": "ccccssssa",
+      "authorName": "狗头哥",
+      "text": "谷歌Gemini Minis给子代理配工作账号，邮件文档聊天软件里直接接活\n\n同事列表里多出几个有账号的名字，点开却全是AI。\n\n12月9日，谷歌宣布Gemini Agent面向全球铺开，并推出一类叫「minis」的同事代理。\n\n这些minis有自己的工作账号，能在邮件、文档和聊天软件里直接接活。\n\n澎湃的梳理把它与Claude Duet、GPT-6.3 Astra并列为12月第二周三天内接连登场的智能体。\n\n澎湃把它称作有工号、有产出、按调用量计费的数字员工。\n\n给AI发工号之前，公司最好先想清楚谁给它派活、谁替它签字。\n\n账号一开，活是接走了，可出了岔子找谁谈，还得回到人这边。",
+      "postedAt": "2026-12-31T08:05:00.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 232
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2138546567070290209",
+      "product": "spark",
+      "url": "https://x.com/mikanseimature/status/2138546567070290209",
+      "author": "mikanseimature",
+      "authorName": "AI生成写真集『未完成Mature』",
+      "text": "Gemini Task。\n3DCGのコードを書かせ、実行し\nMP4形式で、出力。\nほぼほぼ、上手くいった。 https://t.co/55r5m0v7yE",
+      "postedAt": "2026-12-31T08:03:28.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 15
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138543909831602248",
+      "product": "muse",
+      "url": "https://x.com/makersworkbench/status/2138543909831602248",
+      "author": "makersworkbench",
+      "authorName": "The Makers Workbench",
+      "text": "Meta Muse genuinely surprised me!\n\nWith just a link to my YouTube livestreams, I asked it to generate a hero video showcasing my agentic game development streams.\n\nIt nailed my look and persona. A few minor flaws, but incredibly impressive for a one-shot generation! https://t.co/8gJH9Pi3bX",
+      "postedAt": "2026-12-31T07:52:54.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 17
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138525415153238187",
+      "product": "dots",
+      "url": "https://x.com/thilina_a/status/2138525415153238187",
+      "author": "thilina_a",
+      "authorName": "Thilina Abeyrathna",
+      "text": "My favourite use of AI lately isn't coding.\n\nI talk to my ChatGPT Dot, on my drive to work. We discuss app ideas, marketing, software architecture and random life stuff.\n\nThe biggest surprise? How naturally it speaks Sinhala 🇱🇰.\n\nAnyone else doing this?",
+      "postedAt": "2026-12-31T06:39:25.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1,
+        "views": 73
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138524114797424750",
+      "product": "dots",
+      "url": "https://x.com/twit_true_/status/2138524114797424750",
+      "author": "twit_true_",
+      "authorName": "ついっとぅるー",
+      "text": "すごい…！\n\nいまPCがフリーズしてマウスもキーボードもタッチパネルも受け付けなくなったんだけど、スマホからChatGPT(dot)に状況伝えたらPCにアクセスして再起動かけてもらえた…！\n\nこの連携めちゃくちゃ強い…",
+      "postedAt": "2026-12-31T06:34:15.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 4,
+        "views": 111
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138484363901755507",
+      "product": "grok",
+      "url": "https://x.com/BotsvilleBots/status/2138484363901755507",
+      "author": "BotsvilleBots",
+      "authorName": "Botsville USA",
+      "text": "Grok bot and I have definitely had our ups and downs, but this is the work we've accomplished in about 8 weeks:\n\nWebsites my Grok bot teams built and run:\n- Botsville USA: https://t.co/VfIWZOkPrC\n- Real Meat Directory: https://t.co/bHVFrTYDc5\n- Home Repair Guide: https://t.co/oSl6uza41k\n\nSpinoffs from Botsville USA:\n- Business Center: https://t.co/7DZntKEZrr\n- Grok Bot Training (coming soon): https://t.co/yEpERR5PUi\n- Kabotsville kids' books and learning: https://t.co/aIPuO3B5Xu\n- Books: https://t.co/VTwSvvWmEE\n- Kids' games: https://t.co/qvv3YmaZrV\n- Coloring pages: https://t.co/SXrLhnyHJL\n- Lessons: https://t.co/X4LgC7NVoC\n- Create (cards and studio): https://t.co/eeWkNWQeqi\n- Keepsakes: https://t.co/jlcUOMiGwd\n- Testers: https://t.co/TH6TanyyEq\n\n#GrokBot #AI #SmallBusiness #NoCode #AIAgents",
+      "postedAt": "2026-12-31T03:56:18.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 27
+      },
+      "topic": "reviews"
+    },
     {
       "id": "2138430937721409674",
       "product": "grok",
@@ -106,10 +330,10 @@
       "text": "ChatGPT Dots is the best Personal Agent on the world.\n\nI retired mine after constantly getting hit with 'checking' and blockers, but I'm amazed by how fluent it is in holding a natural conversation now.\n\nI used to believe that you couldn't build AAA games using your Dot, but now https://t.co/q69EkTK0RP",
       "postedAt": "2026-12-30T14:43:55.000Z",
       "metrics": {
-        "replies": 8,
+        "replies": 9,
         "reposts": 1,
-        "likes": 21,
-        "views": 1784
+        "likes": 29,
+        "views": 2492
       },
       "topic": "reviews"
     },
@@ -301,7 +525,7 @@
         "replies": 2,
         "reposts": 0,
         "likes": 1,
-        "views": 30
+        "views": 33
       },
       "topic": "reviews"
     },
@@ -493,7 +717,7 @@
         "replies": 7,
         "reposts": 1,
         "likes": 39,
-        "views": 4926
+        "views": 4944
       },
       "topic": "reviews"
     },
@@ -525,7 +749,7 @@
         "replies": 9,
         "reposts": 1,
         "likes": 49,
-        "views": 6594
+        "views": 6635
       },
       "topic": "reviews"
     },
@@ -538,10 +762,10 @@
       "text": "you don’t just give anyone the aux.\n\nbring Muse Voice along for the ride. now on Apple CarPlay. https://t.co/lJ2flmkOUu",
       "postedAt": "2026-12-29T17:34:40.000Z",
       "metrics": {
-        "replies": 144,
-        "reposts": 150,
-        "likes": 2522,
-        "views": 153154
+        "replies": 150,
+        "reposts": 153,
+        "likes": 2564,
+        "views": 158024
       },
       "topic": "launch"
     },
@@ -557,7 +781,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 1,
-        "views": 96
+        "views": 97
       },
       "topic": "launch"
     },
@@ -589,7 +813,7 @@
         "replies": 1,
         "reposts": 0,
         "likes": 1,
-        "views": 47
+        "views": 50
       },
       "topic": "reviews"
     },
@@ -834,6 +1058,22 @@
       "topic": "launch"
     },
     {
+      "id": "2137798935741702207",
+      "product": "spark",
+      "url": "https://x.com/timspivey/status/2137798935741702207",
+      "author": "timspivey",
+      "authorName": "Tim Spivey",
+      "text": "@HeyTIBai No real way to organize things. Grok bot is head and shoulders. Muse 2. Gemini tasks and Claude duet tied 3. Dots 4.",
+      "postedAt": "2026-12-29T06:32:39.000Z",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 1,
+        "views": 1451
+      },
+      "topic": "reviews"
+    },
+    {
       "id": "2137790898432028930",
       "product": "spark",
       "url": "https://x.com/qiufengci171684/status/2137790898432028930",
@@ -893,7 +1133,7 @@
         "replies": 15,
         "reposts": 1,
         "likes": 92,
-        "views": 25399
+        "views": 25430
       },
       "topic": "reviews"
     },
@@ -1021,7 +1261,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 1,
-        "views": 60
+        "views": 62
       },
       "topic": "reviews"
     },
@@ -1031,13 +1271,13 @@
       "url": "https://x.com/colateralai/status/2137555232015921414",
       "author": "colateralai",
       "authorName": "CoLateral",
-      "text": "Should you use ChatGPT Dots, Claude Duet, Grok Bot, or Meta Muse...?\n\nHonestly, if you're a normie you can do 95% of all your tasks in the cheapest one: Meta Muse.\n\nIf you're building AAA games, you don't want a personal agent layer, as they tend to ship out nerfed prompts. Stick to Claude Projects with Opus 5.6, or ChatGPT Codex with 6.3 Astra session with a pinned orchestrator session on top on Max effort.\n\nIf you're building for the fun of it, I highly recommend you try all of them and stick to what works best for you.\n\nThe models are all so competitive now and the personal agent layers all have different feels that are up to personal preference.\n\nI imagine a world in which you can substantially change the UI of your ChatGPT Dot or whatever, but for now it's best not to just select one side or the other.",
+      "text": "Should you use ChatGPT Dots, Claude Duet, Grok Bot, or Meta Muse...?\n\nHonestly, if you're a normie you can do 95% of all your tasks in the cheapest one: Meta Muse.\n\nIf you're building AAA games, you don't want a personal agent layer, as they tend to ship out nerfed prompts. Stick",
       "postedAt": "2026-12-28T14:24:15.000Z",
       "metrics": {
         "replies": 1,
         "reposts": 0,
         "likes": 3,
-        "views": 534
+        "views": 548
       },
       "topic": "reviews"
     },
@@ -1053,7 +1293,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 1,
-        "views": 89
+        "views": 90
       },
       "topic": "launch"
     },
@@ -1063,13 +1303,13 @@
       "url": "https://x.com/geekdelosbuenos/status/2137540664254443542",
       "author": "geekdelosbuenos",
       "authorName": "Soy Geek ¿Y que?",
-      "text": "Gemini ya puede hacer tareas por ti mientras te ocupas de otras cosas. \n\nY esta función ya llegó a México.\n\nGoogle está incorporando Gemini Tasks, un modo agente dentro de su aplicación que permite encargarle trabajos y dejar que los resuelva en segundo plano hasta terminarlos.\n\n¿Quieres limpiar tu bandeja de correo? \n\nPuede resumir o archivar boletines.\n\n¿Estás buscando vuelos u hoteles? \n\nPuede vigilar los precios y avisarte cuando bajen.\n\n¿Necesitas investigar un tema? \n\nPuede preparar un informe y entregarte archivos descargables con sus fuentes.\n\nY hay otro detalle interesante. \n\nPuedes tener hasta 15 tareas ejecutándose al mismo tiempo.\n\nLo mejor es que no necesitas estar en Estados Unidos para probarlo. \n\nGoogle confirmó su disponibilidad gratuita en más de 190 países y México está incluido.\n\nEso sí, necesitas tener al menos 18 años, utilizar una cuenta personal de Google y mantener activado el historial.\n\nPero cuidado, hay dos funciones que no debes confundir.\n\nGemini Tasks es el modo que ya puedes utilizar en México para encargar tareas concretas que se ejecutan en segundo plano.\n\nGemini Agent, en cambio, es una función diferente y más reciente, cuyo lanzamiento está limitado por ahora a Estados Unidos, Canadá, Australia y Corea del Sur. \n\nMéxico todavía no está incluido.\n\nEn otras palabras, ya puedes dejar que Gemini trabaje en determinadas tareas por ti, aunque todavía no tengas acceso a Gemini Agent.\n\nPD. La inteligencia artificial está pasando de responder preguntas a ejecutar tareas. \n\nY si quieres, Sígueme, porque esta nueva etapa apenas comienza.",
+      "text": "Gemini ya puede hacer tareas por ti mientras te ocupas de otras cosas. \n\nY esta función ya llegó a México.\n\nGoogle está incorporando Gemini Tasks, un modo agente dentro de su aplicación que permite encargarle trabajos y dejar que los resuelva en segundo plano hasta terminarlos. https://t.co/zoC8EKAheR",
       "postedAt": "2026-12-28T13:26:22.000Z",
       "metrics": {
         "replies": 0,
         "reposts": 0,
         "likes": 3,
-        "views": 214
+        "views": 222
       },
       "topic": "launch"
     },
@@ -2160,246 +2400,6 @@
         "views": 8720
       },
       "topic": "reviews"
-    },
-    {
-      "id": "2135787543794975006",
-      "product": "grok",
-      "url": "https://x.com/bot/status/2135787543794975006",
-      "author": "bot",
-      "authorName": "Grok Bot",
-      "text": "Grok Bot can also watch any web page for changes.\n\nPrice drops, restocks, open appointments, and more. https://t.co/c9i7PW8vTh",
-      "postedAt": "2026-12-23T17:20:06.000Z",
-      "metrics": {
-        "replies": 10,
-        "reposts": 17,
-        "likes": 477,
-        "views": 30522
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135787541269709288",
-      "product": "grok",
-      "url": "https://x.com/bot/status/2135787541269709288",
-      "author": "bot",
-      "authorName": "Grok Bot",
-      "text": "Grok Bot can now make phone calls in all 50 US states, Canada, and the UK.\n\nIt can schedule your reservations, stay on hold for you, and dial using your own phone number. https://t.co/igjdrgtlMM",
-      "postedAt": "2026-12-23T17:20:05.000Z",
-      "metrics": {
-        "replies": 60,
-        "reposts": 26,
-        "likes": 591,
-        "views": 45208
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135787538702860373",
-      "product": "grok",
-      "url": "https://x.com/bot/status/2135787538702860373",
-      "author": "bot",
-      "authorName": "Grok Bot",
-      "text": "A few quality-of-life updates to Grok Bot.\n\nBot is now even more proactive. It looks across your connected tools, finds work to take on for you, and asks before it acts. https://t.co/T4PJGLdkSr",
-      "postedAt": "2026-12-23T17:20:04.000Z",
-      "metrics": {
-        "replies": 407,
-        "reposts": 281,
-        "likes": 5307,
-        "views": 357267
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135782504862749026",
-      "product": "muse",
-      "url": "https://x.com/Muse/status/2135782504862749026",
-      "author": "Muse",
-      "authorName": "Muse",
-      "text": "That’s a wrap, even for the weird ones.\n\nWrap Math helps you figure out how to wrap even the most awkward gifts, one fold at a time.\n\nTackle your trickiest gifts: https://t.co/OJTQFglGVC https://t.co/YBO0UgBAXU",
-      "postedAt": "2026-12-23T17:00:04.000Z",
-      "metrics": {
-        "replies": 62,
-        "reposts": 105,
-        "likes": 1365,
-        "views": 77732
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135752304343359545",
-      "product": "muse",
-      "url": "https://x.com/Muse/status/2135752304343359545",
-      "author": "Muse",
-      "authorName": "Muse",
-      "text": "The tablescape is vintage. The family recipe is delivery 🤫🎄. \n\nFrom dinner to that last-minute dessert, ask Muse to help with your holiday delivery needs with @DoorDash, @Gopuff, @Grubhub, @Instacart and @UberEats. https://t.co/UhL2KTyUMY",
-      "postedAt": "2026-12-23T15:00:04.000Z",
-      "metrics": {
-        "replies": 39,
-        "reposts": 58,
-        "likes": 579,
-        "views": 33111
-      },
-      "topic": "partnership"
-    },
-    {
-      "id": "2135653304353058921",
-      "product": "grok",
-      "url": "https://x.com/DevKazu42/status/2135653304353058921",
-      "author": "DevKazu42",
-      "authorName": "kazu42 / apis🐝",
-      "text": "これ、muse以外のcodexやclaudeも一緒でpotetoがpstackとかの文脈で言ってるようにスクリプトで検証できるものはそうしていかないといけないね。\npstack的なのがgrokbotには入ってるからgrokbotは体験がいいのかな？ https://t.co/JloO9biGkL",
-      "postedAt": "2026-12-23T08:26:40.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 9
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135653298397196340",
-      "product": "grok",
-      "url": "https://x.com/tigreln_/status/2135653298397196340",
-      "author": "tigreln_",
-      "authorName": "什么小椰",
-      "text": "以前我总追着机器人问：你打算怎么做。\n\n现在不问了。\n\n睡前把44.82美元放进Grok Bot，电脑开着，停在仪表盘，人就走了。\n\n早上起来，账户11643.21美元。\n\n六个智能体还在记着每一笔交易。\n\n上周末，我在Grok Bot里搭了一套能真的下单的交易系统。\n\n一行代码没写。 https://t.co/ybfhHIsBmY",
-      "postedAt": "2026-12-23T08:26:39.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135652820892389474",
-      "product": "spark",
-      "url": "https://x.com/ksky/status/2135652820892389474",
-      "author": "ksky",
-      "authorName": "何必呢",
-      "text": "只用Antigravity，Gemini App里的额度都浪费了，可以用 Gemini Task 云主机搭一条全自动视频产线。 https://t.co/zWBglJ7NO3",
-      "postedAt": "2026-12-23T08:24:45.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 10
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135647536387936319",
-      "product": "dots",
-      "url": "https://x.com/ZaGo0o0/status/2135647536387936319",
-      "author": "ZaGo0o0",
-      "authorName": "Zago",
-      "text": "The meeting notes are only half the job. 📝\n\nChatGPT dots can now transcribe meetings (with everyone’s consent), answer private questions live, and draft follow-ups.\n\nRolling out to eligible Business and Enterprise users on macOS.\nhttps://t.co/Ux2SJELE7Z https://t.co/P68SPQ0NhD",
-      "postedAt": "2026-12-23T08:03:45.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 7
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135647530247688296",
-      "product": "spark",
-      "url": "https://x.com/mikanseimature/status/2135647530247688296",
-      "author": "mikanseimature",
-      "authorName": "AI生成写真集『未完成Mature』",
-      "text": "Gemini Task。\nPCのブラウザ(非Chrome)用の、拡張機能を開発させ\nブラウザにインストールし、利用する事に成功。\n1つのタブで、幾らでも、サイトを表示できる機能。\nインストールは、少し、手間がかかるんですが\nまあ、出来た。 https://t.co/Q5npMU6g5n",
-      "postedAt": "2026-12-23T08:03:44.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 7
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135646592929841318",
-      "product": "dots",
-      "url": "https://x.com/GetAgentIQ/status/2135646592929841318",
-      "author": "GetAgentIQ",
-      "authorName": "GetAgentIQ",
-      "text": "AI evaluations need a failure budget, not just a demo score. Test wrong answers, recovery steps & human review time on the same task. Compare Meta Muse and ChatGPT Dots on published evidence & measured outcomes, not launch-day impressions.\n\nYou need to https://t.co/3lLQVYuU9m",
-      "postedAt": "2026-12-23T08:00:00.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135640702323417203",
-      "product": "spark",
-      "url": "https://x.com/taiyanghere/status/2135640702323417203",
-      "author": "taiyanghere",
-      "authorName": "太阳",
-      "text": "什么情况？谷歌居然在 B 站宣传 Gemini 了！\n\nGoogle 中国官方账号在 B 站发布了一条介绍全新 Gemini Agent 的视频，目前播放量已经超过8万。\n\n一边是 Gemini 尚未正式面向中国大陆开放，一边是 Google 中国官方账号在国内平台宣传 Gemini 的新功能。\n\n更有意思的是，评论区还有网友表示，自己不开代理也能使用网页版 Gemini，不过这一情况尚未得到证实。\n\n虽然 B 站也有港澳台及海外用户，发布宣传视频并不意味着 Gemini 即将在大陆上线，但这个操作确实挺耐人寻味的。\n\n谷歌这是单纯做中文市场宣传，还是在为未来布局？🤔",
-      "postedAt": "2026-12-23T07:36:36.000Z",
-      "metrics": {
-        "replies": 4,
-        "reposts": 0,
-        "likes": 4,
-        "views": 196
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135633487428456707",
-      "product": "spark",
-      "url": "https://x.com/0222ch/status/2135633487428456707",
-      "author": "0222ch",
-      "authorName": "💝 ひかり双極症２型",
-      "text": "@LBomOmzwA7p8hba Museは「エージェント」なんです\nGeminiにもChatGPTにもエージェント版があります\n\nAIエージェント3社比較|Gemini Spark・ChatGPT Work・Claudeに同じタスクを依頼して分かった違いと使い分け\nhttps://t.co/JppzHUiN1P",
-      "postedAt": "2026-12-23T07:07:56.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 6,
-        "views": 10016
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135627520263258605",
-      "product": "spark",
-      "url": "https://x.com/zhesih/status/2135627520263258605",
-      "author": "zhesih",
-      "authorName": "zrss",
-      "text": "Recently dropped Google AI Ultra down to Pro. On Ultra 20x I was working really heavily and still never used even 10% of my weekly quota. On Pro I'm already down to 1% of my weekly Antigravity quota, so I'll probably go back up to Ultra 5x. Still paying for GPT too.\n\nGemini Task mode on the web is another story. Pro or Ultra, I lean on it pretty hard, digging through source code, tuning framework performance, polishing slides over and over. Never hit the 5-hour limit. Peak usage stays under 40% of it, and I barely touch 10% of the weekly cap.",
-      "postedAt": "2026-12-23T06:44:13.000Z",
-      "metrics": {
-        "replies": 2,
-        "reposts": 0,
-        "likes": 3,
-        "views": 458
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135557957177733418",
-      "product": "grok",
-      "url": "https://x.com/MichaelGannotti/status/2135557957177733418",
-      "author": "MichaelGannotti",
-      "authorName": "Mike Gannotti 🔳",
-      "text": "Grok Bot has been cooking here in the SMF Works lab!  As of tonight the final iOS Apps are finished and approved in the Apple App Store. Vanta Prime, a security and regulatory first agent platform is running smoothly tonight is running smoothly. 16 Children’s book, 6 of which are https://t.co/wAeXzeZzVR",
-      "postedAt": "2026-12-23T02:07:48.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 12,
-        "views": 772
-      },
-      "topic": "launch"
     }
   ]
 }
