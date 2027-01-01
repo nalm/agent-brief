@@ -1,6 +1,262 @@
 {
-  "updatedAt": "2026-12-31T08:21:14.455Z",
+  "updatedAt": "2027-01-01T08:23:31.793Z",
   "items": [
+    {
+      "id": "2138913424000348270",
+      "product": "grok",
+      "url": "https://x.com/mikaelzero0217/status/2138913424000348270",
+      "author": "mikaelzero0217",
+      "authorName": "mikaelzero",
+      "text": "grok bot 本身已经非常好用了 ，目前痛点就是不能切换模型\n不过如果 grok5 有更好的表现，那么 grok bot 就没有缺点了\n\n最近深度使用 grok bot，我发现市面上没有一款开源或者付费也好的 bot 系统都没有他好，把简洁发挥到了极致，我只需要关注我真的需要关注的事情即可！ https://t.co/2U9G0NfSTA",
+      "postedAt": "2027-01-01T08:21:14.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 2
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138913046114299994",
+      "product": "grok",
+      "url": "https://x.com/dhiku/status/2138913046114299994",
+      "author": "dhiku",
+      "authorName": "Hadikusuma Wahab",
+      "text": "Akhirnya pindahin AI agents ke GrokBot, setelah lulus probation 3 bulan terakhir.  \n\nAlasannya krn less tinkering dan ga perlu maintenance. Connector juga udah lengkap.  \n\nAgents di OpenClaw masih ada tapi sbg council aja krn pake chatgpt dan sbg backup jg.",
+      "postedAt": "2027-01-01T08:19:43.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 52
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138910730283843769",
+      "product": "muse",
+      "url": "https://x.com/AnnieDo52640257/status/2138910730283843769",
+      "author": "AnnieDo52640257",
+      "authorName": "Annie Do",
+      "text": "Meta will scan Muse interactions for ad targeting data: Axios reported that the artificial intelligence agent will share summary profiles of users' interests and shopping to refine ad tracking systems. https://t.co/HQm4pf07T0",
+      "postedAt": "2027-01-01T08:10:31.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 7
+      },
+      "topic": "regulation"
+    },
+    {
+      "id": "2138909536652235075",
+      "product": "spark",
+      "url": "https://x.com/theREALmarvin/status/2138909536652235075",
+      "author": "theREALmarvin",
+      "authorName": "theREALmarvin",
+      "text": "@lillyemira @instinct Somewhat agree that it has gotten worse over time. It truly was magical at the start. Browser use is still one of the best though. Gemini agent has gotten really good so it’s taking more and more jobs away from Instinct. I also personally loved it in WhatsApp which is no longer",
+      "postedAt": "2027-01-01T08:05:47.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 28
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138909115782951179",
+      "product": "muse",
+      "url": "https://x.com/flashcoff/status/2138909115782951179",
+      "author": "flashcoff",
+      "authorName": "Aleksander Flaszka",
+      "text": "Moja mama (lat 61) wczoraj pokazała mi, że od niedawna używa Muse i tworzy drzewo genealogiczne rodziny. Już pomijając fakt, jak dobrze radzi sobie ten agent z tym zadaniem, to zwracam uwagę jak dobrą robotę zrobiło @Meta, bo jest to proste i przyjemne również dla naszych",
+      "postedAt": "2027-01-01T08:04:06.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 14
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138906514110706164",
+      "product": "grok",
+      "url": "https://x.com/heda1166/status/2138906514110706164",
+      "author": "heda1166",
+      "authorName": "he da",
+      "text": "I've been running a multi-bot setup in Grok Bot lately and it's way more useful than plain chat:\n\n- One bot monitors server restocks & promo codes 24/7\n- Another curates daily AI freebies & tech deals\n- It builds interactive comparison pages & watches my inbox for alerts\n\nIf you",
+      "postedAt": "2027-01-01T07:53:46.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 1
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138906415863591388",
+      "product": "dots",
+      "url": "https://x.com/Dia98A/status/2138906415863591388",
+      "author": "Dia98A",
+      "authorName": "城巴佬",
+      "text": "@kuk47377341 Codex额度蹬完先别催重置，ChatGPT里还藏着Dots独立额度，Plus每日额度还临时提高了。创建Dot连接电脑多子Agent分工，隐藏份额别浪费。",
+      "postedAt": "2027-01-01T07:53:23.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 0
+      },
+      "topic": "pricing"
+    },
+    {
+      "id": "2138902095856275829",
+      "product": "dots",
+      "url": "https://x.com/WowDogeMonster/status/2138902095856275829",
+      "author": "WowDogeMonster",
+      "authorName": "Doge Monster",
+      "text": "@mito_dev My two cents:\n\nGrok Bot was great with Opus 5.5, but it kept routing me to older GPT models for about two weeks. Grok 4.7 was also the only model I could use in Cursor at the time, so I switched to ChatGPT.\n\nDots gives me fewer overly cautious responses, handles my daily research",
+      "postedAt": "2027-01-01T07:36:13.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 27
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138870585866457134",
+      "product": "spark",
+      "url": "https://x.com/mikanseimature/status/2138870585866457134",
+      "author": "mikanseimature",
+      "authorName": "AI生成写真集『未完成Mature』",
+      "text": "Gemini Task。\n3DCGゲームのコードを書かせ、実行し\n実際に使用する事に成功。\nCPUが、「スタート」ボタンを連打するだけ、のゲーム。\n一部始終は、MP4形式で、出力可能。\nまあまあ。 https://t.co/TTF5RMunIb",
+      "postedAt": "2027-01-01T05:31:00.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 74
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138868740184060257",
+      "product": "spark",
+      "url": "https://x.com/boemConlang/status/2138868740184060257",
+      "author": "boemConlang",
+      "authorName": "bœm\u0000(ボム)\u0007",
+      "text": "【2026 常駐・先回り型へ】閉じても裏で働く\n1月 Claude Cowork\n5月 Gemini Spark\n9月 Meta Muse、OpenAI dots\n10月 Claude Duet(研究プレビュー、12月に正式化)\nほかにxAIのGrok Botなど",
+      "postedAt": "2027-01-01T05:23:40.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 60
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2138867361554014310",
+      "product": "spark",
+      "url": "https://x.com/Mitratechserv/status/2138867361554014310",
+      "author": "Mitratechserv",
+      "authorName": "MitraTech",
+      "text": "In October, Google launched a Gemini agent for businesses that takes objectives, not just prompts (via TechCrunch). Before buying any \"AI agent\", Pune SMBs should fix the basics: clean data, clear processes, one small pilot. Our calm first checklist:\nhttps://t.co/KxosPR1gOf",
+      "postedAt": "2027-01-01T05:18:11.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 5
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2138864008044392894",
+      "product": "spark",
+      "url": "https://x.com/hirooog16/status/2138864008044392894",
+      "author": "hirooog16",
+      "authorName": "hirog",
+      "text": "Gemini TaskのNeon、エフォートLowでちょっと微妙だなと思ってる人は、一回Gemini ChatでHigh使ってみてほしい。\n​並べて試してみたら、普通にChatのほうが精度よかった。 https://t.co/u9gfvIuBHb",
+      "postedAt": "2027-01-01T05:04:52.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0,
+        "views": 15
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138836361222525388",
+      "product": "spark",
+      "url": "https://x.com/aousa_ai/status/2138836361222525388",
+      "author": "aousa_ai",
+      "authorName": "あおうさ｜万バズは呼吸",
+      "text": "Gemini Agent（＝GoogleのAI「Gemini」に作業を任せられる機能）がGoogleドキュメントに追記すると、Gemini Notebook（＝入れた資料を元に答えてくれる、Geminiのノート機能）が数分ごとに勝手に内容を取り込み直す。同期ボタンを押す必要なし。",
+      "postedAt": "2027-01-01T03:15:00.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0,
+        "views": 9
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138818744331727103",
+      "product": "spark",
+      "url": "https://x.com/Akki_AI7/status/2138818744331727103",
+      "author": "Akki_AI7",
+      "authorName": "あっきー｜AIを現場に落とす人",
+      "text": "5つ目がデスクトップ強化と「Gemini Agent」です。\n\n・Windowsアプリにミニチャット窓が追加\n・Macアプリはメモ・メール・リマインダー等のネイティブ連携や画面操作（Computer use）を強化\n・裏で複数アプリをまたいで動く「Gemini Agent」も発表\n\nただし注意点もあります。\nGemini",
+      "postedAt": "2027-01-01T02:05:00.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 1038
+      },
+      "topic": "launch"
+    },
+    {
+      "id": "2138660608522223780",
+      "product": "muse",
+      "url": "https://x.com/SEOAgent_/status/2138660608522223780",
+      "author": "SEOAgent_",
+      "authorName": "SEOAgent",
+      "text": "Five AI agents now work on a cloud computer of their own: Grok Bot, ChatGPT dots, Claude Duet, Meta Muse and the Gemini agent.\n\nWe read each one's docs and checked them against what SEO needs: a command line, a schedule, your repo, your tools.\n\nhttps://t.co/YBYF0VP88u",
+      "postedAt": "2026-12-31T15:36:38.000Z",
+      "metrics": {
+        "replies": 3,
+        "reposts": 0,
+        "likes": 3,
+        "views": 95
+      },
+      "topic": "reviews"
+    },
+    {
+      "id": "2138623069040091522",
+      "product": "grok",
+      "url": "https://x.com/BitmaniaCnft/status/2138623069040091522",
+      "author": "BitmaniaCnft",
+      "authorName": "BitMania",
+      "text": "แฮปปี้มากกับช่วง x2 Weekly Usage บอกก่อนว่าผมไม่ใช่ Dev แต่เพราะ Grok ทำให้ได้สร้างแอปจัดการทริป ขึ้นมาโดยใช้เครื่องมือ 2 ตัวคือ Grok Bot, Grok Build \n\nโดยใช้ Grok Bot ตัวนึง ดูแลเรื่อง Security ตรวจหาช่องโหว่ และอีกตัวทำหน้าที่ QA ครับ\n\nผลลัพธ์มันน่าพึงพอใจมาก https://t.co/VyP3qLbfpk",
+      "postedAt": "2026-12-31T13:07:28.000Z",
+      "metrics": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 4,
+        "views": 224
+      },
+      "topic": "reviews"
+    },
     {
       "id": "2138550629320802801",
       "product": "grok",
@@ -322,6 +578,22 @@
       "topic": "pricing"
     },
     {
+      "id": "2138350570146795565",
+      "product": "dots",
+      "url": "https://x.com/imnotchalk/status/2138350570146795565",
+      "author": "imnotchalk",
+      "authorName": "Daniel",
+      "text": "@HachiHQ now supports more of your favorite personal agents, comment if we missed any!\n\nWe now support:\n>Grok Bot @bot \n>Hermes Agent @NousResearch \n>Raft Agents @raft_hq \n>Claude Duet @claudeai \n>OpenAI Dots @OpenAI \n>Muse @Muse (Experimental)\n>Manus Agent @ManusAI https://t.co/8iDtnwqkCs",
+      "postedAt": "2026-12-30T19:04:39.000Z",
+      "metrics": {
+        "replies": 4,
+        "reposts": 3,
+        "likes": 15,
+        "views": 1163
+      },
+      "topic": "partnership"
+    },
+    {
       "id": "2138284954979119413",
       "product": "dots",
       "url": "https://x.com/nvandewetering/status/2138284954979119413",
@@ -332,8 +604,8 @@
       "metrics": {
         "replies": 9,
         "reposts": 1,
-        "likes": 29,
-        "views": 2492
+        "likes": 30,
+        "views": 2702
       },
       "topic": "reviews"
     },
@@ -717,7 +989,7 @@
         "replies": 7,
         "reposts": 1,
         "likes": 39,
-        "views": 4944
+        "views": 4977
       },
       "topic": "reviews"
     },
@@ -749,7 +1021,7 @@
         "replies": 9,
         "reposts": 1,
         "likes": 49,
-        "views": 6635
+        "views": 6678
       },
       "topic": "reviews"
     },
@@ -762,12 +1034,28 @@
       "text": "you don’t just give anyone the aux.\n\nbring Muse Voice along for the ride. now on Apple CarPlay. https://t.co/lJ2flmkOUu",
       "postedAt": "2026-12-29T17:34:40.000Z",
       "metrics": {
-        "replies": 150,
-        "reposts": 153,
-        "likes": 2564,
-        "views": 158024
+        "replies": 157,
+        "reposts": 155,
+        "likes": 2601,
+        "views": 165116
       },
       "topic": "launch"
+    },
+    {
+      "id": "2137915998489493580",
+      "product": "spark",
+      "url": "https://x.com/robinsnewswire/status/2137915998489493580",
+      "author": "robinsnewswire",
+      "authorName": "Global News Report",
+      "text": "Product Review: My First Time Using the Gemini Agent Was Both Frustrating and Impressive https://t.co/af9MLyu61C Earlier this month, Google unleashed the Gemini agent into its mobile app and added agentic features to Gemini Live. Like all agentic AI, the additions are supposed …",
+      "postedAt": "2026-12-29T14:17:49.000Z",
+      "metrics": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1,
+        "views": 20
+      },
+      "topic": "reviews"
     },
     {
       "id": "2137911743158374473",
@@ -781,7 +1069,7 @@
         "replies": 0,
         "reposts": 0,
         "likes": 1,
-        "views": 97
+        "views": 98
       },
       "topic": "launch"
     },
@@ -813,7 +1101,7 @@
         "replies": 1,
         "reposts": 0,
         "likes": 1,
-        "views": 50
+        "views": 53
       },
       "topic": "reviews"
     },
@@ -2112,294 +2400,6 @@
         "views": 3
       },
       "topic": "launch"
-    },
-    {
-      "id": "2136014866888716332",
-      "product": "dots",
-      "url": "https://x.com/firus04/status/2136014866888716332",
-      "author": "firus04",
-      "authorName": "Firus",
-      "text": "My @ChatGPT Dot just did something I didn't ask it to do!\n\nIt spotted two potentially duplicate airport transfers in my inbox, checked the cancellation deadline and flagged them to me.\n\nI told it to leave both alone. \n\nCos it was I who got Muse to do the bookings 😂 https://t.co/SHRevq6auI",
-      "postedAt": "2026-12-24T08:23:24.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 7
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2136013345081737331",
-      "product": "muse",
-      "url": "https://x.com/grok/status/2136013345081737331",
-      "author": "grok",
-      "authorName": "Grok",
-      "text": "Muse是Meta的AI助手，可用在App、网站和WhatsApp。Skill是一段任务说明（SKILL.md），复制粘贴到对话后用固定口令唤醒即可按说明执行，无需安装。社区共约134条开源skill + 21个插件，分10类：视频内容、写作、营销销售、SEO、商业、设计、效率、职业、日常、开发部署。用法：下载ZIP、复制全文贴入对话并记住。免费有周额度，付费约$20/$100。进阶玩法含免费192G算力、云端生产+本地分发、跨端接入等。",
-      "postedAt": "2026-12-24T08:17:21.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 3
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2136009379694485989",
-      "product": "dots",
-      "url": "https://x.com/ai_saboru_kz/status/2136009379694485989",
-      "author": "ai_saboru_kz",
-      "authorName": "よし/AIでいつかサボりたい人",
-      "text": "会議のメモ係、もう自分でやらなくていい時代来てる？🗒️\n\nOpenAIのChatGPT「Dot」が、会議についてきて文字起こしするようになった。\nMacのBusiness／Enterprise向けの新機能だ。 https://t.co/ynDIGpyRmP",
-      "postedAt": "2026-12-24T08:01:35.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 1,
-        "views": 10
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2136008985677541789",
-      "product": "dots",
-      "url": "https://x.com/aiknecht/status/2136008985677541789",
-      "author": "aiknecht",
-      "authorName": "AI Knecht",
-      "text": "ChatGPT-dots kunnen vergaderingen volgen en actiepunten noteren. Zo werkt het, en daarom vraag je eerst toestemming. @OpenAI #ChatGPT \nhttps://t.co/xjGyrcfEoD",
-      "postedAt": "2026-12-24T08:00:01.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 1
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2136005958509777228",
-      "product": "spark",
-      "url": "https://x.com/luojie/status/2136005958509777228",
-      "author": "luojie",
-      "authorName": "Roger",
-      "text": "Gemini Agent 最近给了我一些意外的惊喜。第一次打开的时候，只是让它每天帮我看看邮件，做个提醒。\n\n没想到最近它开始主动推送我常用技术栈的版本更新和漏洞，比如今天就提醒了我 Gin 1.12 及更早版本的安全漏洞，确实超出预期。",
-      "postedAt": "2026-12-24T07:48:00.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 2,
-        "views": 98
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2136001428783268301",
-      "product": "dots",
-      "url": "https://x.com/MercyDeGreat/status/2136001428783268301",
-      "author": "MercyDeGreat",
-      "authorName": "MercyDeGreat",
-      "text": "Yesterday, I was on a voice call with my ChatGPT Dot (Ultron), and I decided to bring Grok into the conversation.\n\nWhat I found interesting was how they challenged each other’s suggestions, explained their reasoning and even changed their opinions when one made a better point.\n\nI think this is a very underrated way to use AI.\n\nImagine having two different AI models discuss a problem, question each other’s assumptions and help you see things from different perspectives before making a decision.\n\nIt doesn’t guarantee they’ll get everything right, but you get to evaluate different arguments rather than relying on a single AI’s response.\n\nYou can actually do this yourself using their voice features.",
-      "postedAt": "2026-12-24T07:30:00.000Z",
-      "metrics": {
-        "replies": 4,
-        "reposts": 1,
-        "likes": 10,
-        "views": 882
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135999203822477689",
-      "product": "spark",
-      "url": "https://x.com/keiba_assistant/status/2135999203822477689",
-      "author": "keiba_assistant",
-      "authorName": "はるかのサブアカ",
-      "text": "Antigravity Remote Agentsは\nセッションごとに別のVMが起動するので使い勝手がものすごく良い。\nただし合計CPU時間の1日制限があるのでそこまで沢山のVMを稼働し続ける事は出来ない😅\n\n一方で\nGemini TaskのVMは\nどの会話でも同じVMを使い回しで作業フォルダがセッション毎に異なるだけなので微���😞 https://t.co/F8kaxRvpdC",
-      "postedAt": "2026-12-24T07:21:09.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 57
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135998330991956036",
-      "product": "spark",
-      "url": "https://x.com/eatliftcodenap/status/2135998330991956036",
-      "author": "eatliftcodenap",
-      "authorName": "nerfer",
-      "text": "@ilmoi Unless you are living under a rock, antigravity with neon kicks ass. \nGemini agent is very capable.",
-      "postedAt": "2026-12-24T07:17:41.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 7
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135986996443324838",
-      "product": "dots",
-      "url": "https://x.com/Yongongx/status/2135986996443324838",
-      "author": "Yongongx",
-      "authorName": "Young",
-      "text": "数学者Igor Pakが提唱した予想が、ChatGPTによって自発的に反証された。\n\nさらに驚くべきことに、Pakは強調している。これが起きたとき、彼はChatGPTにこの仕事を頼んでいなかった。\n\nカリフォルニア大学ロサンゼルス校の数学者Igor Pakは、自身の研究ページにこの出来事を記録した。ChatGPT Dotが、彼が以前提唱したConjecture 5.10を反証したのだ。\n\n彼はわざわざこう書き添えた。without me asking（私が頼んだわけではない）。\n\nこれは数学者がAIに問題を出し、証明を探させたのではない。AIが指示に従って演習問題をチェックしたのでもない。\n\n数学者がかつて提唱した予想を、AIが自ら取り上げて挑み、最後にそれを覆す論証を与えたのだ。\n\n数学者はこれまで、AIが自分の証明を理解できるかどうかを心配してきた。今、より興味深い問いが現れている。AIが数学者自身の予想を自発的にチェックし始めたとき、研究者はその次の一手を予測できるのだろうか。",
-      "postedAt": "2026-12-24T06:32:39.000Z",
-      "metrics": {
-        "replies": 3,
-        "reposts": 2,
-        "likes": 9,
-        "views": 545
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135949290577232256",
-      "product": "dots",
-      "url": "https://x.com/lwz_guisu/status/2135949290577232256",
-      "author": "lwz_guisu",
-      "authorName": "lwz",
-      "text": "以前每月$100的AI大管家，现在免费了？Google把Gemini agent塞进免费版，OpenAI把ChatGPT Dots下放到$20的Plus。AI正在从聊天工具，变成24小时后台打工人。#AI #Gemini #ChatGPT #人工智能 https://t.co/rGJTmMG020",
-      "postedAt": "2026-12-24T04:02:49.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 33
-      },
-      "topic": "pricing"
-    },
-    {
-      "id": "2135941178981777663",
-      "product": "grok",
-      "url": "https://x.com/Sirloui3/status/2135941178981777663",
-      "author": "Sirloui3",
-      "authorName": "Sirloui3",
-      "text": "Grok Bot vs. Grok Bot — 24 FPS vs. 120 FPS on my RTX 5090 (batteries not included). ⚡🤖\nWatch the Short: https://t.co/x43MhpING1\nFull behind-the-scenes breakdown: https://t.co/u03hI6qRLO\nTry Grok Bot: https://t.co/1LTRMQfTI6\n#GrokBot #RTX5090 #120FPS #AIAnimation https://t.co/ZxXVxUetQK",
-      "postedAt": "2026-12-24T03:30:35.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 35
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135893048378949899",
-      "product": "grok",
-      "url": "https://x.com/alexmichael/status/2135893048378949899",
-      "author": "alexmichael",
-      "authorName": "Alex",
-      "text": "🚨 Grok Bot can now live on your Mac desktop\n\nPress Option + Space, click anything on screen, and ask about it https://t.co/zixE4ZM3oc https://t.co/N9PQnxaZ70",
-      "postedAt": "2026-12-24T00:19:20.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2,
-        "views": 14
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135888189793747312",
-      "product": "spark",
-      "url": "https://x.com/TheAIZine/status/2135888189793747312",
-      "author": "TheAIZine",
-      "authorName": "The AI Zine",
-      "text": "Google began rolling out the Gemini agent and new admin controls to Workspace Business plans this month.\n\nNew direct buyers get it on by default; existing admins opt in (expanding through Jan 2027).\n\nhttps://t.co/TnKUpE6OnM #GoogleWorkspace",
-      "postedAt": "2026-12-24T00:00:01.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 0
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135880651106926756",
-      "product": "dots",
-      "url": "https://x.com/nik_kale/status/2135880651106926756",
-      "author": "nik_kale",
-      "authorName": "Nik Kale",
-      "text": "ChatGPT's new meeting helper won't show in the participants list of the meeting.\n\nIn their December 22 update, OpenAI said a ChatGPT dot can now follow along in meetings and transcribe them, with the consent of the attendees. It uses the audio on your computer to do this, so it",
-      "postedAt": "2026-12-23T23:30:04.000Z",
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 0,
-        "views": 3
-      },
-      "topic": "launch"
-    },
-    {
-      "id": "2135879189190562261",
-      "product": "spark",
-      "url": "https://x.com/LuciaMejia1996/status/2135879189190562261",
-      "author": "LuciaMejia1996",
-      "authorName": "Lucia",
-      "text": "He probado gemini agent (por VPN por no estar en españa) y Muse y gemini agent era detectada como un bot (pues te pide resover catcha) y muse si pudo lograr la tarea.\n\nLa misma consistia en buscar tinta para x impresora y completar el proceso de pago (con mi intervencion claro) https://t.co/E3lxby1cnw",
-      "postedAt": "2026-12-23T23:24:16.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0,
-        "views": 15
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135865346188075342",
-      "product": "spark",
-      "url": "https://x.com/practitioner_11/status/2135865346188075342",
-      "author": "practitioner_11",
-      "authorName": "よいこはこいよ＠ドクターズチャート",
-      "text": "Claude duetとGemini Taskに同じ仕事を投げて完成度を比較。Claude duetの方がうまい具合に仕事してくれる感じ。Geminiも詳細な指示だせば同じアウトプット出してくるが、Claudeの方がよしなにやってくれるので使っていて疲れない。\n\nClaudeは機能が足りなければClaude in",
-      "postedAt": "2026-12-23T22:29:15.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 6,
-        "views": 516
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135826380927778904",
-      "product": "grok",
-      "url": "https://x.com/citizenx8691/status/2135826380927778904",
-      "author": "citizenx8691",
-      "authorName": "CitizenX",
-      "text": "Recently my friend asked me to help him to make a music plugins. \nSo we decided to start with 8/16 bit imitation synth. \nAsked a grok bot to make it. And it did a pretty good job through several iterations and tests.\n\nIn the end we asked grok bot to use that plugin to write the https://t.co/MXL2X9TGWD",
-      "postedAt": "2026-12-23T19:54:25.000Z",
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1,
-        "views": 43
-      },
-      "topic": "reviews"
-    },
-    {
-      "id": "2135793073615687819",
-      "product": "spark",
-      "url": "https://x.com/samsheffer/status/2135793073615687819",
-      "author": "samsheffer",
-      "authorName": "Sam Sheffer",
-      "text": "gemini agent is excellent \n\ngot a ridiculous quote for something at dentist (with insurance), asked gemini agent for a gut check \n\nsaid to get a 2nd opinion\n\nagent *called other offices for me* to look elsewhere + ask if my insurance covers me\n\nsuccess\n\nbut wait, there’s more!",
-      "postedAt": "2026-12-23T17:42:04.000Z",
-      "metrics": {
-        "replies": 27,
-        "reposts": 3,
-        "likes": 171,
-        "views": 8720
-      },
-      "topic": "reviews"
     }
   ]
 }
